@@ -1,7 +1,7 @@
 ---
 title: "daily-ops"
 doc-id: "mb-2d7af6f7"
-updated: "2026-11-16"
+updated: "2026-11-30"
 ---
 # Daily Operations — Quick Reference
 
@@ -24,7 +24,6 @@ pkill -f opencode; sleep 3; cd ~ && opencode web --hostname 0.0.0.0
 ### Open any project inside opencode webUI with
 
 projects/data-mybizz-mgt
-
 
 projects/mb-1-fda-app1
 
@@ -400,7 +399,7 @@ task independent of those settings. This machine has one WSL installation,
 Task Scheduler action that invokes WSL:
 
 ```
-wsl.exe -d Ubuntu -u dev-p bash <full-script-path>
+wsl.exe -d Ubuntu -u  bash <full-script-path>
 ```
 
 Never register a scheduled task with a bare `wsl.exe` call.
