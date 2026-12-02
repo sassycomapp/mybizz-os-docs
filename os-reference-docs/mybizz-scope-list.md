@@ -1,7 +1,7 @@
 ---
 title: "mybizz-scope-list"
 doc-id: "mb-a5a87568"
-updated: "2026-10-23"
+updated: "2026-12-02"
 
 ---
 
@@ -50,7 +50,6 @@ Private and exempt data:
 "C:\_data-mybizz-exempt"
 "C:\_data-not mybizz"
 
-
 Vendor clones, live tooling internals, and executable plumbing (the installed skills are
 the reference homes; the clones and scripts are supply):
 
@@ -73,17 +72,7 @@ Disposable and template projects:
 
 "C:\dev\project-template" (template source; real projects receive their content at Step 11 init)
 
-Anvil code repositories — class rule: any folder containing an anvil.yaml, current or
-future, is excepted (code is never documentation):
 
-"C:\dev\dev-mb-3-cs\mb-3-cs-app1"
-"C:\dev\dev-mb-3-cs\mb-3-cs-app2"
-"C:\dev\dev-mb-3-cs\mb-3-cs-app3"
-"C:\dev\dev-mb-3-cs\mb-3-cs-app5"
-"C:\dev\dev-mb-4-ecom\mb-4-ecom-app1"
-"C:\dev\dev-mb-4-ecom\mb-4-ecom-app2"
-"C:\dev\dev-mb-4-ecom\mb-4-ecom-app3"
-"C:\dev\dev-mb-4-ecom\mb-4-ecom-app5"
 
 Notes:
 

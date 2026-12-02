@@ -1,7 +1,7 @@
 ---
 title: "wsl-path-references"
 doc-id: "mb-8904e69d"
-updated: "2026-10-23"
+updated: "2026-12-02"
 
 ---
 
@@ -20,7 +20,7 @@ updated: "2026-10-23"
 ## Cupcake Policies (.rego)
 
 ```
-\\\wsl.localhost\Ubuntu\home\dev-p\.config\cupcake\policies\opencode
+\\wsl.localhost\Ubuntu\home\dev-p\.config\cupcake\policies\opencode
 ```
 
 ## Cupcake Plugin
