@@ -1,7 +1,7 @@
 ---
 title: "mybizz-structure"
 doc-id: "mb-f9263c2f"
-updated: "2026-12-02"
+updated: "2026-12-08"
 ---
 # Mybizz Structure
 
@@ -25,7 +25,7 @@ Multi-tenancy", Mybizz is strictly NOT a multi tenancy.
 "Mybizz-Live" is intended to be a UK Private limited company
 The term "mybizz" refers generally to all aspects relating to Mybizz-Live, its projects and its operations
 "Mybizz-CS" is online business management platform which caters to the  consulting and services vertical, aka mb-3-cs
-"Mybizz-Shop"is online business management platform which caters to the  ecommerce (shopify/ Medusa.js type) vertical, aka mb-3-cs
+"Mybizz-Shop"is online business management platform which caters to the  ecommerce (shopify/ Medusa.js type) vertical, aka mb-4-ecom
 "Mybizz-FDA" is in essence the MVP of Mybizz-CS, "Mybizz Front Desk Assistant" which does not handle trade transactions it is principally a CRM.
 
 ## Mybizz basic business structure
@@ -44,9 +44,9 @@ App5 is the Mybizz-Live management app for managing mybizz client accounts, etc.
 
 App4 has no code of its own but does hold its own datatables an its own Postgresql database on hetzner. App4, runs on Anvil server on Hetzner
 
-Mybizz remains only with Stripe Payments and Stripe Tax. Mybizz will also provide for clients to receive direct bank payments from their customers. Mybizz clients may choose to offer their customers "terms, 30 days on invoice, etc.
+Client instances use only Stripe Payments and Stripe Tax; Mybizz-Live sells its own subscriptions through Paddle.com. Mybizz will also provide for clients to receive direct bank payments from their customers. Mybizz clients may choose to offer their customers "terms, 30 days on invoice, etc.
 
-Each client instance selects the system currency once during onboarding. System currency is immutable and is the currency in which the client reports its taxes to authorities, etc.
+Each client instance selects its tax country once during onboarding, and the system currency follows from it. System currency is immutable and is the currency in which the client reports its taxes to authorities, etc.
 
 Clients may trade internationally with any country served by Stripe.
 
