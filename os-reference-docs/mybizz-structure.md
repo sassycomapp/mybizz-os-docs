@@ -1,7 +1,7 @@
 ---
 title: "mybizz-structure"
 doc-id: "mb-f9263c2f"
-updated: "2026-12-08"
+updated: "2026-12-11"
 ---
 # Mybizz Structure
 
@@ -26,7 +26,19 @@ Multi-tenancy", Mybizz is strictly NOT a multi tenancy.
 The term "mybizz" refers generally to all aspects relating to Mybizz-Live, its projects and its operations
 "Mybizz-CS" is online business management platform which caters to the  consulting and services vertical, aka mb-3-cs
 "Mybizz-Shop"is online business management platform which caters to the  ecommerce (shopify/ Medusa.js type) vertical, aka mb-4-ecom
-"Mybizz-FDA" is in essence the MVP of Mybizz-CS, "Mybizz Front Desk Assistant" which does not handle trade transactions it is principally a CRM.
+"Mybizz-FDA", "Mybizz Front Desk Assistant", aka mb-1-fda, is an AI front desk: it answers enquiries on email, web form, webchat, WhatsApp and SMS, keeps contacts and leads, and books meetings. It takes no payments and handles no trade transactions.
+"Mybizz-Subs" is online business management platform which caters to membership and subscription businesses, including subscription boxes, aka mb-2-subs
+
+The Mybizz suite:
+
+| Slug | Product | Kind | State |
+|---|---|---|---|
+| mb-1-fda | Mybizz-FDA, Mybizz Front Desk Assistant | AI solution | Scoped; launches first |
+| mb-2-subs | Mybizz-Subs | Platform application | Scoped; built after Mybizz-Shop |
+| mb-3-cs | Mybizz-CS | Platform application | Scoped; in development |
+| mb-4-ecom | Mybizz-Shop | Platform application | Scoped; built after Mybizz-CS |
+
+The suite design, feature register and build order are in `C:\dev\project-library-global\project-suite-scope\mybizz-suite-design.md`.
 
 ## Mybizz basic business structure
 
