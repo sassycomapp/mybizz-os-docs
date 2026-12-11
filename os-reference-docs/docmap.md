@@ -1,13 +1,13 @@
 ---
 title: "docmap"
-updated: "2026-11-14"
+updated: "2026-12-11"
 doc-id: "mb-8a86af5b"
 ---
 # Mybizz Division — Docmap
 
 **Purpose:** the navigation map of the Mybizz division: where every folder lives, what it is for, and where new files go. Agents read this to understand the territory.
 
-**Verified:** 2026-10-29
+**Verified:** 2026-12-11
 
 **Kept current:** `build-docmap.py` rebuilds the folder trees from the real folders (`python3 /mnt/c/mybizz/scripts/build-docmap.py --write`); see [[[mybizz-os-docs:operating-procedures/daily-ops|Daily Ops]]](C:/mybizz/mybizz-os-docs/operating-procedures/daily-ops.md). Repositories, their GitHub names and GBrain sources are listed in [[[mybizz-os-docs:os-reference-docs/repo-organization|Repo Organization]]](C:/mybizz/mybizz-os-docs/os-reference-docs/repo-organization.md); this map does not repeat them.
 
@@ -29,7 +29,8 @@ C:\mybizz\
 │   ├── github-logs/              ← Commit and push reports, git-status snapshots
 │   ├── mb-submit-memory/         ← mb-submit-memory logs
 │   ├── morning-tasks/            ← MorningTasks log and state
-│   └── weekly-backup/            ← Weekly backup logs
+│   ├── weekly-backup/            ← Weekly backup logs
+│   └── sunday-backup/            ← Logs of the weekly backup cycle, one per run, with the last result
 ├── matt-pocock-skills-source/    ← Matt Pocock skills source clone (read-only)
 ├── mb-archify-scope/             ← Skill source: mb-archify-scope
 ├── mb-close-out/                 ← Skill source: mb-close-out
@@ -45,7 +46,8 @@ C:\mybizz\
 ├── mybizz-os-docs/               ← Operating procedures and system-wide reference
 ├── scripts/                      ← MyBizz scripts (mybizz-scripts repository)
 ├── README.md                     ← Division workspace overview
-└── memory-audit-reports/         ← Memory audit reports
+├── memory-audit-reports/         ← Memory audit reports
+└── mb-form-builder/              ← Skill source: mb-form-builder
 ```
 
 ---
@@ -59,12 +61,14 @@ C:\data-mybizz-mgt\
 ├── archive/                ← Archived material (never referenced)
 ├── assets/                 ← Images and logos
 ├── desktop/                ← Operating documents: developers-duties, master-task-list
-├── Models/                 ← Model selection and model inventory
-├── temp/                   ← Temporary files
 ├── Tools and apps/         ← Notes on tools and apps
-├── WIP/                    ← Working files
 ├── README.md               ← What this folder is
-└── creative/               ← Creative work: images, video and design material
+├── creative/               ← Creative work: images, video and design material
+├── business/               ← Business documentation: mybizz-live and one folder per business
+├── claude-files/           ← Copies of Claude's instruction and command files
+├── credentials/            ← Account sign-in details (private; never committed or uploaded)
+├── marketing/              ← Marketing plan, brand, scripts, film production and channels
+└── security/               ← Security and compliance prompts
 ```
 
 ---
@@ -75,37 +79,38 @@ Where applications are developed. Each business has one project folder, `dev-{sl
 
 ```
 C:\dev\
-├── dev-mb-3-cs\                               ← Business mb-3-cs
-│   ├── mb-3-cs-app1/                          ← App 1 code repository
-│   ├── mb-3-cs-app2/                          ← App 2 code repository (a release of App 1)
-│   ├── mb-3-cs-app3/                          ← App 3 code repository
-│   ├── mb-3-cs-app5/                          ← App 5 code repository
-│   ├── mb-3-cs-project-library/               ← Project library
-│   ├── wip/                                   ← Project working files
-│   ├── README.md                              ← What this project folder is
-│   └── mb-3-cs-project-context/               ← Context of mb-3-cs, read-only
-├── dev-mb-4-ecom\                             ← Business mb-4-ecom
-│   ├── mb-4-ecom-app1/                        ← App 1 code repository
-│   ├── mb-4-ecom-app2/                        ← App 2 code repository (a release of App 1)
-│   ├── mb-4-ecom-app3/                        ← App 3 code repository
-│   ├── mb-4-ecom-app5/                        ← App 5 code repository
-│   ├── mb-4-ecom-project-library/             ← Project library
-│   ├── mb4ecom-config.yaml                    ← Project configuration file
-│   └── README.md                              ← What this project folder is
-├── project-library-global\                    ← Universal context library for every Anvil app
-│   ├── adr-global/                            ← Architectural decision records
-│   ├── anvil-docs/                            ← Anvil documentation compiled for agents
-│   ├── docs-standard-global/                  ← Document standards
-│   ├── guides-global/                         ← How-to guides
-│   ├── policy-global/                         ← Policies
-│   ├── rules-cupcake-global/                  ← Source rules for Cupcake
-│   ├── security-global/                       ← Security documents
-│   ├── specifications-global/                 ← Specifications
-│   ├── standard-operating-procedures-global/  ← Standard operating procedures
-│   ├── templates-global/                      ← Templates
-│   ├── test-suite/                            ← Test method, catalogue and conformance checks
-│   └── README.md                              ← What this library is
-└── project-template\                          ← Skeleton copied into a new project at Step 11
+├── dev-mb-3-cs\                    ← Business mb-3-cs
+│   ├── mb-3-cs-app1/               ← App 1 code repository
+│   ├── mb-3-cs-app2/               ← App 2 code repository (a release of App 1)
+│   ├── mb-3-cs-app3/               ← App 3 code repository
+│   ├── mb-3-cs-app5/               ← App 5 code repository
+│   ├── mb-3-cs-project-library/    ← Project library
+│   ├── wip/                        ← Project working files
+│   └── README.md                   ← What this project folder is
+├── dev-mb-4-ecom\                  ← Business mb-4-ecom
+│   ├── mb-4-ecom-app1/             ← App 1 code repository
+│   ├── mb-4-ecom-app2/             ← App 2 code repository (a release of App 1)
+│   ├── mb-4-ecom-app3/             ← App 3 code repository
+│   ├── mb-4-ecom-app5/             ← App 5 code repository
+│   ├── mb-4-ecom-project-library/  ← Project library
+│   ├── mb4ecom-config.yaml         ← Project configuration file
+│   └── README.md                   ← What this project folder is
+├── project-library-global\         ← Universal context library for every Anvil app
+│   ├── adr-global/                 ← Architectural decision records
+│   ├── anvil-docs/                 ← Anvil documentation compiled for agents
+│   ├── docs-standard-global/       ← Document standards
+│   ├── policy-global/              ← Policies
+│   ├── rules-cupcake-global/       ← Source rules for Cupcake
+│   ├── security-global/            ← Security documents
+│   ├── specifications-global/      ← Specifications
+│   ├── test-suite/                 ← Test method, catalogue and conformance checks
+│   ├── README.md                   ← What this library is
+│   └── docs-platform/              ← Platform research and records: Stripe, schema, statutory justification
+├── project-template\               ← Skeleton copied into a new project at Step 11
+├── dev-m3-custom-theme/            ← Material 3 custom theme: code repository and project library
+├── dev-mb-1-fda/                   ← Mybizz Front Desk Assistant project folder
+├── dev-mb-2-subs/                  ← Mybizz subscriptions project folder (not started)
+└── dev-root/                       ← Empty folder
 ```
 
 ---
