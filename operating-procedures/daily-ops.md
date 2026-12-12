@@ -35,11 +35,9 @@ projects/mb-2-subs-project-library
 
 projects/mb-3-cs-app1
 projects/mb-3-cs-app3
-projects/mb-3-cs-app5
 projects/mb-3-cs-project-library
 projects/mb-4-ecom-app1
 projects/mb-4-ecom-app3
-projects/mb-4-ecom-app5
 projects/mb-4-ecom-project-library
 projects/mb-archify-scope
 projects/mb-close-out

@@ -1,7 +1,7 @@
 ---
 title: "mybizz-os-explainer"
 doc-id: "mb-ddaef42c"
-updated: "2026-11-14"
+updated: "2026-12-12"
 ---
 # MyBizz-OS — The Comprehensive Explainer
 
@@ -222,7 +222,7 @@ Memory is a family, not a tool: its parts act on each other. The authoritative m
 
 - **project-library-global** (`C:\dev\project-library-global\`) is MyBizz's own definitive library of decisions and standards that apply to every application PDLF builds: global architecture decisions (ADRs), policies, specifications, standards, standard operating procedures, templates, guides, the Anvil documentation compilation (`anvil-docs`), the Cupcake rule sources and the security library. Some sections are still being written.
 - **anvil-agent-references** is Anvil's own published skill set for AI agents: how forms, client modules, server code, data models and the `anvil.yaml` manifest actually work, generated from Anvil's source. It is the platform standard PDLF builds against, and it stops the agent guessing at a framework it was never trained to know in detail. It is a read-only copy of Anvil's repository, at `C:\mybizz\anvil-agent-references\`. Detail: the anvil-agent-references explainer.
-- **The project libraries** hold each project's own documentation: `mb-3-cs-project-library` (`C:\dev\dev-mb-3-cs\mb-3-cs-project-library\`), and `mb-4-ecom-project-library` (`C:\dev\dev-mb-4-ecom\mb-4-ecom-project-library\`). Each sits beside its project's four Anvil code repositories, `-app1`, `-app2`, `-app3` and `-app5`, one per application of the five-application structure that lives on this computer (Section 10).
+- **The project libraries** hold each project's own documentation: `mb-3-cs-project-library` (`C:\dev\dev-mb-3-cs\mb-3-cs-project-library\`), and `mb-4-ecom-project-library` (`C:\dev\dev-mb-4-ecom\mb-4-ecom-project-library\`). Each sits beside its project's three Anvil code repositories, `-app1`, `-app2` and `-app3`, and its deployment repository `-deploy` (Section 10). App 5 is its own project, `mb-5-mgmt`.
 - **The system documentation libraries**: `mybizz-os-docs` (`C:\mybizz\mybizz-os-docs\`: operating procedures and system-wide reference, including this document), `mybizz-config-docs` (`C:\mybizz\mybizz-config-docs\`: one document suite per component), `pdlf` (`C:\pdlf\`: the PDLF library and app factory) and `data-mybizz-mgt` (`C:\data-mybizz-mgt\`: management and planning working files). The map of every folder is `docmap.md`, in `mybizz-os-docs\os-reference-docs\`.
 - **The scope list** records which folders are part of the documentation corpus and which are never referenced: [[[mybizz-os-docs:os-reference-docs/mybizz-scope-list|the scope list]]](C:/mybizz/mybizz-os-docs/os-reference-docs/mybizz-scope-list.md).
 

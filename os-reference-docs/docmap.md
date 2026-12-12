@@ -1,6 +1,6 @@
 ---
 title: "docmap"
-updated: "2026-12-11"
+updated: "2026-12-12"
 doc-id: "mb-8a86af5b"
 ---
 # Mybizz Division — Docmap
@@ -83,7 +83,7 @@ C:\dev\
 │   ├── mb-3-cs-app1/               ← App 1 code repository
 │   ├── mb-3-cs-app2/               ← App 2 code repository (a release of App 1)
 │   ├── mb-3-cs-app3/               ← App 3 code repository
-│   ├── mb-3-cs-app5/               ← App 5 code repository
+│   ├── mb-3-cs-deploy/             ← Release image definition (GitHub only)
 │   ├── mb-3-cs-project-library/    ← Project library
 │   ├── wip/                        ← Project working files
 │   └── README.md                   ← What this project folder is
@@ -91,7 +91,7 @@ C:\dev\
 │   ├── mb-4-ecom-app1/             ← App 1 code repository
 │   ├── mb-4-ecom-app2/             ← App 2 code repository (a release of App 1)
 │   ├── mb-4-ecom-app3/             ← App 3 code repository
-│   ├── mb-4-ecom-app5/             ← App 5 code repository
+│   ├── mb-4-ecom-deploy/           ← Release image definition (GitHub only)
 │   ├── mb-4-ecom-project-library/  ← Project library
 │   ├── mb4ecom-config.yaml         ← Project configuration file
 │   └── README.md                   ← What this project folder is
@@ -151,7 +151,7 @@ Outside the division and never mapped: `C:\_data-not mybizz\`, `C:\_data-mybizz-
 
 | File type | Destination |
 |---|---|
-| Application code | `C:\dev\dev-{slug}\{slug}-app1\` (and `-app2`, `-app3`, `-app5`) |
+| Application code | `C:\dev\dev-{slug}\{slug}-app1\` (and `-app2`, `-app3`, `-deploy`); App 5 in `C:\dev\dev-mb-5-mgmt\mb-5-mgmt\` |
 | Project documents | `C:\dev\dev-{slug}\{slug}-project-library\` |
 | Project config, reference and explainer | The project library, written by `/mb-project-docs` |
 | Project working files | `C:\dev\dev-{slug}\wip\` |
