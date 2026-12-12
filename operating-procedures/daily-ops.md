@@ -1,7 +1,7 @@
 ---
 title: "daily-ops"
 doc-id: "mb-2d7af6f7"
-updated: "2026-11-30"
+updated: "2026-12-12"
 ---
 # Daily Operations — Quick Reference
 
@@ -28,6 +28,10 @@ projects/data-mybizz-mgt
 projects/mb-1-fda-app1
 
 projects/mb-1-fda-project-library
+
+projects/mb-2-subs-app1
+
+projects/mb-2-subs-project-library
 
 projects/mb-3-cs-app1
 projects/mb-3-cs-app3
