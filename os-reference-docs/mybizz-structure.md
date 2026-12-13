@@ -1,7 +1,7 @@
 ---
 title: "mybizz-structure"
 doc-id: "mb-f9263c2f"
-updated: "2026-12-12"
+updated: "2026-12-13"
 ---
 # Mybizz Structure
 
@@ -25,7 +25,7 @@ Multi-tenancy", Mybizz is strictly NOT a multi tenancy.
 "Mybizz-Live" is intended to be a UK Private limited company
 The term "mybizz" refers generally to all aspects relating to Mybizz-Live, its projects and its operations
 "Mybizz-CS" is online business management platform which caters to the  consulting and services vertical, aka mb-3-cs
-"Mybizz-Shop"is online business management platform which caters to the  ecommerce (shopify/ Medusa.js type) vertical, aka mb-4-ecom
+"Mybizz-Ecom"is online business management platform which caters to the  ecommerce (shopify/ Medusa.js type) vertical, aka mb-4-ecom
 "Mybizz-FDA", "Mybizz Front Desk Assistant", aka mb-1-fda, is an AI front desk: it answers enquiries on email, web form, webchat, WhatsApp and SMS, keeps contacts and leads, and books meetings. It takes no payments and handles no trade transactions.
 "Mybizz-Subs" is online business management platform which caters to membership and subscription businesses, including subscription boxes, aka mb-2-subs
 
@@ -34,9 +34,9 @@ The Mybizz suite:
 | Slug | Product | Kind | State |
 |---|---|---|---|
 | mb-1-fda | Mybizz-FDA, Mybizz Front Desk Assistant | AI solution | Scoped; launches first |
-| mb-2-subs | Mybizz-Subs | Platform application | Scoped; built after Mybizz-Shop |
+| mb-2-subs | Mybizz-Subs | Platform application | Scoped; built after Mybizz-Ecom |
 | mb-3-cs | Mybizz-CS | Platform application | Scoped; in development |
-| mb-4-ecom | Mybizz-Shop | Platform application | Scoped; built after Mybizz-CS |
+| mb-4-ecom | Mybizz-Ecom | Platform application | Scoped; built after Mybizz-CS |
 
 The suite design, feature register and build order are in `C:\dev\project-library-global\project-suite-scope\mybizz-suite-design.md`.
 
