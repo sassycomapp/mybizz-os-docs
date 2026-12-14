@@ -1,0 +1,22 @@
+---
+title: "projects-learnings"
+updated: "2026-12-14"
+doc-id: "mb-577ee35d"
+---
+# Projects — Learnings
+
+What the Mybizz projects and PDLF setup has shown to hold beyond the standard, and why. Read in full before proposing any change to the setup. Learnings about Claude Code itself are in [[[mybizz-config-docs:claude-code/claude-code-learnings]]](C:/mybizz/mybizz-config-docs/claude-code/claude-code-learnings.md), about commit-all in [[[mybizz-config-docs:commit-all/commit-all-learnings]]](C:/mybizz/mybizz-config-docs/commit-all/commit-all-learnings.md); they are not repeated here.
+
+| ID | Learning | Why it holds | Source |
+|---|---|---|---|
+| L1 | A fault fixed in its canonical file returns when a copy of the old fact survives elsewhere: a working file, an old handover or a second task list. | Every later audit reads the copy and reports the fault again. Mentions of Brevo, the email service Amazon SES replaced, came back in three audits until the unused code module behind them was deleted and the working files were removed. | Final readiness audit, 2026-12-14 |
+| L2 | A document that plans to delete a leftover keeps the leftover alive in every design document; the leftover itself is removed at once. | While `brevo_campaigns_integration.py` existed in `mb-3-cs-app1`, each design document and ticket had to plan its deletion. Deleting the empty module in Anvil ended every mention. | `mb-3-cs-app1` commit "Deleted server_marketing.brevo_campaigns_integration", 2026-12-14 |
+| L3 | Anvil can replace an app's history on GitHub with its own ("forced update"). The PC copy then cannot pull. The repair is to reset the PC copy to GitHub's, restore the files only the PC had (`.gitignore`, `.graphifyignore`), and commit them in the app folder. | Anvil, not the PC, is where an app lives; the PC history is a working copy. Choosing "Discard the remote changes" in Anvil overwrites GitHub. | `mb-4-ecom-app1`, 2026-12-14 |
+| L4 | An app's dependencies (`m3-custom-theme`, Anvil Routing) are added in Anvil before the app reaches the PC. An `anvil.yaml` on the PC without them means Anvil and GitHub are out of step, never that the app lacks them. | Dependencies are set in the Anvil editor; GitHub only receives what Anvil sends. | [[[pdlf:app-factory/phase-b-discover-and-define/b11-reference]]](C:/pdlf/app-factory/phase-b-discover-and-define/b11-reference.md), item 10 |
+| L5 | A schema change made in an app's schema file reaches the app's database only when David migrates in Anvil ("the schema of the source code is correct"), after checking the listed changes. | Anvil keeps the database apart from the code; the four PayPal columns removed from `mb-3-cs-app1`'s schema file stayed in its database until migrated. | `mb-3-cs-app1`, 2026-12-14 |
+| L6 | `commit-all.sh` commits documentation and skill repositories only. An app folder changed on the PC is committed by David in that folder. | App repositories are written by Anvil; committing them from the PC is the exception. | `commit-all.sh` repository list |
+| L7 | A proof test prompt names its project's business folder. Run in another project's workspace, its tests 5 and 7 fail, because that workspace correctly refuses the other project's folder. | Each project workspace writes only to its own folder. | Proof test runs, 2026-12-14 |
+| L8 | A shell keeps a secret it loaded until a new terminal opens. A key test reads the secrets file directly and makes one real call, not only a check of the shell's copy. | A test of the shell's copy reported the old, revoked key after the new key was saved. | OpenAI key change, 2026-12-14 |
+| L9 | A secret pasted into a chat is exposed and is replaced at once. | The chat is stored; the secret can no longer be treated as private. | OpenAI key change, 2026-12-14 |
+| L10 | David works one item at a time: one step or test, its result, one response, then the next, in the order he sets. | Replies that mixed several projects and topics led to mistakes and confusion. | David, 2026-12-14 |
+| L11 | Business and marketing content (market position, competitor prices, founder story, pricing strategy) does not belong in a product concept; it lives in `C:\data-mybizz-mgt`. | A concept is an input to locked PDLF gates; content that changes with the market would reopen them. | [[[default:project-suite-scope/mybizz-suite-design]]](C:/dev/project-library-global/project-suite-scope/mybizz-suite-design.md), section 6 |
