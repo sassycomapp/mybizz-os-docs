@@ -16,9 +16,13 @@ Correlation table of every Git repository on the machine: its GitHub repository,
 | data-mybizz-mgt | C:\data-mybizz-mgt | /mnt/c/data-mybizz-mgt | data-mybizz-mgt (federated) | Yes | Fallback home | No |
 | gbrain-repo | — (WSL only) | /home/dev-p/.gstack and /home/dev-p/.gstack-brain-worktree | — | No | — | No |
 | mb-1-fda-app1 | C:\dev\dev-mb-1-fda\mb-1-fda-app1 | /mnt/c/dev/dev-mb-1-fda/mb-1-fda-app1 | — (code) | Yes | Fallback home | No |
+| mb-1-fda-app2 | C:\dev\dev-mb-1-fda\mb-1-fda-app2 | /mnt/c/dev/dev-mb-1-fda/mb-1-fda-app2 | — (code) | No | — | No |
+| mb-1-fda-app3 | C:\dev\dev-mb-1-fda\mb-1-fda-app3 | /mnt/c/dev/dev-mb-1-fda/mb-1-fda-app3 | — (code) | No | — | No |
 | mb-1-fda-project-library | C:\dev\dev-mb-1-fda\mb-1-fda-project-library | /mnt/c/dev/dev-mb-1-fda/mb-1-fda-project-library | mb-1-fda-project-library (federated) | Yes | Fallback home | No |
 | mb-1-fda-deploy | C:\dev\dev-mb-1-fda\mb-1-fda-deploy | /mnt/c/dev/dev-mb-1-fda/mb-1-fda-deploy | — | No | Fallback home | No |
 | mb-2-subs-app1 | C:\dev\dev-mb-2-subs\mb-2-subs-app1 | /mnt/c/dev/dev-mb-2-subs/mb-2-subs-app1 | — (code) | Yes | Fallback home | No |
+| mb-2-subs-app2 | C:\dev\dev-mb-2-subs\mb-2-subs-app2 | /mnt/c/dev/dev-mb-2-subs/mb-2-subs-app2 | — (code) | No | — | No |
+| mb-2-subs-app3 | C:\dev\dev-mb-2-subs\mb-2-subs-app3 | /mnt/c/dev/dev-mb-2-subs/mb-2-subs-app3 | — (code) | No | — | No |
 | mb-2-subs-project-library | C:\dev\dev-mb-2-subs\mb-2-subs-project-library | /mnt/c/dev/dev-mb-2-subs/mb-2-subs-project-library | mb-2-subs-project-library (federated) | Yes | Fallback home | No |
 | mb-2-subs-deploy | C:\dev\dev-mb-2-subs\mb-2-subs-deploy | /mnt/c/dev/dev-mb-2-subs/mb-2-subs-deploy | — | No | Fallback home | No |
 | mb-3-cs-app1 | C:\dev\dev-mb-3-cs\mb-3-cs-app1 | /mnt/c/dev/dev-mb-3-cs/mb-3-cs-app1 | — (code) | Yes | Fallback home | No |
