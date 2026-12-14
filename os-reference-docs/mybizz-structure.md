@@ -1,7 +1,7 @@
 ---
 title: "mybizz-structure"
 doc-id: "mb-f9263c2f"
-updated: "2026-12-13"
+updated: "2026-12-14"
 ---
 # Mybizz Structure
 
@@ -78,7 +78,7 @@ International best practices must be preserved/ supported across all mechanisms
     * `C:\data-mybizz-mgt\business\mybizz-fda` (`mb-1-fda`) — Business project folder
     * `C:\data-mybizz-mgt\business\mybizz-subs` (`mb-2-subs`) — Business project folder
     * `C:\data-mybizz-mgt\business\mybizz-cs` (`mb-3-cs`) — Business project folder
-    * `C:\data-mybizz-mgt\business\mybizz-shop` (`mb-4-ecom`) — Business project folder
+    * `C:\data-mybizz-mgt\business\mybizz-ecom` (`mb-4-ecom`) — Business project folder
   * `C:\data-mybizz-mgt\marketing` — Company-wide marketing material collective for all business projects and the company entity
   * `C:\data-mybizz-mgt\desktop` — Developer's workspace
 
@@ -106,13 +106,13 @@ Mybizz has several projects, and all projects follow the same standard format:
 * `C:\dev\dev-mb-4-ecom` — Business project parent folder
 * `C:\dev\dev-m3-custom-theme` — Google Material 3 custom theme developed by Mybizz for Mybizz applications built in Anvil.works
 * `C:\dev\project-library-global` — Common business project documentation repository. Contains all context files (excluding business and marketing files) relevant to all projects belonging to Mybizz. No content here relates to any specific business project.
-* `C:\dev\project-template` — The model of a Mybizz business folder. PDLF's Step 11 copies `dev-(SLUG)/` to `C:\dev\dev-{slug}\` when a new business starts, and every existing business is brought into line with it.
+* `C:\dev\project-template` — The model of a Mybizz project folder. PDLF's Step 11 copies `dev-(SLUG)/` to `C:\dev\dev-{slug}\` when a new project starts, and adds what the template has and an existing project lacks.
 
 ---
 
 ## Reference Documentation & Scripts
 
-* `C:\mybizz\mybizz-os-docs\os-reference-docs\docmap.md` *(Last updated: 14 November 2026)*
+* `C:\mybizz\mybizz-os-docs\os-reference-docs\docmap.md`
 * `C:\mybizz\scripts\build-docmap.py` — Tool for building `docmap.md`
 * "[[[mybizz-os-docs:os-reference-docs/mybizz-os-explainer]]](C:/mybizz/mybizz-os-docs/os-reference-docs/mybizz-os-explainer.md)"
 * "[[[mybizz-os-docs:os-reference-docs/mybizz-scope-list]]](C:/mybizz/mybizz-os-docs/os-reference-docs/mybizz-scope-list.md)"
@@ -235,7 +235,7 @@ It is a reference library that every project reads from. It depends on nothing e
 
 "C:\dev\project-template" (See also:"C:\dev\project-template\README.md" )
 
-The model of a Mybizz business folder. PDLF's Step 11 copies `dev-(SLUG)/` to `C:\dev\dev-{slug}\` when a new business starts, and every existing business is brought into line with it.
+The model of a Mybizz project folder. PDLF's Step 11 copies `dev-(SLUG)/` to `C:\dev\dev-{slug}\` when a new project starts, and adds what the template has and an existing project lacks.
 
 This repository is not a GBrain source and is not covered by the commit hook or `commit-all.sh`. The hook gives every document a permanent `doc-id`; because every new project is a copy of this template, every project would otherwise start with the same identities.
 
@@ -280,6 +280,6 @@ steady-state functional reference only.
 
 "C:\pdlf" (see also: "[[[pdlf:readme]]](C:/pdlf/README.md)" &  "[[[pdlf:pdlf-library/pdlf-explainer-docs/pdlf-explainer]]](C:/pdlf/pdlf-library/pdlf-explainer-docs/pdlf-explainer.md)" & "[[[pdlf:pdlf-library/pdlf-explainer-docs/app-factory-explainer]]](C:/pdlf/pdlf-library/pdlf-explainer-docs/app-factory-explainer.md)")
 
-PDLF (Project Development Lifecycle Framework) is an implemented system, not a project. It builds Anvil applications. The developer chooses an application and starts PDLF's orchestrator in OpenCode; the orchestrator then runs the modules in order, one per pipeline step, from the application's definition to its release. The applications PDLF builds are the projects. PDLF itself has no code repository.
+PDLF (Project Development Lifecycle Framework) is an implemented system, not a project. It builds Anvil applications. The developer chooses an application and starts PDLF's orchestrator in a Claude Code session in the project's workspace; the orchestrator then runs the modules in order, one per pipeline step, from the application's definition to its release. The applications PDLF builds are the projects. PDLF itself has no code repository.
 
 PDLF draws its knowledge and standards, Anvil knowledge included, from `project-library-global`, a separate and permanent repository. This repository holds only how PDLF itself works.
