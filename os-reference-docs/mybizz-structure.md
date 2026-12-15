@@ -1,7 +1,7 @@
 ---
 title: "mybizz-structure"
 doc-id: "mb-f9263c2f"
-updated: "2026-12-14"
+updated: "2026-12-15"
 ---
 # Mybizz Structure
 
@@ -33,12 +33,12 @@ The Mybizz suite:
 
 | Slug | Product | Kind | State |
 |---|---|---|---|
-| mb-1-fda | Mybizz-FDA, Mybizz Front Desk Assistant | AI solution | Scoped; launches first |
-| mb-2-subs | Mybizz-Subs | Platform application | Scoped; built after Mybizz-Ecom |
+| mb-1-fda | Mybizz-FDA, Mybizz Front Desk Assistant | AI solution | Scoped |
+| mb-2-subs | Mybizz-Subs | Platform application | Scoped |
 | mb-3-cs | Mybizz-CS | Platform application | Scoped; in development |
-| mb-4-ecom | Mybizz-Ecom | Platform application | Scoped; built after Mybizz-CS |
+| mb-4-ecom | Mybizz-Ecom | Platform application | Scoped |
 
-The suite design, feature register and build order are in `C:\dev\project-library-global\project-suite-scope\mybizz-suite-design.md`.
+The suite design and build method are in `C:\dev\project-library-global\project-suite-scope\mybizz-suite-design.md`.
 
 ## Mybizz basic business structure
 
@@ -54,7 +54,7 @@ App2 is the master-template and is the dependency to App4
 App3 is the master for cloning out app4 Client instances
 App5 (`mb-5-mgmt`) is the Mybizz-Live management app for managing mybizz client accounts of every project, etc. It is a project of its own.
 
-App4 has no code of its own but does hold its own datatables an its own Postgresql database on hetzner. App4, runs on Anvil server on Hetzner
+App4 has no code of its own. It holds its own data tables in its own PostgreSQL database, in Mybizz's Ubicloud managed PostgreSQL service. App4 runs on the Anvil App Server, on a Mybizz Hetzner application server.
 
 Client instances use only Stripe Payments and Stripe Tax; Mybizz-Live sells its own subscriptions through Paddle.com. Mybizz will also provide for clients to receive direct bank payments from their customers. Mybizz clients may choose to offer their customers "terms, 30 days on invoice, etc.
 
@@ -214,7 +214,7 @@ Note that app4 is not present in the scaffold as app4 is the distributed client 
   
   - "C:\dev\dev-mb-4-ecom\mb-4-ecom-project-library" (Documentation repo)
 
-- "C:\dev\dev-mb-5-mgmt"
+- "C:\dev\dev-mb-5-mgmt" (created when `mb-5-mgmt` is scoped)
   
   - "C:\dev\dev-mb-5-mgmt\mb-5-mgmt" (Code Repo)
   

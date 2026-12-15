@@ -22,11 +22,11 @@ Mybizz (Mybizz-Live Ltd) sells online business software to small businesses. The
 - **Mybizz-CS** (`mb-3-cs`): the whole business in one system for consultants and service businesses.
 - **Mybizz-Ecom** (`mb-4-ecom`): a shop for businesses that sell goods online and at the counter.
 
-A fifth project, `mb-5-mgmt`, is Mybizz's own management application (App 5). It is a separate project, scoped only after the four are built, and it alone deals with Paddle, through which Mybizz bills its clients.
+A fifth project, `mb-5-mgmt`, is Mybizz's own management application (App 5). It is a separate project, and it alone deals with Paddle, through which Mybizz bills its clients.
 
 Every product is an Anvil application, built in five parts: App 1, where the application is developed; App 2, the master template every client instance runs; App 3, the blank copy each new client receives; App 4, one client's own instance on its own server and database; and App 5, the shared management application. A project holds its project library (documents and decisions), App 1, App 2, App 3 and a deploy repository that stays empty until release.
 
-PDLF (the Product Development Lifecycle Framework) is the factory that builds the projects. It is a fixed sequence of 46 steps, in phases from discovery to release, with gates where David approves before the work moves on. A ledger database records where each project stands: which steps are complete and which gates are passed.
+PDLF (the Project Development Lifecycle Framework) is the factory that builds the projects. It is a fixed sequence of 46 steps, in phases from discovery to release, with gates where David approves before the work moves on. A ledger database records where each project stands: which steps are complete and which gates are passed.
 
 The work is done by Claude in Claude Code, inside one workspace per project. David is the project manager: he decides intent, approves, runs the commands that change his machine and accounts, and commits. Claude is the engineer and architect.
 
@@ -52,7 +52,7 @@ The work is done by Claude in Claude Code, inside one workspace per project. Dav
 - **One project per workspace, and refusals rather than questions.** A project session can write only to its own project. Everything else is refused outright, because in the Claude app a question asking for approval cannot be trusted to reach David. Files that steer agents (`CLAUDE.md`, `AGENTS.md`) are never written by an agent: the agent drafts, David copies.
 - **David commits.** Claude never commits or pushes. David runs one command that commits, updates GBrain and pushes every documentation repository, only while no session is writing. This keeps every change reviewed and stops a half-finished state from being published.
 - **Anvil is where an app lives.** An application's code is changed in the Anvil editor or through PDLF's agents, and reaches the PC by a pull from GitHub. The PC copy of an app is a working copy, not the master.
-- **Order of work.** Mybizz-CS is built first and Mybizz-FDA alongside it, taking each finished global feature from Mybizz-CS. Mybizz-Ecom follows Mybizz-CS, and Mybizz-Subs follows Mybizz-Ecom. No client is taken on until all four and App 5 are built and tested together.
+- **Projects share nothing.** Each project is its own application, with its own design, developed in its own App 1. A feature two projects need is designed once in `project-library-global`, and each project builds its own instance of it. The order in which projects are built or launched is a business decision and appears in no development document.
 - **One thing at a time.** David works through one item, one result and one response before the next. Mixing projects or topics in one exchange causes mistakes.
 
 ## 5. What has to happen

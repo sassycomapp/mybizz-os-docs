@@ -25,7 +25,7 @@ What exists in the Mybizz projects and PDLF setup, and the canonical home of eve
 | `mb-4-ecom` | Mybizz-Ecom | `Projects-Ecom` | `C:\dev\dev-mb-4-ecom` | [[[mb-4-ecom-project-library:docs-local/mb-4-ecom-concept]]](C:/dev/dev-mb-4-ecom/mb-4-ecom-project-library/docs-local/mb-4-ecom-concept.md), [[[mb-4-ecom-project-library:docs-local/mb-4-ecom-architecture-reference]]](C:/dev/dev-mb-4-ecom/mb-4-ecom-project-library/docs-local/mb-4-ecom-architecture-reference.md) |
 | `mb-5-mgmt` | Mybizz management app (App 5) | none until scoped | none until scoped | [[[default:specifications-global/spec-five-app-architecture-model]]](C:/dev/project-library-global/specifications-global/spec-five-app-architecture-model.md) |
 
-Products, prices, order of work and build method: [[[default:project-suite-scope/mybizz-suite-design]]](C:/dev/project-library-global/project-suite-scope/mybizz-suite-design.md).
+Products, prices and build method: [[[default:project-suite-scope/mybizz-suite-design]]](C:/dev/project-library-global/project-suite-scope/mybizz-suite-design.md).
 
 ## Repositories
 
@@ -88,7 +88,8 @@ Products, prices, order of work and build method: [[[default:project-suite-scope
 | Commit and push | `/mnt/c/mybizz/scripts/commit-all.sh` (documentation and skill repositories, not app repositories) | [[[mybizz-config-docs:commit-all/commit-all-config]]](C:/mybizz/mybizz-config-docs/commit-all/commit-all-config.md), [[[mybizz-os-docs:operating-procedures/commit-all-repositories]]](C:/mybizz/mybizz-os-docs/operating-procedures/commit-all-repositories.md) |
 | The one task list | `C:\data-mybizz-mgt\desktop\master-task-list.md` | Itself |
 | David's recurring duties | `C:\data-mybizz-mgt\desktop\developers-duties.md` | Itself |
-| Secrets | `~/.secrets/env` (keys), the password manager (passwords), `C:\data-mybizz-mgt\credentials\credentials.md` (sign-in details) | Never read by an agent |
+| Secrets | `~/.secrets/env` (keys), the password manager (passwords) | Never read by an agent |
+| Account sign-in details | `C:\data-mybizz-mgt\access-info\access-info.md` (holds no secrets) | Itself; Claude reads it to know which accounts exist |
 
 ## Open items
 

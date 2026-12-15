@@ -17,7 +17,8 @@ What an agent does while working on a Mybizz project or on PDLF. Each procedure 
 6. A task that cannot be done now goes on `C:\data-mybizz-mgt\desktop\master-task-list.md`, under its project, with "Why it waits" and "Released by", and David is told. A task that can be done now is done now. No other task list is created.
 7. A working file is deleted when its work is done.
 8. Work with David one item at a time: one step or test, its result, one response.
-9. Write a global design change to `project-library-global` first, then apply it to the project ([[[default:project-suite-scope/mybizz-suite-design]]](C:/dev/project-library-global/project-suite-scope/mybizz-suite-design.md), section 3.1).
+9. Write a global design change to `project-library-global` first, then apply it to the project ([[[default:project-suite-scope/mybizz-suite-design]]](C:/dev/project-library-global/project-suite-scope/mybizz-suite-design.md), section 3).
+10. Reach the ledger only by `bash /mnt/c/mybizz/scripts/pdlf-sql.sh "<SQL>"`, written exactly so, as a command of its own: no `cd`, `timeout` or other command before it. Only that exact form runs outside the sandbox, and Windows programs cannot start inside it ([[[mybizz-config-docs:claude-code/claude-code-learnings]]](C:/mybizz/mybizz-config-docs/claude-code/claude-code-learnings.md), L5 and L7). A project with no rows in `steps` has no PDLF run yet.
 
 ## Procedures
 
@@ -72,7 +73,7 @@ Owner: [[[mybizz-config-docs:claude-code/claude-code-reference]]](C:/mybizz/mybi
 
 | Source | Link | Issuer version |
 |---|---|---|
-| Suite design: products, order of work, build method, where documents live | [[[default:project-suite-scope/mybizz-suite-design]]](C:/dev/project-library-global/project-suite-scope/mybizz-suite-design.md) | Mybizz, current |
+| Suite design: products, build method, where documents live | [[[default:project-suite-scope/mybizz-suite-design]]](C:/dev/project-library-global/project-suite-scope/mybizz-suite-design.md) | Mybizz, current |
 | Repository register | [[[mybizz-os-docs:os-reference-docs/repo-organization]]](C:/mybizz/mybizz-os-docs/os-reference-docs/repo-organization.md) | Mybizz, current |
 | PDLF operation | [[[pdlf:pdlf-library/docs-local/pdlf-user-manual]]](C:/pdlf/pdlf-library/docs-local/pdlf-user-manual.md) | Mybizz, current |
 | PDLF orchestrator and re-run | [[[pdlf:app-factory/phase-a-init/a01-reference]]](C:/pdlf/app-factory/phase-a-init/a01-reference.md) | Mybizz, current |
@@ -88,4 +89,3 @@ Owner: [[[mybizz-config-docs:claude-code/claude-code-reference]]](C:/mybizz/mybi
 - Do not push `mb-3-cs-app1` to its `anvil` remote.
 - Do not read secrets files or `.env` files. The access-info folder holds no secrets; Claude reads it to know which accounts exist.
 - Do not upgrade any tool because a newer version is announced; upgrades are David's decision.
-- Do not start `mb-5-mgmt` work before the four projects are built.

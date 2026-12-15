@@ -65,8 +65,8 @@ C:\data-mybizz-mgt\
 ├── README.md               ← What this folder is
 ├── creative/               ← Creative work: images, video and design material
 ├── business/               ← Business documentation: mybizz-live and one folder per business
-├── claude-files/           ← Copies of Claude's instruction and command files
-├── credentials/            ← Account sign-in details (private; never committed or uploaded)
+├── claude-files/           ← Claude's instruction and command files: the only copy; `~/.claude` links to them
+├── access-info/            ← Account sign-in details, no secrets (private; never committed or uploaded)
 ├── marketing/              ← Marketing plan, brand, scripts, film production and channels
 └── security/               ← Security and compliance prompts
 ```
@@ -99,7 +99,7 @@ C:\dev\
 │   ├── anvil-docs/                 ← Anvil documentation compiled for agents
 │   ├── docs-standard-global/       ← Document standards
 │   ├── policy-global/              ← Policies
-│   ├── project-suite-scope/        ← Suite design: products, order of work, build method
+│   ├── project-suite-scope/        ← Suite design: products, build method
 │   ├── rules-cupcake-global/       ← Source rules for Cupcake
 │   ├── security-global/            ← Security documents
 │   ├── specifications-global/      ← Specifications
