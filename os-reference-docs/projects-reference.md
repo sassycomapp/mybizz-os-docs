@@ -1,6 +1,6 @@
 ---
 title: "projects-reference"
-updated: "2026-12-14"
+updated: "2026-12-15"
 doc-id: "mb-b874c721"
 ---
 # Projects — Reference
@@ -86,6 +86,6 @@ Owner: [[[mybizz-config-docs:claude-code/claude-code-reference]]](C:/mybizz/mybi
 - Do not start a PDLF step in a workspace other than its project's.
 - Do not run another project's proof test prompt in a workspace; its tests 5 and 7 fail by design.
 - Do not push `mb-3-cs-app1` to its `anvil` remote.
-- Do not read secrets files, `.env` files or the credentials folder.
+- Do not read secrets files or `.env` files. The access-info folder holds no secrets; Claude reads it to know which accounts exist.
 - Do not upgrade any tool because a newer version is announced; upgrades are David's decision.
 - Do not start `mb-5-mgmt` work before the four projects are built.

@@ -1,7 +1,7 @@
 ---
 title: "mybizz-scope-list"
 doc-id: "mb-a5a87568"
-updated: "2026-12-02"
+updated: "2026-12-15"
 
 ---
 
@@ -35,12 +35,8 @@ Backups, archives, and retired material (snapshots, never live knowledge):
 
 "C:\mybizz\backup-before"
 
-"C:\backup-general"
 "C:\backup-wsl"
-"C:\backup-daily"
-"C:\backup-dream-cycle"
 "C:\backup-gbrain"
-"C:\backup-pre-pdlf-sanity-sweep"
 "C:\mybizz\archive"
 "C:\data-mybizz-mgt\archive"
 "C:\dev\obsolete"

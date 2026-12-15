@@ -1,13 +1,13 @@
 ---
 title: "docmap"
-updated: "2026-12-12"
+updated: "2026-12-15"
 doc-id: "mb-8a86af5b"
 ---
 # Mybizz Division — Docmap
 
 **Purpose:** the navigation map of the Mybizz division: where every folder lives, what it is for, and where new files go. Agents read this to understand the territory.
 
-**Verified:** 2026-12-11
+**Verified:** 2026-12-15
 
 **Kept current:** `build-docmap.py` rebuilds the folder trees from the real folders (`python3 /mnt/c/mybizz/scripts/build-docmap.py --write`); see [[[mybizz-os-docs:operating-procedures/daily-ops|Daily Ops]]](C:/mybizz/mybizz-os-docs/operating-procedures/daily-ops.md). Repositories, their GitHub names and GBrain sources are listed in [[[mybizz-os-docs:os-reference-docs/repo-organization|Repo Organization]]](C:/mybizz/mybizz-os-docs/os-reference-docs/repo-organization.md); this map does not repeat them.
 
@@ -93,13 +93,13 @@ C:\dev\
 │   ├── mb-4-ecom-app3/             ← App 3 code repository
 │   ├── mb-4-ecom-deploy/           ← Release image definition (GitHub only)
 │   ├── mb-4-ecom-project-library/  ← Project library
-│   ├── mb4ecom-config.yaml         ← Project configuration file
 │   └── README.md                   ← What this project folder is
 ├── project-library-global\         ← Universal context library for every Anvil app
 │   ├── adr-global/                 ← Architectural decision records
 │   ├── anvil-docs/                 ← Anvil documentation compiled for agents
 │   ├── docs-standard-global/       ← Document standards
 │   ├── policy-global/              ← Policies
+│   ├── project-suite-scope/        ← Suite design: products, order of work, build method
 │   ├── rules-cupcake-global/       ← Source rules for Cupcake
 │   ├── security-global/            ← Security documents
 │   ├── specifications-global/      ← Specifications
@@ -133,13 +133,11 @@ C:\pdlf\
 
 | Folder | What it is |
 |---|---|
-| `C:\backup-daily\` | MorningTasks daily copies of the development folders, three most recent kept |
-| `C:\backup-dream-cycle\` | GBrain exports made by the weekly backup |
-| `C:\backup-gbrain\` | PostgreSQL backups made by the weekly backup |
-| `C:\backup-general\` | General backups |
-| `C:\backup-pre-pdlf-sanity-sweep\` | Full copies of the repositories changed by the PDLF sanity sweep |
-| `C:\backup-wsl\` | Backups made by WSL scripts, one folder per script |
+| `C:\backup-gbrain\` | The five database backups made by the weekly backup, two weeks kept; copied to `G:\My Drive\mybizz-backups` |
+| `C:\backup-wsl\` | Safety copies the OpenCode clean-up scripts make before deleting |
+| `C:\_BACKUP-PRE-CLAUDE-DESKTOP\` | Copy of `C:\data-mybizz-mgt\` taken before the move to the Claude desktop app |
 | `C:\temp\` | Temporary files outside PDLF |
+| `C:\tmp\` | Temporary files left by test tools |
 
 Backup folders are snapshots: never tracked, never scanned, never referenced as knowledge.
 
@@ -164,6 +162,7 @@ Outside the division and never mapped: `C:\_data-not mybizz\`, `C:\_data-mybizz-
 | Long-term reference store | `C:\mybizz\archive\` |
 | Development trash | `C:\dev\obsolete\` |
 | Temporary files outside PDLF | `C:\temp\` |
+| Installed skills (Claude Code) | `~/.claude/skills/` (WSL) |
 | Installed skills (OpenCode) | `~/.config/opencode/skills/` (WSL) |
 | Backups made by WSL scripts | `C:\backup-wsl\{script}\<timestamp>\` |
 | System and tool logs | `C:\mybizz\logs\{tool}\` |
@@ -185,10 +184,10 @@ Repositories and third-party clones are in [[[mybizz-os-docs:os-reference-docs/r
 
 | Tool | Location | Config documents |
 |---|---|---|
-| GStack runtime (OpenCode) | `~/.config/opencode/skills/gstack/` (WSL); `bin` links back to `C:\mybizz\gstack\` | `C:\mybizz\mybizz-config-docs\gstack\` |
+| GStack runtime | `~/.claude/skills/gstack/` (WSL), linked to `C:\mybizz\gstack\` | `C:\mybizz\mybizz-config-docs\gstack\` |
 | GBrain (live install) | `/home/dev-p/gbrain/` (WSL) | `C:\mybizz\mybizz-config-docs\gbrain\` |
 | Matt Pocock skills (live) | `~/.agents/skills/` (WSL), linked into `C:\mybizz\matt-pocock-skills-source\` | `C:\mybizz\mybizz-config-docs\matt-pocock-skills\` |
-| Magdoub wireframe skill | `~/.claude/skills/wireframe/` (WSL) | `C:\mybizz\mybizz-config-docs\magdoub-wireframe\` |
+| Magdoub wireframe skill | `~/.claude/skills/wireframe/` (WSL) | — |
 | Graphify | `/home/dev-p/.local/bin/graphify` (WSL) | `C:\mybizz\mybizz-config-docs\graphify\` |
 | PostgreSQL for GBrain | WSL, port 5432 | `C:\mybizz\mybizz-config-docs\postgresql\` |
 | PostgreSQL for the PDLF ledger | Windows PostgreSQL 15, port 5433 | `C:\pdlf\pdlf-library\specifications-local\spec-postgres-ledger.md` |
@@ -205,5 +204,6 @@ Repositories and third-party clones are in [[[mybizz-os-docs:os-reference-docs/r
 | [[[mybizz-os-docs:operating-procedures/daily-ops\|Daily Ops]]](C:/mybizz/mybizz-os-docs/operating-procedures/daily-ops.md) | `C:\mybizz\mybizz-os-docs\operating-procedures\daily-ops.md` | Daily operations |
 | [[[data-mybizz-mgt:desktop/master-task-list\|Master Task List]]](C:/data-mybizz-mgt/desktop/master-task-list.md) | `C:\data-mybizz-mgt\desktop\master-task-list.md` | Current task list |
 | [[[data-mybizz-mgt:desktop/developers-duties\|Developers Duties]]](C:/data-mybizz-mgt/desktop/developers-duties.md) | `C:\data-mybizz-mgt\desktop\developers-duties.md` | Duties the developer carries out by hand |
+| Global `CLAUDE.md` | `~/.claude/CLAUDE.md` (WSL) | Global Claude rules |
 | Global `AGENTS.md` | `~/.config/opencode/AGENTS.md` (WSL) | Global agent rules |
 | Project `AGENTS.md` | Each project's repositories, generated from the project's reference file by `/mb-project-docs` | Project agent rules |

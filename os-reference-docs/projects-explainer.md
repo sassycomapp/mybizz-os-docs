@@ -1,6 +1,6 @@
 ---
 title: "projects-explainer"
-updated: "2026-12-14"
+updated: "2026-12-15"
 doc-id: "mb-e4ef09b2"
 ---
 # Projects — Explainer
@@ -8,6 +8,8 @@ doc-id: "mb-e4ef09b2"
 The orientation for a Claude session that works on Mybizz's four application projects or on PDLF, the process that builds them. Read this first, then `projects-config.md` (what exists and where each fact lives), `projects-reference.md` (how the work is done and checked) and `projects-learnings.md` (what this setup has taught).
 
 This set is a map. It explains, and it points to the canonical file of every fact. It never holds a fact's value where another file owns it. When this set and a canonical file disagree, the canonical file is right and this set is corrected.
+
+
 
 ---
 

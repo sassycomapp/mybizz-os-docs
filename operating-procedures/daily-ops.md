@@ -1,7 +1,7 @@
 ---
 title: "daily-ops"
 doc-id: "mb-2d7af6f7"
-updated: "2026-12-12"
+updated: "2026-12-15"
 ---
 # Daily Operations — Quick Reference
 
@@ -132,7 +132,7 @@ grep -h "Skipped .* candidate" $(ls -t /mnt/c/mybizz/logs/gbrain-logs/sync-*.log
 
 ## 3. Morning tasks
 
-1. **At logon — runs by itself.** The task `MorningTasks` runs whatever is due: the daily copy and the OpenCode clean-up every day, the weekly backup after 7 days, and the Ubuntu export to Google Drive after 30 days. Wait until its window closes before opening WSL. How it works: [[[mybizz-os-docs:operating-procedures/morning-tasks-explainer]]](C:/mybizz/mybizz-os-docs/operating-procedures/morning-tasks-explainer.md).
+1. **At logon — runs by itself.** The task `MorningTasks` runs whatever is due: the OpenCode clean-up every day, and the weekly backup to Google Drive after 7 days. Wait until its window closes before opening WSL. How it works: [[[mybizz-os-docs:operating-procedures/morning-tasks-explainer]]](C:/mybizz/mybizz-os-docs/operating-procedures/morning-tasks-explainer.md).
 2. **When its pop-up says the dream cycle is due — in OpenCode.** Run `/mb-memory-system-diagnostic`. At its end it asks whether to run the dream cycle: answer yes. If the pop-up reports that the backup failed, answer no until it has succeeded.
 
 Configuration exams are in your Google Calendar task list, for when something drifts or changes.

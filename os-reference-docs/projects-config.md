@@ -1,6 +1,6 @@
 ---
 title: "projects-config"
-updated: "2026-12-14"
+updated: "2026-12-15"
 doc-id: "mb-12d8eda0"
 ---
 # Projects — Config
@@ -50,7 +50,6 @@ Products, prices, order of work and build method: [[[default:project-suite-scope
 | Canonical sources and memory rules | — | [[[pdlf:pdlf-library/policy-local/pol-memory-and-knowledge]]](C:/pdlf/pdlf-library/policy-local/pol-memory-and-knowledge.md) |
 | Ledger (step and gate state) | PostgreSQL database `pdlf`, Windows, port 5433, reached by `/mnt/c/mybizz/scripts/pdlf-sql.sh` | [[[mybizz-config-docs:postgresql/postgresql-reference]]](C:/mybizz/mybizz-config-docs/postgresql/postgresql-reference.md) |
 | Skills PDLF uses | — | [[[mybizz-os-docs:os-reference-docs/skills-catalog]]](C:/mybizz/mybizz-os-docs/os-reference-docs/skills-catalog.md) |
-| PDLF readiness record | `C:\pdlf\pdlf-library\wip\final-readiness-audit-2026-12-13.md` | Itself (a working file, deleted when no longer needed) |
 
 ## Claude Code
 
