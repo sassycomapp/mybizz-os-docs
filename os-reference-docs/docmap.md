@@ -94,6 +94,18 @@ C:\dev\
 │   ├── mb-4-ecom-deploy/           ← Release image definition (GitHub only)
 │   ├── mb-4-ecom-project-library/  ← Project library
 │   └── README.md                   ← What this project folder is
+├── dev-mb-1-fda\                   ← Business mb-1-fda
+│   ├── mb-1-fda-app1/              ← App 1 code repository
+│   ├── mb-1-fda-app2/              ← App 2 code repository (a release of App 1)
+│   ├── mb-1-fda-app3/              ← App 3 code repository
+│   ├── mb-1-fda-deploy/            ← Release image definition (GitHub only)
+│   └── mb-1-fda-project-library/   ← Project library
+├── dev-mb-2-subs\                  ← Business mb-2-subs
+│   ├── mb-2-subs-app1/             ← App 1 code repository
+│   ├── mb-2-subs-app2/             ← App 2 code repository (a release of App 1)
+│   ├── mb-2-subs-app3/             ← App 3 code repository
+│   ├── mb-2-subs-deploy/           ← Release image definition (GitHub only)
+│   └── mb-2-subs-project-library/  ← Project library
 ├── project-library-global\         ← Universal context library for every Anvil app
 │   ├── adr-global/                 ← Architectural decision records
 │   ├── anvil-docs/                 ← Anvil documentation compiled for agents
@@ -108,8 +120,6 @@ C:\dev\
 │   └── docs-platform/              ← Platform research and records: Stripe, schema, statutory justification
 ├── project-template\               ← Skeleton copied into a new project at Step 11
 ├── dev-m3-custom-theme/            ← Material 3 custom theme: code repository and project library
-├── dev-mb-1-fda/                   ← Mybizz Front Desk Assistant project folder
-├── dev-mb-2-subs/                  ← Mybizz subscriptions project folder (not started)
 └── dev-root/                       ← Empty folder
 ```
 
