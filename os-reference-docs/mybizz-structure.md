@@ -31,12 +31,12 @@ The term "mybizz" refers generally to all aspects relating to Mybizz-Live, its p
 
 The Mybizz suite:
 
-| Slug | Product | Kind | State |
-|---|---|---|---|
-| mb-1-fda | Mybizz-FDA, Mybizz Front Desk Assistant | AI solution | Scoped |
-| mb-2-subs | Mybizz-Subs | Platform application | Scoped |
-| mb-3-cs | Mybizz-CS | Platform application | Scoped; in development |
-| mb-4-ecom | Mybizz-Ecom | Platform application | Scoped |
+| Slug | Product | Kind |
+|---|---|---|
+| mb-1-fda | Mybizz-FDA, Mybizz Front Desk Assistant | AI solution |
+| mb-2-subs | Mybizz-Subs | Platform application |
+| mb-3-cs | Mybizz-CS | Platform application |
+| mb-4-ecom | Mybizz-Ecom | Platform application |
 
 The suite design and build method are in `C:\dev\project-library-global\project-suite-scope\mybizz-suite-design.md`.
 

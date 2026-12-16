@@ -23,7 +23,7 @@ What exists in the Mybizz projects and PDLF setup, and the canonical home of eve
 | `mb-2-subs` | Mybizz-Subs | `Projects-Subs` | `C:\dev\dev-mb-2-subs` | [[[mb-2-subs-project-library:docs-local/mb-2-subs-concept]]](C:/dev/dev-mb-2-subs/mb-2-subs-project-library/docs-local/mb-2-subs-concept.md), [[[mb-2-subs-project-library:docs-local/mb-2-subs-architecture-reference]]](C:/dev/dev-mb-2-subs/mb-2-subs-project-library/docs-local/mb-2-subs-architecture-reference.md) |
 | `mb-3-cs` | Mybizz-CS | `Projects-CS` | `C:\dev\dev-mb-3-cs` | [[[mb-3-cs-project-library:mb-3-cs-config]]](C:/dev/dev-mb-3-cs/mb-3-cs-project-library/mb-3-cs-config.md), [[[mb-3-cs-project-library:agents]]](C:/dev/dev-mb-3-cs/mb-3-cs-project-library/AGENTS.md), [[[mb-3-cs-project-library:docs-local/mb-3-cs-concept]]](C:/dev/dev-mb-3-cs/mb-3-cs-project-library/docs-local/mb-3-cs-concept.md), [[[mb-3-cs-project-library:docs-local/mb-3-cs-architecture-reference]]](C:/dev/dev-mb-3-cs/mb-3-cs-project-library/docs-local/mb-3-cs-architecture-reference.md) |
 | `mb-4-ecom` | Mybizz-Ecom | `Projects-Ecom` | `C:\dev\dev-mb-4-ecom` | [[[mb-4-ecom-project-library:docs-local/mb-4-ecom-concept]]](C:/dev/dev-mb-4-ecom/mb-4-ecom-project-library/docs-local/mb-4-ecom-concept.md), [[[mb-4-ecom-project-library:docs-local/mb-4-ecom-architecture-reference]]](C:/dev/dev-mb-4-ecom/mb-4-ecom-project-library/docs-local/mb-4-ecom-architecture-reference.md) |
-| `mb-5-mgmt` | Mybizz management app (App 5) | none until scoped | none until scoped | [[[default:specifications-global/spec-five-app-architecture-model]]](C:/dev/project-library-global/specifications-global/spec-five-app-architecture-model.md) |
+| `mb-5-mgmt` | Mybizz management app (App 5) | `Projects-Mgmt` | `C:\dev\dev-mb-5-mgmt` | [[[mb-5-mgmt-project-library:agents]]](C:/dev/dev-mb-5-mgmt/mb-5-mgmt-project-library/AGENTS.md), [[[default:specifications-global/spec-five-app-architecture-model]]](C:/dev/project-library-global/specifications-global/spec-five-app-architecture-model.md) |
 
 Products, prices and build method: [[[default:project-suite-scope/mybizz-suite-design]]](C:/dev/project-library-global/project-suite-scope/mybizz-suite-design.md).
 
@@ -92,8 +92,3 @@ Products, prices and build method: [[[default:project-suite-scope/mybizz-suite-d
 | David's recurring duties | `C:\data-mybizz-mgt\desktop\developers-duties.md` | Itself |
 | Secrets | `~/.secrets/env` (keys), the password manager (passwords) | Never read by an agent |
 | Account sign-in details | `C:\data-mybizz-mgt\access-info\access-info.md` (holds no secrets) | Itself; Claude reads it to know which accounts exist |
-
-## Open items
-
-- The roles of `Systems-PDLF`, `Systems-OS+Config`, `Mybizz-Business`, `Mybizz-Mktg`, `Mybizz-Video` and `claude-code-setup` are taken from their names; no document defines them.
-- `mb-1-fda`, `mb-2-subs` and `mb-4-ecom` have no `{slug}-config.md`, `{slug}-explainer.md` or `AGENTS.md` yet; PDLF Step 11 creates them.
