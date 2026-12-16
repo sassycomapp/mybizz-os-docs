@@ -1,6 +1,6 @@
 ---
 title: "projects-explainer"
-updated: "2026-12-15"
+updated: "2026-12-16"
 doc-id: "mb-e4ef09b2"
 ---
 # Projects — Explainer
@@ -58,7 +58,7 @@ The work is done by Claude in Claude Code, inside one workspace per project. Dav
 ## 5. What has to happen
 
 - Every PDLF step runs in a new session in its project's workspace, started with the PDLF orchestrator, and ends with a close-out and David's commit.
-- Every open task goes on the one master task list, with why it waits and what releases it; a task that can be done now is done now.
+- Every open task of a project goes in that project library's `planned-work` folder, one file per task; a task with no project home goes on the master task list. Each states why it waits and what releases it; a task that can be done now is done now.
 - Working files are deleted once their work is done, so no stale document misleads a later session.
 - When a protection, a workspace or the Claude app changes, the proof test is run again in every project workspace.
 - When an app changes in Anvil, David pulls it to the PC; when Anvil reports an app out of step with GitHub, David merges and never discards.

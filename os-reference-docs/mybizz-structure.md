@@ -1,7 +1,7 @@
 ---
 title: "mybizz-structure"
 doc-id: "mb-f9263c2f"
-updated: "2026-12-15"
+updated: "2026-12-16"
 ---
 # Mybizz Structure
 
@@ -214,7 +214,7 @@ Note that app4 is not present in the scaffold as app4 is the distributed client 
   
   - "C:\dev\dev-mb-4-ecom\mb-4-ecom-project-library" (Documentation repo)
 
-- "C:\dev\dev-mb-5-mgmt" (created when `mb-5-mgmt` is scoped)
+- "C:\dev\dev-mb-5-mgmt"
   
   - "C:\dev\dev-mb-5-mgmt\mb-5-mgmt" (Code Repo)
   

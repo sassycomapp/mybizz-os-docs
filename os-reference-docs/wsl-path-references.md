@@ -1,56 +1,101 @@
 ---
 title: "wsl-path-references"
 doc-id: "mb-8904e69d"
-updated: "2026-12-02"
+updated: "2026-12-16"
+---
+# WSL Path References
+
+Every folder David or an agent works in, by its WSL path, with what it holds. A folder on `C:\` has the WSL path `/mnt/c/...`. A folder in the Linux home opens from Windows as `\\wsl.localhost\Ubuntu\home\dev-p\...`.
 
 ---
 
-## Skills
+## 1. Claude Code workspaces
 
-```
-\\wsl.localhost\Ubuntu\home\dev-p\.config\opencode\skills
-```
+Each Claude Code session opens in one workspace. What each workspace may write to is in [[[mybizz-os-docs:os-reference-docs/projects-config]]](C:/mybizz/mybizz-os-docs/os-reference-docs/projects-config.md), "Workspaces".
 
-## AGENTS.md
+| WSL path | What it is for |
+|---|---|
+| `~/claude-workspace/Projects-FDA` | Work on `mb-1-fda` (Mybizz-FDA) |
+| `~/claude-workspace/Projects-Subs` | Work on `mb-2-subs` (Mybizz-Subs) |
+| `~/claude-workspace/Projects-CS` | Work on `mb-3-cs` (Mybizz-CS) |
+| `~/claude-workspace/Projects-Ecom` | Work on `mb-4-ecom` (Mybizz-Ecom) |
+| `~/claude-workspace/Projects-Mgmt` | Work on `mb-5-mgmt` (App 5, the Mybizz management app) |
+| `~/claude-workspace/Projects-Global` | Work across projects: global design, audits, setup |
+| `~/claude-workspace/Mybizz-Business`, `Mybizz-Mktg`, `Mybizz-Video` | Business, marketing and film work |
+| `~/claude-workspace/Systems-OS+Config`, `Systems-PDLF` | Work on the operating documents and on PDLF |
+| `~/claude-workspace/claude-code-setup` | Work on the Claude Code setup itself |
 
-```
-\\\wsl.localhost\Ubuntu\home\dev-p\.config\opencode\AGENTS.md
-```
+## 2. Projects
 
-## Cupcake Policies (.rego)
+Each project folder holds the project's Anvil app repositories and its project library. The library holds the project's design, decisions and `planned-work` folder.
 
-```
-\\wsl.localhost\Ubuntu\home\dev-p\.config\cupcake\policies\opencode
-```
+| WSL path | What it holds |
+|---|---|
+| `/mnt/c/dev/dev-mb-1-fda` | `mb-1-fda-app1`, `-app2`, `-app3`, `-deploy`, `mb-1-fda-project-library` |
+| `/mnt/c/dev/dev-mb-2-subs` | `mb-2-subs-app1`, `-app2`, `-app3`, `-deploy`, `mb-2-subs-project-library` |
+| `/mnt/c/dev/dev-mb-3-cs` | `mb-3-cs-app1`, `-app2`, `-app3`, `-deploy`, `mb-3-cs-project-library` |
+| `/mnt/c/dev/dev-mb-4-ecom` | `mb-4-ecom-app1`, `-app2`, `-app3`, `-deploy`, `mb-4-ecom-project-library` |
+| `/mnt/c/dev/dev-mb-5-mgmt` | `mb-5-mgmt` (App 5, the Mybizz management app) and `mb-5-mgmt-project-library` |
+| `/mnt/c/dev/project-library-global` | The one design of every global feature, the suite design, global specifications, ADRs, policies, the test suite and `planned-work` |
+| `/mnt/c/dev/project-template` | The scaffold copied for every new project |
+| `/mnt/c/dev/dev-m3-custom-theme` | The `m3-custom-theme` package every app's design follows |
 
-## Cupcake Plugin
+## 3. PDLF
 
-\\\wsl.localhost\Ubuntu\home\dev-p\.config\opencode\plugin
+| WSL path | What it holds |
+|---|---|
+| `/mnt/c/pdlf` | PDLF, the app factory: `app-factory` (the steps) and `pdlf-library` |
+| `/mnt/c/pdlf/pdlf-library` | PDLF's own documents, decisions, policies and `planned-work` |
+| `/mnt/c/pdlf/pdlf-library/wip` | PDLF working files |
 
-## i-have-adhd
+## 4. Operating documents, business and skills
 
-\\\wsl.localhost\Ubuntu\home\dev-p\.agents\skills\i-have-adhd\SKILL.md  
-\\\wsl.localhost\Ubuntu\home\dev-p\.config\opencode\plugin\i-have-adhd.mjs" 
-\\\wsl.localhost\Ubuntu\home\dev-p\.agents\skills\i-have-adhd\agents\openai.yaml  
-\\\wsl.localhost\Ubuntu\home\dev-p\.agents\skills\i-have-adhd\agents\gemini.toml
+| WSL path | What it holds |
+|---|---|
+| `/mnt/c/mybizz/mybizz-os-docs` | The operating documents: `os-reference-docs` (this file, the docmap, the projects documents) and `operating-procedures` (daily-ops) |
+| `/mnt/c/mybizz/mybizz-config-docs` | The configuration documents of each tool (Claude Code, GBrain, Cupcake, commit-all) |
+| `/mnt/c/data-mybizz-mgt` | The business: `business`, `marketing`, `desktop` (the master task list), `claude-files`, `access-info` (private) |
+| `/mnt/c/data-mybizz-mgt/claude-files` | The only copy of `CLAUDE.md` and the Claude commands; `~/.claude` links to them |
+| `/mnt/c/mybizz/mb-*` | The sources of the operational skills (`mb-close-out`, `mb-form-builder`, `mb-project-docs` and others) |
+| `/mnt/c/mybizz/mb-gbrain-searches` | Claude's GBrain search library |
+| `/mnt/c/mybizz/anvil-agent-references`, `gstack`, `archify`, `minimax-skills`, `matt-pocock-skills-source` | Third-party clones, read only |
 
-## Cupcake - Enable, disable
+## 5. Scripts, logs and temporary files
 
-The procedure is in [[[mybizz-config-docs:cupcake/cupcake-reference|Cupcake reference]]](C:/mybizz/mybizz-config-docs/cupcake/cupcake-reference.md), section "Disabling Cupcake".
+| WSL path | What it holds |
+|---|---|
+| `/mnt/c/mybizz/scripts` | `commit-all.sh`, `sync-gbrain.sh`, `mb-doc-check.py` and `mb-doc-check.sources`, `build-docmap.py`, `pdlf-sql.sh` (the only way to the PDLF ledger), the morning-task and backup scripts |
+| `/mnt/c/mybizz/logs` | Logs: `gbrain-logs`, `github-logs`, `cupcake`, `mb-submit-memory`, `morning-tasks`, `weekly-backup` |
+| `/mnt/c/temp` | Temporary files, including drafts David copies into place |
 
-## GBrain and the memory system (WSL)
+Commit, update GBrain and push everything: `bash /mnt/c/mybizz/scripts/commit-all.sh "message"`. Update GBrain only: `bash /mnt/c/mybizz/scripts/sync-gbrain.sh`.
 
-`\\wsl.localhost\Ubuntu\home\dev-p\gbrain` — the live GBrain install (a Git checkout)  
-`\\wsl.localhost\Ubuntu\home\dev-p\.gbrain` — GBrain settings (contains keys — private)  
-`\\wsl.localhost\Ubuntu\home\dev-p\backups` — pre-upgrade backups and the logs of `commit-all.sh` (private)  
-`\\wsl.localhost\Ubuntu\home\dev-p\memory-governor` — the memory governor  
-`\\wsl.localhost\Ubuntu\home\dev-p\.config\systemd\user` — the governor's two service unit files
+## 6. Claude Code (Linux home)
 
-## Scripts and logs (on C:\)
+| WSL path | What it holds |
+|---|---|
+| `~/.claude/CLAUDE.md` | Link to `/mnt/c/data-mybizz-mgt/claude-files/CLAUDE.md` |
+| `~/.claude/commands` | Links to the Claude commands in `claude-files` |
+| `~/.claude/settings.json` | Claude Code settings, permission rules and sandbox |
+| `~/.claude/skills` | Installed skills |
 
-`C:\mybizz\scripts\` (WSL: `/mnt/c/mybizz/scripts/`): `commit-all.sh`, `sync-gbrain.sh`, `mb-doc-check.py`, `mb-doc-check.sources`, `rollout-repo.sh`, `cutover-block2.sh`, `cutover-block3.sh`, `cutover-rollback.sh`  
-`C:\mybizz\logs\gbrain-logs\` — sync logs  
-`C:\mybizz\logs\mb-submit-memory\` — submission logs
+## 7. OpenCode and Cupcake (Linux home)
 
-Commit, update GBrain and push everything: `bash /mnt/c/mybizz/scripts/commit-all.sh "message"`  
-Run only the GBrain update: `bash /mnt/c/mybizz/scripts/sync-gbrain.sh`
+| WSL path | What it holds |
+|---|---|
+| `~/.config/opencode/AGENTS.md` | OpenCode's agent instructions |
+| `~/.config/opencode/skills` | OpenCode's skills |
+| `~/.config/opencode/plugin` | OpenCode plugins, including Cupcake's and `i-have-adhd.mjs` |
+| `~/.config/cupcake/policies/opencode` | Cupcake policies (`.rego`); enabling and disabling: [[[mybizz-config-docs:cupcake/cupcake-reference\|Cupcake reference]]](C:/mybizz/mybizz-config-docs/cupcake/cupcake-reference.md), "Disabling Cupcake" |
+| `~/.agents/skills/i-have-adhd` | The `i-have-adhd` skill |
+
+## 8. GBrain, memory and tools (Linux home)
+
+| WSL path | What it holds |
+|---|---|
+| `~/gbrain` | The live GBrain install (a Git checkout) |
+| `~/.gbrain` | GBrain settings; holds keys, private |
+| `~/memory-governor` | The memory governor |
+| `~/.config/systemd/user` | The memory governor's two service unit files |
+| `~/backups` | Pre-upgrade backups and the logs of `commit-all.sh`; private |
+| `~/tools/kokoro` | Kokoro, the narration voices for the films |

@@ -1,6 +1,6 @@
 ---
 title: "projects-reference"
-updated: "2026-12-15"
+updated: "2026-12-16"
 doc-id: "mb-b874c721"
 ---
 # Projects — Reference
@@ -14,7 +14,7 @@ What an agent does while working on a Mybizz project or on PDLF. Each procedure 
 3. Never write a file named `CLAUDE.md` or `AGENTS.md`. Draft it in the session's scratchpad and give David one `cp` command that puts it in place.
 4. Never write `~/.claude/settings.json`. Draft it in the scratchpad, show the difference, and give David the `cp` command; then the proof test runs again in each project workspace.
 5. Never commit or push. David commits.
-6. A task that cannot be done now goes on `C:\data-mybizz-mgt\desktop\master-task-list.md`, under its project, with "Why it waits" and "Released by", and David is told. A task that can be done now is done now. No other task list is created.
+6. A project task that cannot be done now goes in the project library's `planned-work` folder, one file per task, with "Why it waits" and "Released by". A task with no project home goes on `C:\data-mybizz-mgt\desktop\master-task-list.md`. David is told of each. A task that can be done now is done now. No other task list is created. A finished task's file or entry is removed.
 7. A working file is deleted when its work is done.
 8. Work with David one item at a time: one step or test, its result, one response.
 9. Write a global design change to `project-library-global` first, then apply it to the project ([[[default:project-suite-scope/mybizz-suite-design]]](C:/dev/project-library-global/project-suite-scope/mybizz-suite-design.md), section 3).
@@ -27,7 +27,7 @@ What an agent does while working on a Mybizz project or on PDLF. Each procedure 
 Owner: [[[pdlf:pdlf-library/docs-local/pdlf-user-manual]]](C:/pdlf/pdlf-library/docs-local/pdlf-user-manual.md).
 
 1. David opens a new session in the project's workspace (`Projects-<name>`).
-2. David starts the orchestrator with `/pdlf-init`, adding the entry point or re-run instruction the master task list gives for that project.
+2. David starts the orchestrator with `/pdlf-init`, adding the entry point or re-run instruction the project's `planned-work` folder gives.
 3. The orchestrator reads the ledger and runs the next step by its reference file, stopping at every gate and decision for David.
 4. At the end of the step the agent stops and asks David to run `/mb-close-out`.
 5. David runs `commit-all.sh` once the session is idle. The next step starts in a new session.
@@ -78,7 +78,7 @@ Owner: [[[mybizz-config-docs:claude-code/claude-code-reference]]](C:/mybizz/mybi
 | PDLF operation | [[[pdlf:pdlf-library/docs-local/pdlf-user-manual]]](C:/pdlf/pdlf-library/docs-local/pdlf-user-manual.md) | Mybizz, current |
 | PDLF orchestrator and re-run | [[[pdlf:app-factory/phase-a-init/a01-reference]]](C:/pdlf/app-factory/phase-a-init/a01-reference.md) | Mybizz, current |
 | Claude Code setup | [[[mybizz-config-docs:claude-code/claude-code-config]]](C:/mybizz/mybizz-config-docs/claude-code/claude-code-config.md) | Anthropic Claude Code, as installed |
-| Open tasks | [[[data-mybizz-mgt:desktop/master-task-list]]](C:/data-mybizz-mgt/desktop/master-task-list.md) | Mybizz, current |
+| Tasks with no other home | [[[data-mybizz-mgt:desktop/master-task-list]]](C:/data-mybizz-mgt/desktop/master-task-list.md) | Mybizz, current |
 | The wider operating system | [[[mybizz-os-docs:os-reference-docs/mybizz-os-explainer]]](C:/mybizz/mybizz-os-docs/os-reference-docs/mybizz-os-explainer.md) | Mybizz, current |
 
 ## Do not

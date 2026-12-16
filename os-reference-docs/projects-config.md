@@ -1,6 +1,6 @@
 ---
 title: "projects-config"
-updated: "2026-12-15"
+updated: "2026-12-16"
 doc-id: "mb-12d8eda0"
 ---
 # Projects — Config
@@ -72,6 +72,7 @@ Products, prices and build method: [[[default:project-suite-scope/mybizz-suite-d
 | `Projects-FDA` | PDLF run of `mb-1-fda` | `C:\dev\dev-mb-1-fda` only |
 | `Projects-Ecom` | PDLF run of `mb-4-ecom` | `C:\dev\dev-mb-4-ecom` only |
 | `Projects-Subs` | PDLF run of `mb-2-subs` | `C:\dev\dev-mb-2-subs` only |
+| `Projects-Mgmt` | Scoping and PDLF run of `mb-5-mgmt` | `C:\dev\dev-mb-5-mgmt` only |
 | `Projects-Global` | Work across projects: global design, audits, this setup | `C:\dev`, `C:\pdlf`, `C:\mybizz`, `C:\data-mybizz-mgt` |
 | `Systems-PDLF` | Building PDLF itself | The global settings' folders |
 | `Systems-OS+Config` | The OS and configuration documents | The global settings' folders |
@@ -86,7 +87,8 @@ Products, prices and build method: [[[default:project-suite-scope/mybizz-suite-d
 | Link and front-matter check | `mb-doc-check`, on every documentation repository listed in `/mnt/c/mybizz/scripts/mb-doc-check.sources` | [[[mybizz-config-docs:mb-doc-check/doc-check-reference]]](C:/mybizz/mybizz-config-docs/mb-doc-check/doc-check-reference.md) |
 | Session close | skill `mb-close-out` | [[[mybizz-config-docs:mb-close-out/mb-close-out-explainer]]](C:/mybizz/mybizz-config-docs/mb-close-out/mb-close-out-explainer.md) |
 | Commit and push | `/mnt/c/mybizz/scripts/commit-all.sh` (documentation and skill repositories, not app repositories) | [[[mybizz-config-docs:commit-all/commit-all-config]]](C:/mybizz/mybizz-config-docs/commit-all/commit-all-config.md), [[[mybizz-os-docs:operating-procedures/commit-all-repositories]]](C:/mybizz/mybizz-os-docs/operating-procedures/commit-all-repositories.md) |
-| The one task list | `C:\data-mybizz-mgt\desktop\master-task-list.md` | Itself |
+| A project's planned work | `{slug}-project-library\planned-work\` (PDLF: `C:\pdlf\pdlf-library\planned-work\`), one file per task | Itself |
+| Tasks with no other home | `C:\data-mybizz-mgt\desktop\master-task-list.md` | Itself |
 | David's recurring duties | `C:\data-mybizz-mgt\desktop\developers-duties.md` | Itself |
 | Secrets | `~/.secrets/env` (keys), the password manager (passwords) | Never read by an agent |
 | Account sign-in details | `C:\data-mybizz-mgt\access-info\access-info.md` (holds no secrets) | Itself; Claude reads it to know which accounts exist |

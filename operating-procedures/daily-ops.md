@@ -1,7 +1,7 @@
 ---
 title: "daily-ops"
 doc-id: "mb-2d7af6f7"
-updated: "2026-12-15"
+updated: "2026-12-16"
 ---
 # Daily Operations — Quick Reference
 
@@ -10,6 +10,26 @@ Your manual, in the order you need it. The reference documents hold the detail.
 ---
 
 ## 1. Start a session
+
+### Start a Claude Code session
+
+1. In the Claude desktop app, Code tab, open a new session in the workspace for the work: `/home/dev-p/claude-workspace/<workspace>`. What each workspace is for, and where it may write: [[[mybizz-os-docs:os-reference-docs/projects-config]]](C:/mybizz/mybizz-os-docs/os-reference-docs/projects-config.md), "Workspaces".
+2. First message: `/session-start <topic>`, where the topic is a project slug (`mb-1-fda`, `mb-2-subs`, `mb-3-cs`, `mb-4-ecom`, `mb-5-mgmt`) or a subject such as `pdlf`.
+3. Check the reply: it must open with a GBrain part, then Read, State, Conflicts and Ready. A reply without the GBrain part has broken the routine; ask Claude to run it again.
+4. A project's next work is in its project library's `planned-work` folder, one file per task. Tasks with no other home are in `C:\data-mybizz-mgt\desktop\master-task-list.md`.
+
+### The development plan: which stage, which workspace
+
+The Mybizz applications are scoped and built in six stages, each complete before the next starts. The stages are defined only in [[[default:project-suite-scope/mybizz-suite-design]]](C:/dev/project-library-global/project-suite-scope/mybizz-suite-design.md), section 3; read it there. Before opening a session, find the stage the work belongs to, then open its workspace:
+
+| Stage | Workspace |
+|---|---|
+| 1. Scope and design the four products | The product's own: `Projects-FDA`, `Projects-Subs`, `Projects-CS`, `Projects-Ecom` |
+| 2. Scope `mb-5-mgmt` | `Projects-Mgmt` |
+| 3. Design the global features, their shared acceptance tests and the one schema | `Projects-Global` |
+| 4. Build the four products | The product's own |
+| 5. Standards audit | `Projects-Global` |
+| 6. Adjust and build `mb-5-mgmt` | `Projects-Mgmt` |
 
 ### Start OpenCode
 
@@ -174,7 +194,7 @@ python3 /mnt/c/mybizz/scripts/build-docmap.py           # shows what would chang
 python3 /mnt/c/mybizz/scripts/build-docmap.py --write   # rewrites the folder trees of docmap.md
 ```
 
-Only the folder trees are rebuilt. Existing descriptions are kept; new folders and files are added marked "(new — add a description)"; entries that no longer exist are removed. Commit the result with `commit-all.sh`.
+`/mb-close-out` runs this at every close-out and writes the new descriptions, so a hand run is needed only between close-outs. Only the folder trees are rebuilt. Existing descriptions are kept; new folders and files are added marked "(new — add a description)"; entries that no longer exist are removed. Commit the result with `commit-all.sh`.
 
 ### TEST mb-doc-check
 

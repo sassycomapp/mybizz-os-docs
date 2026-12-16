@@ -1,13 +1,13 @@
 ---
 title: "docmap"
-updated: "2026-12-15"
+updated: "2026-12-16"
 doc-id: "mb-8a86af5b"
 ---
 # Mybizz Division — Docmap
 
 **Purpose:** the navigation map of the Mybizz division: where every folder lives, what it is for, and where new files go. Agents read this to understand the territory.
 
-**Verified:** 2026-12-15
+**Verified:** 2026-12-16
 
 **Kept current:** `build-docmap.py` rebuilds the folder trees from the real folders (`python3 /mnt/c/mybizz/scripts/build-docmap.py --write`); see [[[mybizz-os-docs:operating-procedures/daily-ops|Daily Ops]]](C:/mybizz/mybizz-os-docs/operating-procedures/daily-ops.md). Repositories, their GitHub names and GBrain sources are listed in [[[mybizz-os-docs:os-reference-docs/repo-organization|Repo Organization]]](C:/mybizz/mybizz-os-docs/os-reference-docs/repo-organization.md); this map does not repeat them.
 
@@ -117,10 +117,13 @@ C:\dev\
 │   ├── specifications-global/      ← Specifications
 │   ├── test-suite/                 ← Test method, catalogue and conformance checks
 │   ├── README.md                   ← What this library is
-│   └── docs-platform/              ← Platform research and records: Stripe, schema, statutory justification
+│   ├── docs-platform/              ← Platform research and records: Stripe, schema, statutory justification
+│   └── planned-work/               ← Planned global work, one file per task
 ├── project-template\               ← Skeleton copied into a new project at Step 11
 ├── dev-m3-custom-theme/            ← Material 3 custom theme: code repository and project library
-└── dev-root/                       ← Empty folder
+└── dev-mb-5-mgmt\                  ← Business mb-5-mgmt: App 5, the Mybizz management app
+    ├── mb-5-mgmt/                  ← App 5 code repository
+    └── mb-5-mgmt-project-library/  ← Project library
 ```
 
 ---
@@ -212,7 +215,7 @@ Repositories and third-party clones are in [[[mybizz-os-docs:os-reference-docs/r
 | [[[mybizz-os-docs:os-reference-docs/repo-organization\|Repo Organization]]](C:/mybizz/mybizz-os-docs/os-reference-docs/repo-organization.md) | `C:\mybizz\mybizz-os-docs\os-reference-docs\repo-organization.md` | Every repository: GitHub name, local paths, GBrain source |
 | [[[mybizz-os-docs:os-reference-docs/mybizz-scope-list\|Mybizz Scope List]]](C:/mybizz/mybizz-os-docs/os-reference-docs/mybizz-scope-list.md) | `C:\mybizz\mybizz-os-docs\os-reference-docs\mybizz-scope-list.md` | What is in scope and what is never referenced |
 | [[[mybizz-os-docs:operating-procedures/daily-ops\|Daily Ops]]](C:/mybizz/mybizz-os-docs/operating-procedures/daily-ops.md) | `C:\mybizz\mybizz-os-docs\operating-procedures\daily-ops.md` | Daily operations |
-| [[[data-mybizz-mgt:desktop/master-task-list\|Master Task List]]](C:/data-mybizz-mgt/desktop/master-task-list.md) | `C:\data-mybizz-mgt\desktop\master-task-list.md` | Current task list |
+| [[[data-mybizz-mgt:desktop/master-task-list\|Master Task List]]](C:/data-mybizz-mgt/desktop/master-task-list.md) | `C:\data-mybizz-mgt\desktop\master-task-list.md` | Tasks with no other home; a project's planned work is in its library's `planned-work` folder |
 | [[[data-mybizz-mgt:desktop/developers-duties\|Developers Duties]]](C:/data-mybizz-mgt/desktop/developers-duties.md) | `C:\data-mybizz-mgt\desktop\developers-duties.md` | Duties the developer carries out by hand |
 | Global `CLAUDE.md` | `~/.claude/CLAUDE.md` (WSL) | Global Claude rules |
 | Global `AGENTS.md` | `~/.config/opencode/AGENTS.md` (WSL) | Global agent rules |
