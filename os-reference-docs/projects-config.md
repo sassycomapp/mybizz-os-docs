@@ -83,7 +83,7 @@ Products, prices and build method: [[[default:project-suite-scope/mybizz-suite-d
 
 | Item | Value | Canonical home |
 |---|---|---|
-| GBrain (knowledge base) | WSL; sources include every documentation repository and the four project libraries | [[[mybizz-config-docs:gbrain/gbrain-config]]](C:/mybizz/mybizz-config-docs/gbrain/gbrain-config.md); source list: `gbrain sources list` |
+| GBrain (knowledge base) | WSL; sources include every documentation repository and the five project libraries | [[[mybizz-config-docs:gbrain/gbrain-config]]](C:/mybizz/mybizz-config-docs/gbrain/gbrain-config.md); source list: `gbrain sources list` |
 | Link and front-matter check | `mb-doc-check`, on every documentation repository listed in `/mnt/c/mybizz/scripts/mb-doc-check.sources` | [[[mybizz-config-docs:mb-doc-check/doc-check-reference]]](C:/mybizz/mybizz-config-docs/mb-doc-check/doc-check-reference.md) |
 | Session close | skill `mb-close-out` | [[[mybizz-config-docs:mb-close-out/mb-close-out-explainer]]](C:/mybizz/mybizz-config-docs/mb-close-out/mb-close-out-explainer.md) |
 | Commit and push | `/mnt/c/mybizz/scripts/commit-all.sh` (documentation and skill repositories, not app repositories) | [[[mybizz-config-docs:commit-all/commit-all-config]]](C:/mybizz/mybizz-config-docs/commit-all/commit-all-config.md), [[[mybizz-os-docs:operating-procedures/commit-all-repositories]]](C:/mybizz/mybizz-os-docs/operating-procedures/commit-all-repositories.md) |

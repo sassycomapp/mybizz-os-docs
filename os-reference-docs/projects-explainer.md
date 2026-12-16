@@ -28,13 +28,13 @@ Every product is an Anvil application, built in five parts: App 1, where the app
 
 PDLF (the Project Development Lifecycle Framework) is the factory that builds the projects. It is a fixed sequence of 46 steps, in phases from discovery to release, with gates where David approves before the work moves on. A ledger database records where each project stands: which steps are complete and which gates are passed.
 
-The work is done by Claude in Claude Code, inside one workspace per project. David is the project manager: he decides intent, approves, runs the commands that change his machine and accounts, and commits. Claude is the engineer and architect.
+The work is done by Claude in Claude Code, inside one workspace per project. David is the project manager: he decides intent, approves, runs `commit-all.sh` and places `CLAUDE.md` files; Claude runs every other command, with his approval. Claude is the engineer and architect.
 
 ## 2. What it can do
 
 - Carry an application from its concept to a released product, one PDLF step per session, with every decision recorded in the project library and every step's state recorded in the ledger.
 - Keep each project's work inside that project: a project workspace can write only to its own project's folder, so one project's session can never damage another's.
-- Remember across sessions: GBrain, the knowledge base, indexes every documentation repository and the four project libraries, so a session searches what earlier sessions decided before reading files.
+- Remember across sessions: GBrain, the knowledge base, indexes every documentation repository and the five project libraries, so a session searches what earlier sessions decided before reading files.
 - Close every session the same way: a close-out writes the session's record and facts, updates the project's documents, and ends with David committing and pushing everything at once.
 - Prove its own safety: a short proof test, run in each workspace, shows that the protections hold.
 

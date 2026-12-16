@@ -237,7 +237,7 @@ It is a reference library that every project reads from. It depends on nothing e
 
 The model of a Mybizz project folder. PDLF's Step 11 copies `dev-(SLUG)/` to `C:\dev\dev-{slug}\` when a new project starts, and adds what the template has and an existing project lacks.
 
-This repository is not a GBrain source and is not covered by the commit hook or `commit-all.sh`. The hook gives every document a permanent `doc-id`; because every new project is a copy of this template, every project would otherwise start with the same identities.
+This repository is not a GBrain source and has no commit hook; `commit-all.sh` commits and pushes it. The hook gives every document a permanent `doc-id`; because every new project is a copy of this template, every project would otherwise start with the same identities.
 
 ### Operating System Documentation
 
