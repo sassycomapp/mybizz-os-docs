@@ -19,7 +19,7 @@ Each Claude Code session opens in one workspace. What each workspace may write t
 | `~/claude-workspace/Projects-Subs` | Work on `mb-2-subs` (Mybizz-Subs) |
 | `~/claude-workspace/Projects-CS` | Work on `mb-3-cs` (Mybizz-CS) |
 | `~/claude-workspace/Projects-Ecom` | Work on `mb-4-ecom` (Mybizz-Ecom) |
-| `~/claude-workspace/Projects-Mgmt` | Work on `mb-5-mgmt` (App 5, the Mybizz management app) |
+| `~/claude-workspace/Projects-Mgmt` | Work on `mb-5-mgmt` (Mgmt, the Mybizz management app) |
 | `~/claude-workspace/Projects-Global` | Work across projects: global design, audits, setup |
 | `~/claude-workspace/Mybizz-Business`, `Mybizz-Mktg`, `Mybizz-Video` | Business, marketing and film work |
 | `~/claude-workspace/Systems-OS+Config`, `Systems-PDLF` | Work on the operating documents and on PDLF |
@@ -35,7 +35,7 @@ Each project folder holds the project's Anvil app repositories and its project l
 | `/mnt/c/dev/dev-mb-2-subs` | `mb-2-subs-app1`, `-app2`, `-app3`, `-deploy`, `mb-2-subs-project-library` |
 | `/mnt/c/dev/dev-mb-3-cs` | `mb-3-cs-app1`, `-app2`, `-app3`, `-deploy`, `mb-3-cs-project-library` |
 | `/mnt/c/dev/dev-mb-4-ecom` | `mb-4-ecom-app1`, `-app2`, `-app3`, `-deploy`, `mb-4-ecom-project-library` |
-| `/mnt/c/dev/dev-mb-5-mgmt` | `mb-5-mgmt` (App 5, the Mybizz management app) and `mb-5-mgmt-project-library` |
+| `/mnt/c/dev/dev-mb-5-mgmt` | `mb-5-mgmt` (Mgmt, the Mybizz management app) and `mb-5-mgmt-project-library` |
 | `/mnt/c/dev/project-library-global` | The one design of every global feature, the suite design, global specifications, ADRs, policies, the test suite and `planned-work` |
 | `/mnt/c/dev/project-template` | The scaffold copied for every new project |
 | `/mnt/c/dev/dev-m3-custom-theme` | The `m3-custom-theme` package every app's design follows |

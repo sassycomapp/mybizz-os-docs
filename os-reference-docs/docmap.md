@@ -118,11 +118,12 @@ C:\dev\
 │   ├── test-suite/                 ← Test method, catalogue and conformance checks
 │   ├── README.md                   ← What this library is
 │   ├── docs-platform/              ← Platform research and records: Stripe, schema, statutory justification
-│   └── planned-work/               ← Planned global work, one file per task
+│   ├── planned-work/               ← Planned global work, one file per task
+│   └── shared-features/            ← Shared features, one folder each
 ├── project-template\               ← Skeleton copied into a new project at Step 11
 ├── dev-m3-custom-theme/            ← Material 3 custom theme: code repository and project library
-└── dev-mb-5-mgmt\                  ← Business mb-5-mgmt: App 5, the Mybizz management app
-    ├── mb-5-mgmt/                  ← App 5 code repository
+└── dev-mb-5-mgmt\                  ← Business mb-5-mgmt: Mgmt, the Mybizz management app
+    ├── mb-5-mgmt/                  ← Mgmt code repository
     └── mb-5-mgmt-project-library/  ← Project library
 ```
 
@@ -162,7 +163,7 @@ Outside the division and never mapped: `C:\_data-not mybizz\`, `C:\_data-mybizz-
 
 | File type | Destination |
 |---|---|
-| Application code | `C:\dev\dev-{slug}\{slug}-app1\` (and `-app2`, `-app3`, `-deploy`); App 5 in `C:\dev\dev-mb-5-mgmt\mb-5-mgmt\` |
+| Application code | `C:\dev\dev-{slug}\{slug}-app1\` (and `-app2`, `-app3`, `-deploy`); Mgmt in `C:\dev\dev-mb-5-mgmt\mb-5-mgmt\` |
 | Project documents | `C:\dev\dev-{slug}\{slug}-project-library\` |
 | Project config, reference and explainer | The project library, written by `/mb-project-docs` |
 | Project working files | `C:\dev\dev-{slug}\wip\` |

@@ -20,11 +20,11 @@ Mybizz (Mybizz-Live Ltd) sells online business software to small businesses. The
 - **Mybizz-FDA** (`mb-1-fda`): an AI front desk for consulting and service businesses.
 - **Mybizz-Subs** (`mb-2-subs`): a platform for businesses that live on memberships and subscriptions.
 - **Mybizz-CS** (`mb-3-cs`): the whole business in one system for consultants and service businesses.
-- **Mybizz-Ecom** (`mb-4-ecom`): a shop for businesses that sell goods online and at the counter.
+- **Mybizz-Ecom** (`mb-4-ecom`): online shop and back-office software for businesses that sell goods online and at the counter.
 
-A fifth project, `mb-5-mgmt`, is Mybizz's own management application (App 5). It is a separate project, and it alone deals with Paddle, through which Mybizz bills its clients.
+A fifth project, `mb-5-mgmt`, is Mybizz's own management application (Mgmt). It is a separate project, and it alone deals with Paddle, through which Mybizz bills its clients.
 
-Every product is an Anvil application, built in five parts: App 1, where the application is developed; App 2, the master template every client instance runs; App 3, the blank copy each new client receives; App 4, one client's own instance on its own server and database; and App 5, the shared management application. A project holds its project library (documents and decisions), App 1, App 2, App 3 and a deploy repository that stays empty until release.
+Every product is an Anvil application, built in five parts: App 1, where the application is developed; App 2, the master template every client instance runs; App 3, the blank copy each new client receives; App 4, one client's own instance on its own server and database; and Mgmt, the shared management application. A project holds its project library (documents and decisions), App 1, App 2, App 3 and a deploy repository that stays empty until release.
 
 PDLF (the Project Development Lifecycle Framework) is the factory that builds the projects. It is a fixed sequence of 46 steps, in phases from discovery to release, with gates where David approves before the work moves on. A ledger database records where each project stands: which steps are complete and which gates are passed.
 

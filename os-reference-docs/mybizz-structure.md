@@ -52,7 +52,7 @@ The mybizz applications are built in Anvil.works. and client instances are hoste
 App1 Is the development environment for App2
 App2 is the master-template and is the dependency to App4
 App3 is the master for cloning out app4 Client instances
-App5 (`mb-5-mgmt`) is the Mybizz-Live management app for managing mybizz client accounts of every project, etc. It is a project of its own.
+`mb-5-mgmt` is the Mybizz-Live management app for managing mybizz client accounts of every project, etc. It is a project of its own.
 
 App4 has no code of its own. It holds its own data tables in its own PostgreSQL database, in Mybizz's Ubicloud managed PostgreSQL service. App4 runs on the Anvil App Server, on a Mybizz Hetzner application server.
 
