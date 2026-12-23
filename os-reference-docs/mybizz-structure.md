@@ -38,7 +38,7 @@ The Mybizz suite:
 | mb-3-cs | Mybizz-CS | Platform application |
 | mb-4-ecom | Mybizz-Ecom | Platform application |
 
-The suite design and build method are in `C:\dev\project-library-global\project-suite-scope\mybizz-suite-design.md`.
+The suite design and build method are in `C:\dev\project-library-global\docs-platform\project-suite-scope\mybizz-suite-design.md`.
 
 ## Mybizz basic business structure
 

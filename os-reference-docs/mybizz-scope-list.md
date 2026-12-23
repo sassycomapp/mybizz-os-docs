@@ -61,7 +61,7 @@ Transient working state (regenerated, wiped, or rewritten — never referenceabl
 "C:\mybizz\logs"
 "C:\pdlf\output"
 any folder named WIP or wip, at any depth (includes "C:\data-mybizz-mgt\WIP")
-any folder named temp, temp-*, workspace, pdlf-temp, or Frontmatter-prompts, at any
+any folder named temp, temp-*, workspace, or Frontmatter-prompts, at any
 depth (includes "C:\data-mybizz-mgt\temp")
 
 Notes:

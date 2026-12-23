@@ -20,7 +20,7 @@ Your manual, in the order you need it. The reference documents hold the detail.
 
 ### The development plan: which stage, which workspace
 
-The Mybizz applications are scoped and built in six stages, each complete before the next starts. The stages are defined only in [[[default:project-suite-scope/mybizz-suite-design]]](C:/dev/project-library-global/project-suite-scope/mybizz-suite-design.md), section 3; read it there. Before opening a session, find the stage the work belongs to, then open its workspace:
+The Mybizz applications are scoped and built in six stages, each complete before the next starts. The stages are defined only in [[[default:docs-platform/project-suite-scope/mybizz-suite-design]]](C:/dev/project-library-global/docs-platform/project-suite-scope/mybizz-suite-design.md), section 3; read it there. Before opening a session, find the stage the work belongs to, then open its workspace:
 
 | Stage | Workspace |
 |---|---|

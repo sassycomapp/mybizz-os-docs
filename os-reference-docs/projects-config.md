@@ -25,7 +25,7 @@ What exists in the Mybizz projects and PDLF setup, and the canonical home of eve
 | `mb-4-ecom` | Mybizz-Ecom | `Projects-Ecom` | `C:\dev\dev-mb-4-ecom` | [[[mb-4-ecom-project-library:docs-local/mb-4-ecom-concept]]](C:/dev/dev-mb-4-ecom/mb-4-ecom-project-library/docs-local/mb-4-ecom-concept.md), [[[mb-4-ecom-project-library:docs-local/mb-4-ecom-architecture-reference]]](C:/dev/dev-mb-4-ecom/mb-4-ecom-project-library/docs-local/mb-4-ecom-architecture-reference.md) |
 | `mb-5-mgmt` | Mybizz management app (Mgmt) | `Projects-Mgmt` | `C:\dev\dev-mb-5-mgmt` | [[[mb-5-mgmt-project-library:agents]]](C:/dev/dev-mb-5-mgmt/mb-5-mgmt-project-library/AGENTS.md), [[[default:specifications-global/spec-five-app-architecture-model]]](C:/dev/project-library-global/specifications-global/spec-five-app-architecture-model.md) |
 
-Products, prices and build method: [[[default:project-suite-scope/mybizz-suite-design]]](C:/dev/project-library-global/project-suite-scope/mybizz-suite-design.md).
+Products, prices and build method: [[[default:docs-platform/project-suite-scope/mybizz-suite-design]]](C:/dev/project-library-global/docs-platform/project-suite-scope/mybizz-suite-design.md).
 
 ## Repositories
 
@@ -34,7 +34,7 @@ Products, prices and build method: [[[default:project-suite-scope/mybizz-suite-d
 | Repositories of each project | `{slug}-project-library`, `{slug}-app1`, `{slug}-app2`, `{slug}-app3`, `{slug}-deploy` | [[[mybizz-os-docs:os-reference-docs/repo-organization]]](C:/mybizz/mybizz-os-docs/os-reference-docs/repo-organization.md) (every repository, GitHub address, branch, GBrain source) |
 | Five-app structure | App 1 to App 5 | [[[default:specifications-global/spec-five-app-architecture-model]]](C:/dev/project-library-global/specifications-global/spec-five-app-architecture-model.md), [[[default:specifications-global/spec-client-app-and-deploy]]](C:/dev/project-library-global/specifications-global/spec-client-app-and-deploy.md) |
 | Names of apps, repositories and parties | — | [[[default:specifications-global/spec-nomenclature]]](C:/dev/project-library-global/specifications-global/spec-nomenclature.md) |
-| Shared design, schema, specifications, ADRs, policies | `C:\dev\project-library-global` | [[[default:project-suite-scope/mybizz-suite-design]]](C:/dev/project-library-global/project-suite-scope/mybizz-suite-design.md), section 6 |
+| Shared design, schema, specifications, ADRs, policies | `C:\dev\project-library-global` | [[[default:docs-platform/project-suite-scope/mybizz-suite-design]]](C:/dev/project-library-global/docs-platform/project-suite-scope/mybizz-suite-design.md), section 6 |
 | App dependencies (theme, routing) | `m3-custom-theme`, Anvil Routing | Each app's `anvil.yaml`; the check is PDLF Step 11 ([[[pdlf:app-factory/phase-b-discover-and-define/b11-reference]]](C:/pdlf/app-factory/phase-b-discover-and-define/b11-reference.md), item 10) |
 | Folder and document map of the whole system | — | [[[mybizz-os-docs:os-reference-docs/docmap]]](C:/mybizz/mybizz-os-docs/os-reference-docs/docmap.md), [[[mybizz-os-docs:os-reference-docs/mybizz-structure]]](C:/mybizz/mybizz-os-docs/os-reference-docs/mybizz-structure.md) |
 
@@ -59,7 +59,7 @@ Products, prices and build method: [[[default:project-suite-scope/mybizz-suite-d
 | David's standing instructions | `~/.claude/CLAUDE.md` | Itself |
 | Workspaces root | `/home/dev-p/claude-workspace` | This document |
 | Project workspace contents | `.claude/settings.local.json` (writes only to its own business folder) and `CLAUDE.md` (loads the project library's `AGENTS.md`) | Settings: [[[mybizz-config-docs:claude-code/claude-code-config]]](C:/mybizz/mybizz-config-docs/claude-code/claude-code-config.md) |
-| Agent rules of a project | `{slug}-project-library/AGENTS.md` | The project library; written by PDLF Step 11 where missing |
+| Agent rules of a project | `{slug}-project-library/AGENTS.md` | The project library; drafted by Claude, put in place by David |
 | Protection of `CLAUDE.md` and `AGENTS.md` | `/mnt/c/mybizz/scripts/protected-files-hook.sh` (refuses every agent write) | [[[mybizz-config-docs:claude-code/claude-code-config]]](C:/mybizz/mybizz-config-docs/claude-code/claude-code-config.md) |
 | Skill check | `/mnt/c/mybizz/scripts/verify-claude-skills.sh` | [[[mybizz-config-docs:claude-code/claude-code-reference]]](C:/mybizz/mybizz-config-docs/claude-code/claude-code-reference.md) |
 

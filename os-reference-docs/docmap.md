@@ -111,13 +111,13 @@ C:\dev\
 │   ├── anvil-docs/                 ← Anvil documentation compiled for agents
 │   ├── docs-standard-global/       ← Document standards
 │   ├── policy-global/              ← Policies
-│   ├── project-suite-scope/        ← Suite design: products, build method
 │   ├── rules-cupcake-global/       ← Source rules for Cupcake
 │   ├── security-global/            ← Security documents
 │   ├── specifications-global/      ← Specifications
 │   ├── test-suite/                 ← Test method, catalogue and conformance checks
 │   ├── README.md                   ← What this library is
 │   ├── docs-platform/              ← Platform research and records: Stripe, schema, statutory justification
+│   │   └── project-suite-scope/    ← Suite design: products, build method
 │   ├── planned-work/               ← Planned global work, one file per task
 │   └── shared-features/            ← Shared features, one folder each
 ├── dev-m3-custom-theme/            ← Material 3 custom theme: code repository and project library
