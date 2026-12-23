@@ -7,7 +7,7 @@ doc-id: "mb-8a86af5b"
 
 **Purpose:** the navigation map of the Mybizz division: where every folder lives, what it is for, and where new files go. Agents read this to understand the territory.
 
-**Verified:** 2026-12-16
+**Verified:** 2026-12-23
 
 **Kept current:** `build-docmap.py` rebuilds the folder trees from the real folders (`python3 /mnt/c/mybizz/scripts/build-docmap.py --write`); see [[[mybizz-os-docs:operating-procedures/daily-ops|Daily Ops]]](C:/mybizz/mybizz-os-docs/operating-procedures/daily-ops.md). Repositories, their GitHub names and GBrain sources are listed in [[[mybizz-os-docs:os-reference-docs/repo-organization|Repo Organization]]](C:/mybizz/mybizz-os-docs/os-reference-docs/repo-organization.md); this map does not repeat them.
 
@@ -79,51 +79,63 @@ Where applications are developed. Each business has one project folder, `dev-{sl
 
 ```
 C:\dev\
-├── dev-mb-3-cs\                    ← Business mb-3-cs
-│   ├── mb-3-cs-app1/               ← App 1 code repository
-│   ├── mb-3-cs-app2/               ← App 2 code repository (a release of App 1)
-│   ├── mb-3-cs-app3/               ← App 3 code repository
-│   ├── mb-3-cs-deploy/             ← Release image definition (GitHub only)
-│   ├── mb-3-cs-project-library/    ← Project library
-│   ├── wip/                        ← Project working files
-│   └── README.md                   ← What this project folder is
-├── dev-mb-4-ecom\                  ← Business mb-4-ecom
-│   ├── mb-4-ecom-app1/             ← App 1 code repository
-│   ├── mb-4-ecom-app2/             ← App 2 code repository (a release of App 1)
-│   ├── mb-4-ecom-app3/             ← App 3 code repository
-│   ├── mb-4-ecom-deploy/           ← Release image definition (GitHub only)
-│   ├── mb-4-ecom-project-library/  ← Project library
-│   └── README.md                   ← What this project folder is
-├── dev-mb-1-fda\                   ← Business mb-1-fda
-│   ├── mb-1-fda-app1/              ← App 1 code repository
-│   ├── mb-1-fda-app2/              ← App 2 code repository (a release of App 1)
-│   ├── mb-1-fda-app3/              ← App 3 code repository
-│   ├── mb-1-fda-deploy/            ← Release image definition (GitHub only)
-│   └── mb-1-fda-project-library/   ← Project library
-├── dev-mb-2-subs\                  ← Business mb-2-subs
-│   ├── mb-2-subs-app1/             ← App 1 code repository
-│   ├── mb-2-subs-app2/             ← App 2 code repository (a release of App 1)
-│   ├── mb-2-subs-app3/             ← App 3 code repository
-│   ├── mb-2-subs-deploy/           ← Release image definition (GitHub only)
-│   └── mb-2-subs-project-library/  ← Project library
-├── project-library-global\         ← Universal context library for every Anvil app
-│   ├── adr-global/                 ← Architectural decision records
-│   ├── anvil-docs/                 ← Anvil documentation compiled for agents
-│   ├── docs-standard-global/       ← Document standards
-│   ├── policy-global/              ← Policies
-│   ├── rules-cupcake-global/       ← Source rules for Cupcake
-│   ├── security-global/            ← Security documents
-│   ├── specifications-global/      ← Specifications
-│   ├── test-suite/                 ← Test method, catalogue and conformance checks
-│   ├── README.md                   ← What this library is
-│   ├── docs-platform/              ← Platform research and records: Stripe, schema, statutory justification
-│   │   └── project-suite-scope/    ← Suite design: products, build method
-│   ├── planned-work/               ← Planned global work, one file per task
-│   └── shared-features/            ← Shared features, one folder each
-├── dev-m3-custom-theme/            ← Material 3 custom theme: code repository and project library
-└── dev-mb-5-mgmt\                  ← Business mb-5-mgmt: Mgmt, the Mybizz management app
-    ├── mb-5-mgmt/                  ← Mgmt code repository
-    └── mb-5-mgmt-project-library/  ← Project library
+├── dev-mb-3-cs\                                 ← Business mb-3-cs
+│   ├── mb-3-cs-app1/                            ← App 1 code repository
+│   ├── mb-3-cs-app2/                            ← App 2 code repository (a release of App 1)
+│   ├── mb-3-cs-app3/                            ← App 3 code repository
+│   ├── mb-3-cs-deploy/                          ← Release image definition (GitHub only)
+│   ├── mb-3-cs-project-library/                 ← Project library
+│   ├── wip/                                     ← Project working files
+│   └── README.md                                ← What this project folder is
+├── dev-mb-4-ecom\                               ← Business mb-4-ecom
+│   ├── mb-4-ecom-app1/                          ← App 1 code repository
+│   ├── mb-4-ecom-app2/                          ← App 2 code repository (a release of App 1)
+│   ├── mb-4-ecom-app3/                          ← App 3 code repository
+│   ├── mb-4-ecom-deploy/                        ← Release image definition (GitHub only)
+│   ├── mb-4-ecom-project-library/               ← Project library
+│   └── README.md                                ← What this project folder is
+├── dev-mb-1-fda\                                ← Business mb-1-fda
+│   ├── mb-1-fda-app1/                           ← App 1 code repository
+│   ├── mb-1-fda-app2/                           ← App 2 code repository (a release of App 1)
+│   ├── mb-1-fda-app3/                           ← App 3 code repository
+│   ├── mb-1-fda-deploy/                         ← Release image definition (GitHub only)
+│   └── mb-1-fda-project-library/                ← Project library
+├── dev-mb-2-subs\                               ← Business mb-2-subs
+│   ├── mb-2-subs-app1/                          ← App 1 code repository
+│   ├── mb-2-subs-app2/                          ← App 2 code repository (a release of App 1)
+│   ├── mb-2-subs-app3/                          ← App 3 code repository
+│   ├── mb-2-subs-deploy/                        ← Release image definition (GitHub only)
+│   └── mb-2-subs-project-library/               ← Project library
+├── project-library-global\                      ← Universal context library for every Anvil app
+│   ├── adr-global/                              ← Architectural decision records
+│   ├── anvil-docs/                              ← Anvil documentation compiled for agents
+│   ├── docs-standard-global/                    ← Document standards
+│   ├── policy-global/                           ← Policies
+│   ├── rules-cupcake-global/                    ← Source rules for Cupcake
+│   ├── security-global/                         ← Security documents
+│   ├── specifications-global/                   ← Specifications
+│   ├── test-suite/                              ← Test method, catalogue and conformance checks
+│   ├── README.md                                ← What this library is
+│   ├── docs-platform/                           ← Platform research and records: Stripe, schema, statutory justification
+│   │   ├── project-suite-scope/                 ← Suite design: products, build method
+│   │   ├── authoritative-schema.md              ← Database schema rules, column types, shared tables
+│   │   ├── mo-ui-production.md                  ← Method for designing, building and checking forms
+│   │   ├── mybizz-stripe-research.md            ← Stripe operations research
+│   │   ├── statutory-justification-register.md  ← Financial ADRs and their statutory justification
+│   │   ├── stripe-client-notices.md             ← English text of Stripe notices shown to clients
+│   │   ├── stripe-config.md                     ← Stripe settings and values
+│   │   ├── stripe-explainer.md                  ← How payments and tax work, and why
+│   │   ├── stripe-learnings.md                  ← Verified Stripe behaviour
+│   │   ├── stripe-reference.md                  ← How the Stripe implementation works
+│   │   └── ux-ai/                               ← Empty folder
+│   ├── planned-work/                            ← Planned global work, one file per task
+│   └── shared-features/                         ← Shared features, one folder each
+├── dev-m3-custom-theme/                         ← Material 3 custom theme: code repository and project library
+├── dev-mb-5-mgmt\                               ← Business mb-5-mgmt: Mgmt, the Mybizz management app
+│   ├── mb-5-mgmt/                               ← Mgmt code repository
+│   └── mb-5-mgmt-project-library/               ← Project library
+├── dev-my-probe/                                ← My-probe specification drafts
+└── dev-root/                                    ← Empty folder
 ```
 
 ---
