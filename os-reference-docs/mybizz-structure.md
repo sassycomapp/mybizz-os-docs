@@ -1,7 +1,7 @@
 ---
 title: "mybizz-structure"
 doc-id: "mb-f9263c2f"
-updated: "2026-12-16"
+updated: "2026-12-23"
 ---
 # Mybizz Structure
 
@@ -96,7 +96,7 @@ Mybizz has several projects, and all projects follow the same standard format:
     * `{slug}-deploy` — Deployment repository (the release image definition, GitHub only)
     * `{slug}-project-library` — Documentation repository
       * Contains all context files canonical to the specific business project
-      * `project-library` structure is determined by `project-template`
+      * `project-library` structure is the list of standard folders in [[[pdlf:app-factory/phase-b-discover-and-define/b11-config|Step 11 Configuration]]](C:/pdlf/app-factory/phase-b-discover-and-define/b11-config.md)
 
 ### Active Project & Global Folders
 
@@ -106,7 +106,6 @@ Mybizz has several projects, and all projects follow the same standard format:
 * `C:\dev\dev-mb-4-ecom` — Business project parent folder
 * `C:\dev\dev-m3-custom-theme` — Google Material 3 custom theme developed by Mybizz for Mybizz applications built in Anvil.works
 * `C:\dev\project-library-global` — Common business project documentation repository. Contains all context files (excluding business and marketing files) relevant to all projects belonging to Mybizz. No content here relates to any specific business project.
-* `C:\dev\project-template` — The model of a Mybizz project folder. PDLF's Step 11 copies `dev-(SLUG)/` to `C:\dev\dev-{slug}\` when a new project starts, and adds what the template has and an existing project lacks.
 
 ---
 
@@ -230,14 +229,6 @@ Shared standards library, referenced by every Mybizz project — global ADRs, po
 specifications, document standards and the test suite that apply across the whole division, not to any single project.
 
 It is a reference library that every project reads from. It depends on nothing else.
-
-#### Project Template
-
-"C:\dev\project-template" (See also:"C:\dev\project-template\README.md" )
-
-The model of a Mybizz project folder. PDLF's Step 11 copies `dev-(SLUG)/` to `C:\dev\dev-{slug}\` when a new project starts, and adds what the template has and an existing project lacks.
-
-This repository is not a GBrain source and has no commit hook; `commit-all.sh` commits and pushes it. The hook gives every document a permanent `doc-id`; because every new project is a copy of this template, every project would otherwise start with the same identities.
 
 ### Operating System Documentation
 

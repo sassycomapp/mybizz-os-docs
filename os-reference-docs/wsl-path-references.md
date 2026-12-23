@@ -1,7 +1,7 @@
 ---
 title: "wsl-path-references"
 doc-id: "mb-8904e69d"
-updated: "2026-12-16"
+updated: "2026-12-23"
 ---
 # WSL Path References
 
@@ -37,7 +37,6 @@ Each project folder holds the project's Anvil app repositories and its project l
 | `/mnt/c/dev/dev-mb-4-ecom` | `mb-4-ecom-app1`, `-app2`, `-app3`, `-deploy`, `mb-4-ecom-project-library` |
 | `/mnt/c/dev/dev-mb-5-mgmt` | `mb-5-mgmt` (Mgmt, the Mybizz management app) and `mb-5-mgmt-project-library` |
 | `/mnt/c/dev/project-library-global` | The one design of every global feature, the suite design, global specifications, ADRs, policies, the test suite and `planned-work` |
-| `/mnt/c/dev/project-template` | The scaffold copied for every new project |
 | `/mnt/c/dev/dev-m3-custom-theme` | The `m3-custom-theme` package every app's design follows |
 
 ## 3. PDLF

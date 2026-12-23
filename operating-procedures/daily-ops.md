@@ -1,7 +1,7 @@
 ---
 title: "daily-ops"
 doc-id: "mb-2d7af6f7"
-updated: "2026-12-16"
+updated: "2026-12-23"
 ---
 # Daily Operations — Quick Reference
 
@@ -118,9 +118,9 @@ bash /mnt/c/mybizz/scripts/commit-all.sh "what you did"
 
 It commits every repository on the commit-all list, updates GBrain and pushes. The commit hook (`mb-doc-check`) runs inside every commit; never skip it with `--no-verify`. To see first what would be committed: `bash /mnt/c/mybizz/scripts/commit-all.sh --status`. Procedure: [[[mybizz-os-docs:operating-procedures/commit-all-repositories]]](C:/mybizz/mybizz-os-docs/operating-procedures/commit-all-repositories.md).
 
-### Template projects
+### New projects
 
-New projects start from `C:\dev\project-template`, copied by hand when required.
+David makes a new project's folders by hand, from the list of standard folders in [[[pdlf:app-factory/phase-b-discover-and-define/b11-config|Step 11 Configuration]]](C:/pdlf/app-factory/phase-b-discover-and-define/b11-config.md). PDLF's Step 11 checks them.
 
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "projects-config"
-updated: "2026-12-16"
+updated: "2026-12-23"
 doc-id: "mb-12d8eda0"
 ---
 # Projects — Config
@@ -35,7 +35,6 @@ Products, prices and build method: [[[default:project-suite-scope/mybizz-suite-d
 | Five-app structure | App 1 to App 5 | [[[default:specifications-global/spec-five-app-architecture-model]]](C:/dev/project-library-global/specifications-global/spec-five-app-architecture-model.md), [[[default:specifications-global/spec-client-app-and-deploy]]](C:/dev/project-library-global/specifications-global/spec-client-app-and-deploy.md) |
 | Names of apps, repositories and parties | — | [[[default:specifications-global/spec-nomenclature]]](C:/dev/project-library-global/specifications-global/spec-nomenclature.md) |
 | Shared design, schema, specifications, ADRs, policies | `C:\dev\project-library-global` | [[[default:project-suite-scope/mybizz-suite-design]]](C:/dev/project-library-global/project-suite-scope/mybizz-suite-design.md), section 6 |
-| Project scaffold | `C:\dev\project-template` | [[[mybizz-os-docs:os-reference-docs/mybizz-structure]]](C:/mybizz/mybizz-os-docs/os-reference-docs/mybizz-structure.md) |
 | App dependencies (theme, routing) | `m3-custom-theme`, Anvil Routing | Each app's `anvil.yaml`; the check is PDLF Step 11 ([[[pdlf:app-factory/phase-b-discover-and-define/b11-reference]]](C:/pdlf/app-factory/phase-b-discover-and-define/b11-reference.md), item 10) |
 | Folder and document map of the whole system | — | [[[mybizz-os-docs:os-reference-docs/docmap]]](C:/mybizz/mybizz-os-docs/os-reference-docs/docmap.md), [[[mybizz-os-docs:os-reference-docs/mybizz-structure]]](C:/mybizz/mybizz-os-docs/os-reference-docs/mybizz-structure.md) |
 

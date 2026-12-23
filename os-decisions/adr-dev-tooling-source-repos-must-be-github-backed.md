@@ -1,7 +1,7 @@
 ---
 title: "adr-dev-tooling-source-repos-must-be-github-backed"
 doc-id: "mb-6b7f097f"
-updated: "2026-10-23"
+updated: "2026-12-23"
 ---
 # Every MyBizz Repository Is GitHub-Backed
 
@@ -22,7 +22,6 @@ Every MyBizz repository, for documents, tools or application code, lives on Davi
 | Repository function | GitHub repository type |
 |---|---|
 | A live tool, document set or application, developed in place | A normal repository |
-| A scaffold copied to start new projects (`project-template`) | A normal repository that is only ever copied |
 
 Every repository is public, so that Claude can read it.
 

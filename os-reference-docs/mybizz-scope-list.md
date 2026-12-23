@@ -1,7 +1,7 @@
 ---
 title: "mybizz-scope-list"
 doc-id: "mb-a5a87568"
-updated: "2026-12-15"
+updated: "2026-12-23"
 
 ---
 
@@ -63,12 +63,6 @@ Transient working state (regenerated, wiped, or rewritten — never referenceabl
 any folder named WIP or wip, at any depth (includes "C:\data-mybizz-mgt\WIP")
 any folder named temp, temp-*, workspace, pdlf-temp, or Frontmatter-prompts, at any
 depth (includes "C:\data-mybizz-mgt\temp")
-
-Disposable and template projects:
-
-"C:\dev\project-template" (template source; real projects receive their content at Step 11 init)
-
-
 
 Notes:
 

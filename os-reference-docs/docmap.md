@@ -1,6 +1,6 @@
 ---
 title: "docmap"
-updated: "2026-12-16"
+updated: "2026-12-23"
 doc-id: "mb-8a86af5b"
 ---
 # Mybizz Division — Docmap
@@ -120,7 +120,6 @@ C:\dev\
 │   ├── docs-platform/              ← Platform research and records: Stripe, schema, statutory justification
 │   ├── planned-work/               ← Planned global work, one file per task
 │   └── shared-features/            ← Shared features, one folder each
-├── project-template\               ← Skeleton copied into a new project at Step 11
 ├── dev-m3-custom-theme/            ← Material 3 custom theme: code repository and project library
 └── dev-mb-5-mgmt\                  ← Business mb-5-mgmt: Mgmt, the Mybizz management app
     ├── mb-5-mgmt/                  ← Mgmt code repository

@@ -1,7 +1,7 @@
 ---
 title: "repo-organization"
 doc-id: "mb-f38fd0aa"
-updated: "2026-12-16"
+updated: "2026-12-23"
 
 ---
 
@@ -53,7 +53,6 @@ Correlation table of every Git repository on the machine: its GitHub repository,
 | mybizz-scripts | C:\mybizz\scripts | /mnt/c/mybizz/scripts | — | Yes | Fallback home | No |
 | pdlf | C:\pdlf | /mnt/c/pdlf | pdlf (federated) | Yes | Fallback home | Yes |
 | project-library-global | C:\dev\project-library-global | /mnt/c/dev/project-library-global | default (federated) | Yes | Fallback home | Yes |
-| project-template | C:\dev\project-template | /mnt/c/dev/project-template | — | No | — | No |
 
 ## Third-party clones (read-only)
 
@@ -75,7 +74,7 @@ Correlation table of every Git repository on the machine: its GitHub repository,
 
 **Application code is not in GBrain.** Agents read application code directly from the app folder, which is always current; an index of it would go stale between syncs.
 
-**OpenCode project:** `Yes` for every repository an agent works in. App 2 of each business is a release of App 1, so no agent works in it. `project-template` is only ever copied. Third-party clones are read, never worked in. Two OpenCode entries are not repositories: `/`, OpenCode's own entry for folders outside any repository, and `/home/dev-p`, used only for Cupcake's skills-folder check.
+**OpenCode project:** `Yes` for every repository an agent works in. App 2 of each business is a release of App 1, so no agent works in it. Third-party clones are read, never worked in. Two OpenCode entries are not repositories: `/`, OpenCode's own entry for folders outside any repository, and `/home/dev-p`, used only for Cupcake's skills-folder check.
 
 **Cupcake:** `Fallback home` means the folder has no `.cupcake` skeleton, so Cupcake evaluates every agent action there through `~/.config/cupcake/fallback`, and every global rule applies. No project folder carries a skeleton. The one skeleton is `~/.cupcake`, the folder holding Cupcake's programs, which serves sessions started in `/home/dev-p`. `—` means no agent works there.
 
@@ -87,6 +86,6 @@ Correlation table of every Git repository on the machine: its GitHub repository,
 
 **Note on `anvil-agent-references-code`:** this source is a read-only clone of Anvil's own public repository, `github.com/anvil-works/anvil-agent-references`, at `C:\mybizz\anvil-agent-references`. Anvil publishes it. It is not one of the developer's repositories, and it has no GitHub repository of the developer's own. It is separate from `anvil-docs` in the source `default` (`project-library-global`), which is the developer's own compilation of Anvil documentation. The `-code` in its source id distinguishes it from the developer's own documentation folder `anvil-agent-references/` in `mybizz-config-docs`. The source is isolated, so it is searched only when named explicitly. It is updated by hand (`git -C /mnt/c/mybizz/anvil-agent-references pull`); the standing sync script does not pull.
 
-**Commit hook and `commit-all.sh`:** they apply to every documentation repository: `default`, `mb-1-fda-project-library`, `mb-2-subs-project-library`, `mb-3-cs-project-library`, `mb-5-mgmt-project-library`, `mb-4-ecom-project-library`, `mb-archify-scope`, `mb-close-out`, `mb-compile-rules`, `mb-form-builder`, `mb-memory-system-diagnostic`, `mb-project-docs`, `mb-sentinel-review`, `mb-submit-memory`, `mb-sysdoc-creator`, `mybizz-config-docs`, `mybizz-os-docs`, `data-mybizz-mgt` and `pdlf`. `commit-all.sh` also covers the scripts repository, `mybizz-scripts`, and `project-template`. `project-template` has no commit hook, because every project library is copied from it and a document code written there would be shared by every copy. They do not cover `mb-gbrain-searches`, whose own script commits and pushes it so that the hook never rewrites the recorded GBrain output. They do not cover the app code repositories, the Anvil clone, `gbrain-repo` or the memory governor's folder.
+**Commit hook and `commit-all.sh`:** they apply to every documentation repository: `default`, `mb-1-fda-project-library`, `mb-2-subs-project-library`, `mb-3-cs-project-library`, `mb-5-mgmt-project-library`, `mb-4-ecom-project-library`, `mb-archify-scope`, `mb-close-out`, `mb-compile-rules`, `mb-form-builder`, `mb-memory-system-diagnostic`, `mb-project-docs`, `mb-sentinel-review`, `mb-submit-memory`, `mb-sysdoc-creator`, `mybizz-config-docs`, `mybizz-os-docs`, `data-mybizz-mgt` and `pdlf`. `commit-all.sh` also covers the scripts repository, `mybizz-scripts`. They do not cover `mb-gbrain-searches`, whose own script commits and pushes it so that the hook never rewrites the recorded GBrain output. They do not cover the app code repositories, the Anvil clone, `gbrain-repo` or the memory governor's folder.
 
 **Branch:** every repository works on `main`, except the Anvil app code repositories, which work on `master` because Anvil syncs that branch.
