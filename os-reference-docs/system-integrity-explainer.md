@@ -1,7 +1,7 @@
 ---
 title: "system-integrity-explainer"
 doc-id: "mb-91e45ce5"
-updated: "2026-10-23"
+updated: "2026-12-25"
 ---
 # System Integrity — Explainer
 
@@ -206,7 +206,6 @@ The distinction that matters: a rule written in `AGENTS.md` is a request the age
 
 - `mg-grant` opens a folder outside the project for a set number of writes.
 - `net-grant` opens a website for a set number of fetches.
-- `git-grant` allows a set number of commits, pushes or merges in one repository.
 
 A grant expires after a fixed time (30 minutes by default) or when its count runs out. Each allowed write uses one unit of its own grant only. A blocked write uses none. The agent can never issue a grant itself.
 
@@ -542,11 +541,10 @@ With `--status` it only shows what would be committed and changes nothing.
   - Any integrity system that finds a newer version notifies the developer and asks.
   - The developer decides whether and when to upgrade, and runs the upgrade.
 - **Grants are requested, in the standard form.**
-  - When an integrity system needs to write outside its project, reach a website or act on a repository, it stops. It gives the developer the exact grant line to paste in the WSL terminal, with the narrowest folder, domain or repository and the smallest count the work needs.
+  - When an integrity system needs to write outside its project or reach a website, it stops. It gives the developer the exact grant line to paste in the WSL terminal, with the narrowest folder or domain and the smallest count the work needs.
   - The line formats are fixed in [[[mybizz-os-docs:operating-procedures/grant-paths]]](C:/mybizz/mybizz-os-docs/operating-procedures/grant-paths.md):
     - `mg-grant --path <folder> --count N` to write in a folder;
     - `net-grant --domain <domain> --count N` to reach a website;
-    - `git-grant`, in the form given in Cupcake's reference, to act on a repository.
   - When the work finishes before the grant expires, it gives the matching revoke line: `mg-revoke --path <folder>` or `net-revoke --domain <domain>`.
 - **Every change is approved.** No integrity system writes a subject's suite, learnings or register row without the developer's approval of that item.
 - **No record is kept for history or ceremony.**
