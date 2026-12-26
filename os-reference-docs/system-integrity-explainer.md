@@ -1,7 +1,7 @@
 ---
 title: "system-integrity-explainer"
 doc-id: "mb-91e45ce5"
-updated: "2026-12-25"
+updated: "2026-12-26"
 ---
 # System Integrity — Explainer
 
@@ -43,7 +43,7 @@ System Integrity has four jobs:
 The six systems are:
 
 - **mb-sysdoc-creator:** writes the documents for each system.
-- **Cupcake**, with its rule-building skill **mb-compile-rules:** enforces the rules on every agent action.
+- **Cupcake**, with its rule-building skill **mb-compile-rules:** enforces the rules on every OpenCode agent action. Claude Code, which runs PDLF, has its own permission rules and sandbox.
 - **mb-config-manager:** checks each system against its documents and proposes corrections.
 - **mb-doc-check:** keeps every document and link correct at the moment it is committed.
 - **mb-project-docs:** keeps each project's own documents current.
@@ -77,7 +77,7 @@ The governing sentence of MyBizz-OS applies here in full: **the developer decide
 | System | Kind | Its one job | When it runs | Who starts it |
 |---|---|---|---|---|
 | mb-sysdoc-creator | Skill | Research a system against its issuer and write or refresh its four documents | When a system needs documenting or re-documenting | The developer, or mb-config-manager, by name |
-| Cupcake | Installed product (plugin + policy engine) | Allow or block every agent tool call against compiled rules | On every agent tool call | Always on |
+| Cupcake | Installed product (plugin + policy engine) | Allow or block every OpenCode tool call against compiled rules | On every OpenCode tool call | Always on |
 | mb-compile-rules | Skill | Turn a plain-language rule into a tested, live Cupcake rule | When a rule is added or changed | The developer, by name |
 | mb-config-manager | Agent | Examine each system against its standard and apply approved corrections | On demand | The developer, by name |
 | mb-doc-check | Python program (commit hook) | Make every committed document and link correct | On every commit made in WSL | Git, automatically |
@@ -92,7 +92,7 @@ The governing sentence of MyBizz-OS applies here in full: **the developer decide
 The systems form one cycle around every other system in MyBizz-OS.
 
 1. **A system is documented.** mb-sysdoc-creator researches the system against its issuer and writes its four documents. The config document becomes the record of how the system is set, measured against the issuer's standard.
-2. **Agents are governed while they work.** Cupcake checks every tool call an agent makes. The rules it enforces are built and changed only through mb-compile-rules.
+2. **Agents are governed while they work.** Cupcake checks every tool call an OpenCode agent makes. The rules it enforces are built and changed only through mb-compile-rules. Claude Code, which runs PDLF, is governed by its own permission rules and sandbox: [[[mybizz-config-docs:claude-code/claude-code-explainer|the Claude Code explainer]]](C:/mybizz/mybizz-config-docs/claude-code/claude-code-explainer.md).
 3. **The system is examined over time.** mb-config-manager compares the issuer standard, the record and the live system, and applies the corrections the developer approves.
 4. **Work ends with a close-out.** mb-close-out writes the session page, saves the session's facts, runs mb-project-docs for the project worked in, and lists every uncommitted change.
 5. **Everything is committed.** commit-all commits every documentation repository, refreshes GBrain and pushes to GitHub.
@@ -100,7 +100,7 @@ The systems form one cycle around every other system in MyBizz-OS.
 
 Each step leaves the next one something trustworthy to work from. A document written by mb-sysdoc-creator is the record mb-config-manager checks against. A rule built by mb-compile-rules is what Cupcake enforces. A change made in a session is what mb-close-out sweeps up. A commit made by commit-all is what mb-doc-check corrects.
 
-**In one picture:** mb-sysdoc-creator → system record → mb-config-manager ↔ live system; agent → Cupcake → tools; session → mb-close-out (→ mb-project-docs) → commit-all → mb-doc-check → Git and GBrain.
+**In one picture:** mb-sysdoc-creator → system record → mb-config-manager ↔ live system; OpenCode agent → Cupcake → tools; session → mb-close-out (→ mb-project-docs) → commit-all → mb-doc-check → Git and GBrain.
 
 ---
 
@@ -179,7 +179,7 @@ It keeps no record of its runs. Findings are given in chat.
 
 ---
 
-## 6. Cupcake and mb-compile-rules — enforce the rules on every agent action
+## 6. Cupcake and mb-compile-rules — enforce the rules on every OpenCode agent action
 
 ### What it is
 
@@ -187,7 +187,7 @@ It keeps no record of its runs. Findings are given in chat.
 
 **mb-compile-rules** is the skill that writes Cupcake's rules. A rule starts as a plain-language document. The skill turns it into a compiled, tested rule file in Cupcake's live folder. Its issuer is MyBizz, and its standard is its source, `C:\mybizz\mb-compile-rules\mb-compile-rules.md`.
 
-The distinction that matters: a rule written in `AGENTS.md` is a request the agent may not follow. A rule enforced by Cupcake is checked every time, whatever the agent believes or has agreed to.
+The distinction that matters: a rule written in `AGENTS.md` is a request the agent may not follow. A rule enforced by Cupcake is checked every time OpenCode calls a tool, whatever the agent believes or has agreed to.
 
 ### How it works
 
@@ -384,7 +384,7 @@ A settings file, `mb-doc-check.sources`, says which folder is which GBrain sourc
 
 ### What it is
 
-mb-project-docs is a skill that keeps each project's own documents current. A project is one of `mb-3-cs`, `mb-4-ecom` and `pdlf`, as named in `repo-organization.md`. In each, it maintains:
+mb-project-docs is a skill that keeps each project's own documents current. A project is one of those named in `repo-organization.md`, or `pdlf`. In each, it maintains:
 
 - a **config** file: the project's state;
 - an **explainer**: what the project is and why it is built the way it is;
@@ -453,7 +453,7 @@ The two stay separate. mb-close-out ends a section of work. commit-all commits, 
 2. **Facts.** It lists the session's lasting rules, decisions and pitfalls, one claim each, and sorts them:
    - **advisory** facts, which only need to be found again, are saved straight to GBrain;
    - **governed** facts, which must be trusted later without re-checking, are written as fact files and sent through `mb-submit-memory` and the memory governor's checks.
-3. **Project documents.** If the session worked in one of the four projects, it runs mb-project-docs.
+3. **Project documents.** If the session worked in a project, it runs mb-project-docs.
 4. **Changed files.** It lists every uncommitted change in every repository and flags anything that was not this session's work.
 5. **One approval.** It presents everything at once. The developer may cancel, change or re-route any item.
 6. **Save.** After approval it saves the facts and applies the project documents.

@@ -1,7 +1,7 @@
 ---
 title: "repo-organization"
 doc-id: "mb-f38fd0aa"
-updated: "2026-12-23"
+updated: "2026-12-26"
 
 ---
 
@@ -36,6 +36,7 @@ Correlation table of every Git repository on the machine: its GitHub repository,
 | mb-4-ecom-project-library | C:\dev\dev-mb-4-ecom\mb-4-ecom-project-library | /mnt/c/dev/dev-mb-4-ecom/mb-4-ecom-project-library | mb-4-ecom-project-library (federated) | Yes | Fallback home | No |
 | mb-4-ecom-deploy | C:\dev\dev-mb-4-ecom\mb-4-ecom-deploy | /mnt/c/dev/dev-mb-4-ecom/mb-4-ecom-deploy | — | No | Fallback home | No |
 | mb-5-mgmt | C:\dev\dev-mb-5-mgmt\mb-5-mgmt | /mnt/c/dev/dev-mb-5-mgmt/mb-5-mgmt | — (code) | No | Fallback home | No |
+| mb-5-mgmt-deploy (created at Mgmt's Step 11) | C:\dev\dev-mb-5-mgmt\mb-5-mgmt-deploy | /mnt/c/dev/dev-mb-5-mgmt/mb-5-mgmt-deploy | — | No | Fallback home | No |
 | mb-5-mgmt-project-library | C:\dev\dev-mb-5-mgmt\mb-5-mgmt-project-library | /mnt/c/dev/dev-mb-5-mgmt/mb-5-mgmt-project-library | mb-5-mgmt-project-library (federated) | No | Fallback home | No |
 | mb-archify-scope | C:\mybizz\mb-archify-scope | /mnt/c/mybizz/mb-archify-scope | mb-archify-scope (federated) | Yes | Fallback home | No |
 | mb-close-out | C:\mybizz\mb-close-out | /mnt/c/mybizz/mb-close-out | mb-close-out (federated) | Yes | Fallback home | No |

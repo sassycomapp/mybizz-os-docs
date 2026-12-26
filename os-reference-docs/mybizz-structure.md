@@ -1,7 +1,7 @@
 ---
 title: "mybizz-structure"
 doc-id: "mb-f9263c2f"
-updated: "2026-12-23"
+updated: "2026-12-26"
 ---
 # Mybizz Structure
 
@@ -137,8 +137,6 @@ Mybizz has several projects, and all projects follow the same standard format:
 
 - "[[[pdlf:pdlf-library/pdlf-explainer-docs/pdlf-explainer]]](C:/pdlf/pdlf-library/pdlf-explainer-docs/pdlf-explainer.md)"
 
-- "[[[pdlf:pdlf-library/pdlf-explainer-docs/app-factory-explainer]]](C:/pdlf/pdlf-library/pdlf-explainer-docs/app-factory-explainer.md)"
-
 ## Documentations Split Definition
 
 ### Business Documentation
@@ -269,8 +267,8 @@ steady-state functional reference only.
 
 #### PDLF Documentation
 
-"C:\pdlf" (see also: "[[[pdlf:readme]]](C:/pdlf/README.md)" &  "[[[pdlf:pdlf-library/pdlf-explainer-docs/pdlf-explainer]]](C:/pdlf/pdlf-library/pdlf-explainer-docs/pdlf-explainer.md)" & "[[[pdlf:pdlf-library/pdlf-explainer-docs/app-factory-explainer]]](C:/pdlf/pdlf-library/pdlf-explainer-docs/app-factory-explainer.md)")
+"C:\pdlf" (see also: "[[[pdlf:readme]]](C:/pdlf/README.md)" &  "[[[pdlf:pdlf-library/pdlf-explainer-docs/pdlf-explainer]]](C:/pdlf/pdlf-library/pdlf-explainer-docs/pdlf-explainer.md)")
 
-PDLF (Project Development Lifecycle Framework) is an implemented system, not a project. It builds Anvil applications. The developer chooses an application and starts PDLF's orchestrator in a Claude Code session in the project's workspace; the orchestrator then runs the modules in order, one per pipeline step, from the application's definition to its release. The applications PDLF builds are the projects. PDLF itself has no code repository.
+PDLF (Project Development Lifecycle Framework) is an implemented system, not a project. It builds Anvil applications. The developer chooses an application and starts PDLF's orchestrator in a Claude Code session in the project's workspace; the orchestrator then runs the steps of the run in order, from the application's definition to its release. The applications PDLF builds are the projects. PDLF itself has no code repository.
 
 PDLF draws its knowledge and standards, Anvil knowledge included, from `project-library-global`, a separate and permanent repository. This repository holds only how PDLF itself works.

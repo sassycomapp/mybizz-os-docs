@@ -1,7 +1,7 @@
 ---
 title: "mybizz-os-explainer"
 doc-id: "mb-ddaef42c"
-updated: "2026-12-16"
+updated: "2026-12-26"
 ---
 # MyBizz-OS — The Comprehensive Explainer
 
@@ -29,7 +29,7 @@ This document states what the system is and why. It does not repeat the detail h
 
 **Its motto,** inherited from PDLF: *simple, secure, robust, fit for purpose.*
 
-**In one picture:** developer → Claude (design) → OpenCode agent (execution) → MyBizz-OS systems (memory, enforcement, records) → PDLF → client applications on Anvil.
+**In one picture:** developer → Claude Code (design and execution) → MyBizz-OS systems (memory, enforcement, records) → PDLF → client applications on Anvil.
 
 ---
 
@@ -77,15 +77,7 @@ The environment is described in three layers, always named by what they are. Eve
 
 PDLF is a **single, continuous, stage-gated build pipeline** that takes a client application from first idea to production and beyond. Every step's output becomes the next step's input; nothing can be silently skipped; every step leaves a permanent record. It is described in full in [[[pdlf:pdlf-library/pdlf-explainer-docs/pdlf-explainer|the PDLF explainer]]](C:/pdlf/pdlf-library/pdlf-explainer-docs/pdlf-explainer.md).
 
-In outline:
-
-- **Forty-six numbered steps** across **six phases** — Init, Discover & Define, Design & Plan, Scaffold & Assemble, Build & Verify, Ship & Monitor. Step 1 is the orchestrator itself and Steps 2 to 10 are the entry points (Init); the working pipeline runs from Step 11 to Step 46.
-- **Seven gates**: hard stops that need the developer's explicit approval and cannot be quietly undone.
-- **One execution sequence** that every step follows identically: consult memory, route the step, do the work, verify the result exists, record it, report, stop.
-- **A deviation mechanism**: when a step cannot be done as written, the agent stops and offers exactly three options; it never decides alone.
-- **BODY Frame Thinking (BFT)**: a thinking checkpoint, borrowed from Edward de Bono, applied heavily where real decisions are made and lightly where they are not. A blank or generic answer counts as no answer.
-- **A feature build loop** that repeats design, build, review, QA and triage for every feature.
-- **A learning junction** at the end (Step 46), where what the project taught is recorded for the next one.
+PDLF has 49 steps in seven phases, from an application's definition to its launch, with gates where the developer approves and a ledger record of every step. How it works is in the PDLF explainer.
 
 ### Why it exists
 
@@ -93,20 +85,20 @@ PDLF exists so that a non-technical developer can direct an AI agent to build so
 
 ### The ledger — memory that cannot silently lie
 
-PDLF's record is a PostgreSQL database, the **ledger**, holding projects, steps, gates, deviations, thinking checkpoints, ideal-state criteria and security findings. The ledger is the single source of truth: if it is not in the ledger, it did not happen. The report the developer reads after each step, the Step Receipt, is generated directly from the ledger row, so the agent's account and the actual record can never differ. The schema and connection rules are in [[[pdlf:pdlf-library/specifications-local/spec-postgres-ledger|the ledger specification]]](C:/pdlf/pdlf-library/specifications-local/spec-postgres-ledger.md).
+PDLF's record is a PostgreSQL database, the **ledger**, holding projects, steps, gates, deviations, thinking checkpoints and security findings. The ledger is the single source of truth: if it is not in the ledger, it did not happen. The report the developer reads after each step, the Step Receipt, is generated directly from the ledger row, so the agent's account and the actual record can never differ. The schema and connection rules are in [[[pdlf:pdlf-library/specifications-local/spec-postgres-ledger|the ledger specification]]](C:/pdlf/pdlf-library/specifications-local/spec-postgres-ledger.md).
 
 ### How MyBizz-OS underpins PDLF
 
 | PDLF needs | Provided by |
 |---|---|
-| An execution engine that reads files, runs commands and invokes skills | OpenCode (Section 5.1) |
+| An execution engine that reads files, runs commands and invokes skills | Claude Code (Section 5.1) |
 | Memory consulted before every step and fed after it | GBrain and the memory family (Section 5.2) |
 | A record that survives every session | The ledger on PostgreSQL Instance A (Section 4) |
-| Rules the agent cannot talk its way around | Cupcake (Section 5.3) |
+| Rules the agent cannot talk its way around | Claude Code's permission rules and sandbox, and the ledger's locked gates |
 | Security review at the steps where it matters | Sentinel (Section 5.3) |
 | Platform knowledge of Anvil | anvil-agent-references and the anvil-docs library (Section 5.4) |
 | Planning, review, QA and shipping disciplines | GStack and Matt Pocock skills (Section 5.5) |
-| Wireframes and diagrams | Magdoub wireframe, Archify (Section 5.5) |
+| Diagrams of the applications | Archify (Section 5.5) |
 | Company-wide decisions and standards | project-library-global (Section 5.4) |
 | Accurate, linked documentation | mb-doc-check, mb-project-docs, mb-sysdoc-creator (Section 5.6) |
 | A clean end to every step | `/mb-close-out` and commit all (Section 5.7) |
@@ -115,20 +107,18 @@ PDLF's record is a PostgreSQL database, the **ledger**, holding projects, steps,
 
 A finished, tested, security-reviewed Anvil application, in the five-application structure that MyBizz uses for every client (Section 10), together with its full build record in the ledger and its learnings in GBrain.
 
-### How PDLF is built
+### Where PDLF lives
 
-PDLF does not yet exist in finished form. It is built in `C:\pdlf`, one step at a time and never in bulk. Each completed step produces one module of PDLF's machinery, in its own place in PDLF's **app factory** (`C:\pdlf\app-factory\`: one folder per phase, holding each step's files and its module file). PDLF's own documentation lives in the PDLF library (`C:\pdlf\pdlf-library\`). Detail: [[[pdlf:pdlf-library/pdlf-explainer-docs/app-factory-explainer|the app factory]]](C:/pdlf/pdlf-library/pdlf-explainer-docs/app-factory-explainer.md), the orchestrator agent.
-
-**mb-3-cs** is the first application pulled through PDLF, to prove it. **mb-4-ecom** follows.
+PDLF is held in `C:\pdlf`: the **app factory** (`app-factory\`, one folder per phase, holding each step's files) and the PDLF library (`pdlf-library\`). Detail: [[[pdlf:pdlf-library/pdlf-explainer-docs/pdlf-explainer|the PDLF explainer]]](C:/pdlf/pdlf-library/pdlf-explainer-docs/pdlf-explainer.md).
 
 ### Is PDLF only for Anvil.works?
 
 **Yes, today it is.** PDLF is built specifically and exclusively for Anvil.works, a platform on which the whole application — interface, browser code, server code and database — is written in Python. Several parts of PDLF are Anvil-specific by design:
 
 - the platform knowledge it builds against (Anvil's own `anvil-agent-references` skills);
-- the steps that create Anvil data tables and scaffold forms in the Anvil editor;
+- the steps that create Anvil data tables and build Anvil forms;
 - integration testing through Anvil Uplink, which connects test code to the running application;
-- the Material 3 interface standard as Anvil implements it;
+- the `m3-custom-theme` interface standard;
 - the shipping boundary (only `anvil.yaml`, client code, server code and the theme travel to Anvil);
 - the five-application client structure and the global decisions written for it.
 
@@ -190,9 +180,9 @@ The components fall into seven families. For each: what it does, why it is there
 ### 5.1 The people and the harness
 
 - **The developer** is the decision-maker. Every gate, every approval, every credentialed action and every live test of an enforcement rule is the developer's.
-- **Claude, in chat, is the design partner.** It acts as the engineer: researching, designing, reviewing documents and writing the exact commands and prompts. It does not touch the machine directly; the developer carries its work into the terminal or into OpenCode.
-- **OpenCode is the harness** — the program that turns an AI model into an agent able to read files, run commands and use skills. Everything else either runs inside it or is called by it. Its agents work in two modes: **plan** (reasoning, read-only) and **build** (making changes). It loads rules from `AGENTS.md` files, loads skills (installed in `~/.config/opencode/skills/` and `~/.agents/skills/`), connects to MCP servers (the plug-in interface through which GBrain and Graphify are reached), and applies a layered permission model. Detail: [[[mybizz-config-docs:opencode/opencode-explainer|the OpenCode explainer]]](C:/mybizz/mybizz-config-docs/opencode/opencode-explainer.md).
-- **`AGENTS.md`** files carry the standing rules agents read: one global file (`~/.config/opencode/AGENTS.md`), and one per project, at each repository's root. A written rule is a request; only Cupcake (5.3) makes a rule mechanical.
+- **Claude Code is the harness** — the program that turns Claude into an agent able to read files, run commands and use skills. It runs in WSL, designs and does the work, and runs PDLF, under its own permission rules and sandbox. Detail: [[[mybizz-config-docs:claude-code/claude-code-explainer|the Claude Code explainer]]](C:/mybizz/mybizz-config-docs/claude-code/claude-code-explainer.md).
+- **OpenCode is a second agent workspace,** used only for work best suited to it. Its agents work in two modes: **plan** (reasoning, read-only) and **build** (making changes). It loads rules from `AGENTS.md` files, loads skills (installed in `~/.config/opencode/skills/` and `~/.agents/skills/`), connects to MCP servers (the plug-in interface through which GBrain and Graphify are reached), and applies a layered permission model. Detail: [[[mybizz-config-docs:opencode/opencode-explainer|the OpenCode explainer]]](C:/mybizz/mybizz-config-docs/opencode/opencode-explainer.md).
+- **`AGENTS.md`** files carry the standing rules agents read: one global file (`~/.config/opencode/AGENTS.md`), and one per project, at each repository's root. A written rule is a request; Claude Code's permission rules and sandbox, and Cupcake (5.3) in OpenCode, make a rule mechanical.
 - **AI providers** sit behind specific functions: the models the agents use, OpenAI for GBrain's embeddings, a reranker for search, and Anthropic for one dream-cycle phase. Current providers are recorded in [[[mybizz-config-docs:gbrain/gbrain-config|the GBrain configuration]]](C:/mybizz/mybizz-config-docs/gbrain/gbrain-config.md).
 
 ### 5.2 Memory — the system remembers
@@ -210,7 +200,7 @@ Memory is a family, not a tool: its parts act on each other. The authoritative m
 
 ### 5.3 Enforcement and security — the system protects
 
-- **Cupcake** sits between the agent and every tool it tries to use, and mechanically allows or blocks each call against compiled rules. It does not ask the agent to comply and does not trust its account of what it is about to do. The agent can never run Cupcake itself. Its plug-in is `~/.config/opencode/plugin/cupcake.js`, and its compiled rules are in `~/.config/cupcake/policies/opencode/`. When the agent needs access it is not normally given — writing outside its project, or reaching a website — the developer grants it for a limited time and number of writes (`mg-grant`, `net-grant`; [[[mybizz-os-docs:operating-procedures/grant-paths|grant paths]]](C:/mybizz/mybizz-os-docs/operating-procedures/grant-paths.md)). Agents may read anywhere except secrets, and write freely inside their own project; the governing files (`AGENTS.md`, `opencode.json`, the plug-in and Cupcake's own configuration) are never writable by an agent. If Cupcake's own evaluation ever breaks, it fails closed: every agent action is blocked until the developer repairs Cupcake from the terminal, which Cupcake does not govern. A broken guard therefore stops the agent instead of leaving it unguarded. Every project is checked through one shared evaluation home, so there is one place to keep complete. Detail: [[[mybizz-config-docs:cupcake/cupcake-explainer|the Cupcake explainer]]](C:/mybizz/mybizz-config-docs/cupcake/cupcake-explainer.md).
+- **Cupcake** sits between an OpenCode agent and every tool it tries to use, and mechanically allows or blocks each call against compiled rules. It does not ask the agent to comply and does not trust its account of what it is about to do. The agent can never run Cupcake itself. Its plug-in is `~/.config/opencode/plugin/cupcake.js`, and its compiled rules are in `~/.config/cupcake/policies/opencode/`. When the agent needs access it is not normally given — writing outside its project, or reaching a website — the developer grants it for a limited time and number of writes (`mg-grant`, `net-grant`; [[[mybizz-os-docs:operating-procedures/grant-paths|grant paths]]](C:/mybizz/mybizz-os-docs/operating-procedures/grant-paths.md)). Agents may read anywhere except secrets, and write freely inside their own project; the governing files (`AGENTS.md`, `opencode.json`, the plug-in and Cupcake's own configuration) are never writable by an agent. If Cupcake's own evaluation ever breaks, it fails closed: every agent action is blocked until the developer repairs Cupcake from the terminal, which Cupcake does not govern. A broken guard therefore stops the agent instead of leaving it unguarded. Every project is checked through one shared evaluation home, so there is one place to keep complete. Detail: [[[mybizz-config-docs:cupcake/cupcake-explainer|the Cupcake explainer]]](C:/mybizz/mybizz-config-docs/cupcake/cupcake-explainer.md).
 - **`mb-compile-rules`** is the only way a rule enters Cupcake. Rules are written in plain language in `C:\dev\project-library-global\rules-cupcake-global\`; this skill turns one into a compiled policy, places it, and has the developer run real block and allow tests against the live system. Nothing stays in place unless it passed. Detail: [[[mybizz-config-docs:mb-compile-rules/mb-compile-rules-explainer|the mb-compile-rules explainer]]](C:/mybizz/mybizz-config-docs/mb-compile-rules/mb-compile-rules-explainer.md).
 - **The security-global library** (`C:\dev\project-library-global\security-global\`) defines what "secure" means for MyBizz: principles and practices across authentication, data, secrets, dependencies, infrastructure and more. It is the authority both Sentinel and the rule set draw on.
 - **Sentinel** protects the applications PDLF builds. It is wired into the PDLF steps where security weight sits, reviews the actual feature against the security library, and returns Clear, Flag or Escalate. A flag is written to the ledger as a finding, and a gate cannot pass while findings remain open ("no row, no gate"). Detail: [[[mybizz-config-docs:mb-sentinel-review/sentinel-explainer|the Sentinel explainer]]](C:/mybizz/mybizz-config-docs/mb-sentinel-review/sentinel-explainer.md).
@@ -222,7 +212,7 @@ Memory is a family, not a tool: its parts act on each other. The authoritative m
 
 - **project-library-global** (`C:\dev\project-library-global\`) is MyBizz's own definitive library of decisions and standards that apply to every application PDLF builds: global architecture decisions (ADRs), policies, specifications, standards, standard operating procedures, templates, guides, the Anvil documentation compilation (`anvil-docs`), the Cupcake rule sources and the security library. Some sections are still being written.
 - **anvil-agent-references** is Anvil's own published skill set for AI agents: how forms, client modules, server code, data models and the `anvil.yaml` manifest actually work, generated from Anvil's source. It is the platform standard PDLF builds against, and it stops the agent guessing at a framework it was never trained to know in detail. It is a read-only copy of Anvil's repository, at `C:\mybizz\anvil-agent-references\`. Detail: the anvil-agent-references explainer.
-- **The project libraries** hold each project's own documentation: `mb-3-cs-project-library` (`C:\dev\dev-mb-3-cs\mb-3-cs-project-library\`), and `mb-4-ecom-project-library` (`C:\dev\dev-mb-4-ecom\mb-4-ecom-project-library\`). Each sits beside its project's three Anvil code repositories, `-app1`, `-app2` and `-app3`, and its deployment repository `-deploy` (Section 10). Mgmt is its own project, `mb-5-mgmt`.
+- **The project libraries** hold each project's own documentation, in `{slug}-project-library` under `C:\dev\dev-{slug}\`, for `mb-1-fda`, `mb-2-subs`, `mb-3-cs`, `mb-4-ecom` and `mb-5-mgmt`. A product's library sits beside its three Anvil code repositories, `-app1`, `-app2` and `-app3`, and its deployment repository `-deploy` (Section 10). Mgmt's sits beside its one app, `mb-5-mgmt`.
 - **The system documentation libraries**: `mybizz-os-docs` (`C:\mybizz\mybizz-os-docs\`: operating procedures and system-wide reference, including this document), `mybizz-config-docs` (`C:\mybizz\mybizz-config-docs\`: one document suite per component), `pdlf` (`C:\pdlf\`: the PDLF library and app factory) and `data-mybizz-mgt` (`C:\data-mybizz-mgt\`: management and planning working files). The map of every folder is `docmap.md`, in `mybizz-os-docs\os-reference-docs\`.
 - **The scope list** records which folders are part of the documentation corpus and which are never referenced: [[[mybizz-os-docs:os-reference-docs/mybizz-scope-list|the scope list]]](C:/mybizz/mybizz-os-docs/os-reference-docs/mybizz-scope-list.md).
 
@@ -234,7 +224,7 @@ Skills are packaged instructions an agent loads to do one kind of work well. Eve
 
 - **GStack** is a virtual engineering team as skills: product interrogation, plan reviews from several professional angles, code review, real-browser QA, security audits, shipping and canary monitoring. GBrain is memory; GStack is workflow. Detail: [[[mybizz-config-docs:gstack/gstack-explainer|the GStack explainer]]](C:/mybizz/mybizz-config-docs/gstack/gstack-explainer.md).
 - **Matt Pocock skills** are small, composable engineering disciplines: aligning on intent before building, domain modelling, test-driven slices, ticketing, triage, architecture surveys. Together with `secure-software-engineering`, they are the engineering pool PDLF draws on. Detail: the Matt Pocock skills explainer.
-- **Magdoub wireframe** turns a one-line feature description into five alternative interactive wireframes, so a screen's structure is settled before any interface is built. PDLF uses it twice: rough structure first, refinement once the structure is approved. Detail: the Magdoub wireframe explainer.
+- **Magdoub wireframe** turns a one-line feature description into five alternative interactive wireframes, so a screen's structure is settled before any interface is built. Detail: the Magdoub wireframe explainer.
 - **Archify** turns a typed description of a system into a validated, interactive diagram, every element traceable to its source. **`mb-archify-scope`** comes first: it agrees the diagram's scope — one main path, at most twelve nodes — before any drawing starts. Detail: [[[mybizz-config-docs:archify/archify-explainer|the Archify explainer]]](C:/mybizz/mybizz-config-docs/archify/archify-explainer.md), [[[mb-archify-scope:mb-archify-scope|the scoping skill]]](C:/mybizz/mb-archify-scope/mb-archify-scope.md).
 - **i-have-adhd** reshapes the agents' response style for a reader with ADHD: action first, numbered steps, no tangents. Detail: the i-have-adhd explainer.
 - **MiniMax document skills** (`minimax-docx`, `minimax-xlsx`) let agents produce Word and Excel files.
@@ -263,7 +253,7 @@ The documents are written by AI agents, so their consistency cannot depend on an
 - **n8n**, a workflow-automation tool, is installed and available for linking processes, but deliberately unused, to keep the system lean.
 - **Google Calendar** holds the reminders: the task list for configuration exams.
 
-**In one picture (component map):** OpenCode at the centre; memory family, enforcement family, knowledge library, skills, documentation integrity and operations around it; PDLF drawing on all of them.
+**In one picture (component map):** Claude Code at the centre; memory family, enforcement family, knowledge library, skills, documentation integrity and operations around it; PDLF drawing on all of them.
 
 ---
 
@@ -271,11 +261,11 @@ The documents are written by AI agents, so their consistency cannot depend on an
 
 ### A working session
 
-1. The developer starts OpenCode and chooses the project.
+1. The developer starts Claude Code in the project's workspace.
 2. The agent reads the global and project rules and, for project work, the project's three files.
 3. The agent consults GBrain before acting, and Graphify for code structure.
-4. Every tool call passes through Cupcake. Access outside the agent's normal reach needs a time-limited grant from the developer.
-5. The work is done in plan or build mode; documents are written with short links, which the hook later completes.
+4. Claude Code's permission rules and sandbox check every action; writing outside the project needs the developer's approval.
+5. The work is done, and documents are written with short links, which the hook later completes.
 6. The developer runs `/mb-close-out`. It records the session, sorts and saves facts, updates the project documents, and hands the developer one block that ends in commit all.
 7. Commit all commits (the hook checks every document), refreshes GBrain and pushes to GitHub.
 
@@ -287,9 +277,10 @@ In PDLF, the same pattern runs at step scale: memory consulted, step executed, r
 |---|---|---|
 | Sync (inside commit all) | The mirror of every repository | Nothing — fidelity to real files is its authority |
 | `mb-submit-memory` | Governed facts | The memory governor and the developer's approval |
-| PDLF's step writer | PDLF's own governed facts, under its own credential | The memory governor |
 | The dream cycle | Deepened understanding | A manual review after every run |
 | Quick writes | Advisory facts | Nothing — used only for advisory content |
+
+PDLF sends no fact by itself: new knowledge from a PDLF step enters GBrain only through close-out and `mb-submit-memory`, with the developer's approval.
 
 Detail: [[[mybizz-os-docs:os-reference-docs/memory-master-explainer|the master memory explainer]]](C:/mybizz/mybizz-os-docs/os-reference-docs/memory-master-explainer.md), Section 3.
 
@@ -351,7 +342,7 @@ Some behaviours belong to no single component; they appear only when components 
 
 | When | What | Runs |
 |---|---|---|
-| Every session | Start OpenCode; work; `/mb-close-out` (ending in commit all) | Developer, with the agent |
+| Every session | Start Claude Code; work; `/mb-close-out` (ending in commit all) | Developer, with the agent |
 | After other work | Commit all | Developer |
 | Every logon | MorningTasks: OpenCode clean-up daily; backup to Google Drive after 7 days | By itself, with a pop-up only on a failure or when the dream cycle is due |
 | When the MorningTasks pop-up says so | `/mb-memory-system-diagnostic`, then the dream cycle at its end | Developer, in OpenCode |
@@ -413,7 +404,7 @@ The applications PDLF builds run on Anvil.works in a fixed five-application stru
 
 1. **The development workspace** for the product, where all feature work happens.
 2. **The master template**, the single source of all server logic and interface forms for every client.
-3. **The blank client template**, from which each new client application is created.
+3. **The client app**, which every client instance runs inside the release image.
 4. **One application per paying client**, which inherits everything from the master.
 5. **The management application** for MyBizz itself (planned).
 
@@ -428,8 +419,8 @@ Every component, once. The family numbers refer to Section 5.
 | Component | Family | Runs on | What it does | Read more |
 |---|---|---|---|---|
 | Developer | 5.1 | — | Decides, approves, runs credentialed and committing actions | This document |
-| Claude (chat) | 5.1 | Browser | Design partner and engineer | This document |
-| OpenCode | 5.1 | WSL | The agent harness | [[[mybizz-config-docs:opencode/opencode-explainer]]](C:/mybizz/mybizz-config-docs/opencode/opencode-explainer.md) |
+| Claude Code | 5.1 | WSL | The agent harness that designs, does the work and runs PDLF | [[[mybizz-config-docs:claude-code/claude-code-explainer]]](C:/mybizz/mybizz-config-docs/claude-code/claude-code-explainer.md) |
+| OpenCode | 5.1 | WSL | A second agent workspace | [[[mybizz-config-docs:opencode/opencode-explainer]]](C:/mybizz/mybizz-config-docs/opencode/opencode-explainer.md) |
 | `AGENTS.md` files | 5.1 | WSL and repositories | Standing rules for agents | [[[mybizz-config-docs:opencode/opencode-explainer]]](C:/mybizz/mybizz-config-docs/opencode/opencode-explainer.md) |
 | AI providers | 5.1 | External | Models, embeddings, reranking | [[[mybizz-config-docs:gbrain/gbrain-config]]](C:/mybizz/mybizz-config-docs/gbrain/gbrain-config.md) |
 | GBrain | 5.2 | WSL | Persistent memory: mirror and facts | [[[mybizz-config-docs:gbrain/gbrain-explainer]]](C:/mybizz/mybizz-config-docs/gbrain/gbrain-explainer.md) |
@@ -473,7 +464,7 @@ Every component, once. The family numbers refer to Section 5.
 | Google Calendar | 5.7 | External | Maintenance reminders | This document |
 | PDLF | 3 | WSL and Windows | The build framework | [[[pdlf:pdlf-library/pdlf-explainer-docs/pdlf-explainer]]](C:/pdlf/pdlf-library/pdlf-explainer-docs/pdlf-explainer.md) |
 | The PDLF ledger | 3 | Windows (Instance A) | PDLF's single source of truth | [[[pdlf:pdlf-library/specifications-local/spec-postgres-ledger]]](C:/pdlf/pdlf-library/specifications-local/spec-postgres-ledger.md) |
-| mb-3-cs and mb-4-ecom | 10 (outputs, not components) | Anvil | The MyBizz applications PDLF builds | Their own project libraries |
+| mb-1-fda, mb-2-subs, mb-3-cs, mb-4-ecom and mb-5-mgmt | 10 (outputs, not components) | Anvil | The MyBizz applications PDLF builds | Their own project libraries |
 
 ---
 
@@ -501,13 +492,13 @@ Each diagram is one scope for `mb-archify-scope`: one main path, at most twelve 
 
 | # | Diagram | Source section | Main path | Primary nodes |
 |---|---|---|---|---|
-| D1 | The purpose | 1 | developer → Claude → OpenCode → MyBizz-OS → PDLF → client applications | Developer, Claude, OpenCode, memory, enforcement, records, PDLF, Anvil applications |
+| D1 | The purpose | 1 | developer → Claude Code → MyBizz-OS → PDLF → client applications | Developer, Claude Code, memory, enforcement, records, PDLF, Anvil applications |
 | D1A | What makes it distinctive | 1A | baseline → MyBizz-OS additions | Stages with approval, ledger, receipts, compounding memory, governed memory, enforcement, platform knowledge, security review, BFT |
 | D2 | The three layers | 2 | supporting systems → PDLF → shipped estate | The three layers |
-| D3 | The PDLF pipeline | 3 | five phases in order, gates between them | Five phases, seven gates, ledger, GBrain, learning junction |
+| D3 | The PDLF pipeline | 3 | seven phases in order, gates between them | Seven phases, seven gates, ledger, GBrain, learning junction |
 | D4 | The machine and the bridge | 4 | Windows ↔ bridges ↔ WSL | Repositories, Instance A, Task Scheduler, browser, shared drive, PowerShell bridge, port relay, OpenCode, Cupcake, GBrain, governor, Instance B |
-| D5 | The component families | 5 | OpenCode at the centre, families around it | Harness, memory, enforcement, knowledge, skills, documentation, operations, PDLF |
-| D6 | A working session | 6 | start → rules → memory → work → close-out → commit all | Developer, OpenCode, AGENTS.md, GBrain, Cupcake, close-out, commit hook, GitHub |
+| D5 | The component families | 5 | Claude Code at the centre, families around it | Harness, memory, enforcement, knowledge, skills, documentation, operations, PDLF |
+| D6 | A working session | 6 | start → rules → memory → work → close-out → commit all | Developer, Claude Code, AGENTS.md, GBrain, permission rules, close-out, commit hook, GitHub |
 | D7 | How knowledge moves | 6 | file → `mb-submit-memory` → governor → durable facts | Repositories, sync, mirror, fact file, `mb-submit-memory`, governor, review queue, durable facts, dream cycle |
 | D8 | The maintenance cycle | 8 | session → morning tasks → on demand | Close-out, commit all, morning tasks (daily, weekly), diagnostic, dream cycle, exams |
 | D9 | Silent-failure detection | 9 | failure → detector → where it shows | Failure classes, detectors, the developer's view |
