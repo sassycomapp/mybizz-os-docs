@@ -264,7 +264,7 @@ The documents are written by AI agents, so their consistency cannot depend on an
 1. The developer starts Claude Code in the project's workspace.
 2. The agent reads the global and project rules and, for project work, the project's three files.
 3. The agent consults GBrain before acting, and Graphify for code structure.
-4. Claude Code's permission rules and sandbox check every action; writing outside the project needs the developer's approval.
+4. Claude Code's permission rules and sandbox check every action; a write outside the project's own folder is refused.
 5. The work is done, and documents are written with short links, which the hook later completes.
 6. The developer runs `/mb-close-out`. It records the session, sorts and saves facts, updates the project documents, and hands the developer one block that ends in commit all.
 7. Commit all commits (the hook checks every document), refreshes GBrain and pushes to GitHub.

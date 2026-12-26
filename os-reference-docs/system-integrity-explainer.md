@@ -403,7 +403,7 @@ Its issuer is MyBizz. Its standard is its source, `C:\mybizz\mb-project-docs\mb-
 4. It proposes small edits: corrections, plus what the session added, each to the file that owns it.
 5. It prepares the `AGENTS.md` change as a draft. The developer applies it with one terminal line.
 
-For each project it writes into the project library. When the session is in one of the project's code repositories, App 1 (the development workspace), App 3 or App 5, it writes into that app's docs folder, `theme\assets\docs\app1`, `app3` or `app5`. Anvil carries a folder under `theme\assets` only when it was first uploaded through Anvil, so the developer creates each app's docs folder once, through Anvil's Add asset > Upload folder, with `pilot-doc.txt` in it for good. If the folder is missing, the skill stops and gives the developer those steps. It never creates the folder itself and never removes `pilot-doc.txt`.
+For each project it writes into the project library, whichever of the project's folders the session is in. It never writes into an app's code repository, because everyone with the link can open a file under an app's `theme\assets` folder.
 
 ### Why it works this way
 
@@ -412,7 +412,7 @@ For each project it writes into the project library. When the session is in one 
 - **The agent does not write `AGENTS.md`.** The file governs the agent. The developer applies its changes.
 - **Small edits, never regeneration.** State can be found again. Reasons and decisions cannot, and a rewrite would lose them.
 - **It runs at close-out.** That is when the session's changes are known and the developer is already approving.
-- **Docs folders are made in Anvil, not on disk.** Anvil ignores a folder that was not first uploaded through Anvil, and drops a folder that becomes empty. The pilot file keeps every docs folder alive.
+- **Nothing goes into an app's folder.** An app's asset files are public, and a project's state, rules and reasons are internal.
 - **Its project table follows `repo-organization.md`.** A table that names a folder that no longer exists makes the skill stop in that project.
 
 ### What has to happen
@@ -421,7 +421,6 @@ For each project it writes into the project library. When the session is in one 
 - The developer approves its changes at close-out's single approval step.
 - The developer applies the `AGENTS.md` change with the terminal line it provides.
 - When a project folder or repository is renamed, the skill's project table is updated in its source and the skill reinstalled.
-- Every app that agents work in has its docs folder in Anvil, holding `pilot-doc.txt`.
 
 ### Where it stops
 
