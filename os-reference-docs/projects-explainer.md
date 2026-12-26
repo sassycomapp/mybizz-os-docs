@@ -28,7 +28,7 @@ Every product is an Anvil application, built in five parts: App 1, where the app
 
 PDLF (the Project Development Lifecycle Framework) is the factory that builds the projects. It has 49 steps in seven phases, from discovery to launch, with gates where David approves before the work moves on. A ledger database records where each project stands: which steps are complete and which gates are passed.
 
-The work is done by Claude in Claude Code, inside one workspace per project. David is the project manager: he decides intent, approves, runs `commit-all.sh` and places `CLAUDE.md` files; Claude runs every other command, with his approval. Claude is the engineer and architect.
+The work is done by Claude in Claude Code, inside one workspace per project. David is the project manager: he decides intent, approves, runs `commit-all.sh` and places `CLAUDE.md` files; Claude runs every other command, with his approval; in a PDLF run his `/pdlf-init` is that approval for the work inside the project. Claude is the engineer and architect.
 
 ## 2. What it can do
 
@@ -50,14 +50,14 @@ The work is done by Claude in Claude Code, inside one workspace per project. Dav
 - **One client, one instance.** Mybizz is never multi-tenant. Each client has its own instance, its own database and its own storage. This shapes the five-app structure: the master template is shared, but nothing else is.
 - **Global first.** A design that serves several products is written once in `project-library-global`, then applied by each product. A product's own library holds only what is its own.
 - **One project per workspace, and refusals rather than questions.** A project session can write only to its own project. Everything else is refused outright, because in the Claude app a question asking for approval cannot be trusted to reach David. Files that steer agents (`CLAUDE.md`, `AGENTS.md`) are never written by an agent: the agent drafts, David copies.
-- **David commits.** Claude never commits or pushes. David runs one command that commits, updates GBrain and pushes every documentation repository, only while no session is writing. This keeps every change reviewed and stops a half-finished state from being published.
+- **Two ways of saving.** In a PDLF run Claude saves the project's own repositories with `pdlf-commit.sh`, after its tests and a scan for secrets, so a finished step is never left unsaved. Everything else is David's: App 2, release tags, and every shared repository. David runs one command that commits, updates GBrain and pushes every documentation repository, only while no session is writing. This keeps every change reviewed and stops a half-finished state from being published.
 - **Anvil is where an app lives.** An application's code is changed in the Anvil editor or through PDLF's agents, and reaches the PC by a pull from GitHub. The PC copy of an app is a working copy, not the master.
 - **Projects share nothing.** Each project is its own application, with its own design, developed in its own App 1. A feature two projects need is designed once in `project-library-global`, and each project builds its own instance of it. The order in which projects are built or launched is a business decision and appears in no development document.
 - **One thing at a time.** David works through one item, one result and one response before the next. Mixing projects or topics in one exchange causes mistakes.
 
 ## 5. What has to happen
 
-- Every PDLF step runs in a new session in its project's workspace, started with the PDLF orchestrator, and ends with a close-out and David's commit.
+- David starts a PDLF run in the project's workspace with `/pdlf-init`. Claude runs each step in a session of its own, closes it, reports, and goes on to the next planned stop. After the stop David starts a new session.
 - Every open task of a project goes in that project library's `planned-work` folder, one file per task; a task with no project home goes on the master task list. Each states why it waits and what releases it; a task that can be done now is done now.
 - Working files are deleted once their work is done, so no stale document misleads a later session.
 - When a protection, a workspace or the Claude app changes, the proof test is run again in every project workspace.

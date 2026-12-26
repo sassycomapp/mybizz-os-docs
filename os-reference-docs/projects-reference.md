@@ -1,6 +1,6 @@
 ---
 title: "projects-reference"
-updated: "2026-12-23"
+updated: "2026-12-26"
 doc-id: "mb-b874c721"
 ---
 # Projects — Reference
@@ -28,9 +28,9 @@ Owner: [[[pdlf:pdlf-library/docs-local/pdlf-user-manual]]](C:/pdlf/pdlf-library/
 
 1. David opens a new session in the project's workspace (`Projects-<name>`).
 2. David starts the orchestrator with `/pdlf-init`, adding the entry point or re-run instruction the project's `planned-work` folder gives.
-3. The orchestrator reads the ledger and runs the next step by its reference file, stopping at every gate and decision for David.
-4. At the end of the step the agent stops and asks David to run `/mb-close-out`.
-5. David runs `commit-all.sh` once the session is idle. The next step starts in a new session.
+3. The orchestrator reads the ledger and runs the steps in order, each by its reference file and in a session with its own model and effort, up to the next planned stop. In between it asks David only about intent, or for something only he can do.
+4. After each step the agent closes it, saves the project's repositories with `pdlf-commit.sh` and gives David a report of five lines. `planned-work\devlog.md` shows every step and every planned stop.
+5. At the planned stop David answers one message: the gate or result, open questions, and the facts to keep. He runs `commit-all.sh` only when the agent asks, because a shared repository changed. The next stretch starts in a new session with `/pdlf-init`.
 
 ### Change an application
 
@@ -38,11 +38,13 @@ Owner: [[[pdlf:pdlf-library/docs-local/pdlf-user-manual]]](C:/pdlf/pdlf-library/
 2. David brings the change to the PC: `cd /mnt/c/dev/dev-<slug>/<slug>-app<n> && git pull`.
 3. When Anvil reports the app out of step with GitHub, David clicks **Merge changes**, never "Discard the remote changes".
 4. When Anvil reports that the database schema does not match the app, check the list of changes it shows. If every change is wanted by the design, David chooses "The schema of the source code is correct" and migrates. The schema file is changed only by the `anvil-yaml` skill.
-5. A change made on the PC in an app folder is committed by David in that folder (`git add <files> && git commit -m "<what>" && git push`); `commit-all.sh` does not cover app folders.
+5. In a PDLF run, a change in an app folder is saved by the agent with `pdlf-commit.sh`. Outside a run it is committed by David in that folder (`git add <files> && git commit -m "<what>" && git push`); `commit-all.sh` does not cover app folders.
 
 ### Close a session and commit
 
 Owners: [[[mybizz-config-docs:mb-close-out/mb-close-out-explainer]]](C:/mybizz/mybizz-config-docs/mb-close-out/mb-close-out-explainer.md), [[[mybizz-os-docs:operating-procedures/commit-all-repositories]]](C:/mybizz/mybizz-os-docs/operating-procedures/commit-all-repositories.md).
+
+A PDLF run closes itself out at its planned stops. For every other session:
 
 1. David runs `/mb-close-out` in the session.
 2. With no session writing, David runs `cd ~ && bash /mnt/c/mybizz/scripts/commit-all.sh "<message>"`.

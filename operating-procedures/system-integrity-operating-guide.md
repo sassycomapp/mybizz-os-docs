@@ -1,7 +1,7 @@
 ---
 title: "system-integrity-operating-guide"
 doc-id: "mb-3c318153"
-updated: "2026-10-16"
+updated: "2026-12-26"
 ---
 # System Integrity — Operating Guide
 
@@ -62,6 +62,6 @@ Everything else runs only when it is needed.
 - **How:** type `/mb-compile-rules rule-name` (the file name without `.md`). Approve. Paste the lines it gives. Finish with commit-all.
 
 ## Rules that always apply
-- **The agent never commits.** The developer runs commit-all.
+- **The developer commits,** with commit-all. A PDLF run saves its own project's repositories with `pdlf-commit.sh`; no agent commits anything else.
 - **Grants come from the developer.** When an agent asks for a grant line, paste it in the WSL terminal.
 - **A block is final.** When Cupcake blocks an agent, the agent stops and asks. Never work around a block.

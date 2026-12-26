@@ -306,7 +306,7 @@ These are the rules every component obeys. Each one exists because its absence c
 1. **The developer decides; the agent executes.** Gates, approvals, credentials, upgrades and live tests of enforcement belong to the developer.
 2. **A written rule is a request; an enforced rule is a guarantee.** Anything that must hold every time is a Cupcake rule, not a sentence in `AGENTS.md`.
 3. **Denials are final.** A blocked action is never retried, reshaped or routed around. It becomes a line the developer runs.
-4. **Agents never commit, push or handle credentials.** Those are always the developer's terminal actions.
+4. **Agents never handle credentials, and save only through one doorway.** A PDLF run saves its own project's repositories with `pdlf-commit.sh`. Every other commit, push and release is the developer's terminal action.
 5. **Files outrank memory.** GBrain is advisory; a real file always wins.
 6. **One fact, one home.** Every fact lives in exactly one document; others point to it. Duplicates drift.
 7. **Verify; never assume.** A claim that cannot be checked is recorded as open, not written as true. A skill is read before it is trusted by its name. In a chain of commands, each step checks its result before the next one runs, so a failure stops the chain instead of writing silently into the wrong place.

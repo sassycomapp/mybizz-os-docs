@@ -490,7 +490,7 @@ With `--status` it only shows what would be committed and changes nothing.
 
 ### Where it stops
 
-- The agent never commits. The developer runs commit-all.
+- The developer runs commit-all. A PDLF run saves its own project's repositories with `pdlf-commit.sh`; no agent commits anything else.
 - Close-out does not keep notes during a session. It acts at the end.
 - commit-all covers the documentation repositories and the scripts repository only. Code repositories are committed separately.
 
@@ -554,7 +554,7 @@ With `--status` it only shows what would be committed and changes nothing.
 ### Shared rules
 
 - **The developer decides.** No system applies a change to a working system, a governing file or a record without the developer's approval.
-- **The agent never commits.** Every commit, push and grant is a line the developer runs.
+- **The agent never commits outside a PDLF run's own project.** There it saves with `pdlf-commit.sh`; every other commit, push and grant is a line the developer runs.
 - **Denials are final.** When Cupcake blocks an action, the system stops and asks. It never retries in another form or works around the block.
 - **Grants are requested, never issued by the agent.** The agent states the folder, website or repository and the count it needs.
 - **Credentials are named, never shown.** A credential appears only as its variable name.
