@@ -1,7 +1,7 @@
 ---
 title: "wsl-path-references"
 doc-id: "mb-8904e69d"
-updated: "2026-12-23"
+updated: "2026-12-26"
 ---
 # WSL Path References
 
@@ -63,7 +63,7 @@ Each project folder holds the project's Anvil app repositories and its project l
 
 | WSL path | What it holds |
 |---|---|
-| `/mnt/c/mybizz/scripts` | `commit-all.sh`, `sync-gbrain.sh`, `mb-doc-check.py` and `mb-doc-check.sources`, `build-docmap.py`, `pdlf-sql.sh` (the only way to the PDLF ledger), the morning-task and backup scripts |
+| `/mnt/c/mybizz/scripts` | `commit-all.sh`, `sync-gbrain.sh`, `mb-doc-check.py` and `mb-doc-check.sources`, `build-docmap.py`, `pdlf-sql.sh` (the only way to the PDLF ledger), `pdlf-devlog.sql` and `pdlf-devlog.py` (a project's PDLF devlog, made from the ledger), the morning-task and backup scripts |
 | `/mnt/c/mybizz/logs` | Logs: `gbrain-logs`, `github-logs`, `cupcake`, `mb-submit-memory`, `morning-tasks`, `weekly-backup` |
 | `/mnt/c/temp` | Temporary files, including drafts David copies into place |
 
