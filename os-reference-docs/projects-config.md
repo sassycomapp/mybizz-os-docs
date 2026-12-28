@@ -1,6 +1,6 @@
 ---
 title: "projects-config"
-updated: "2026-12-26"
+updated: "2026-12-28"
 doc-id: "mb-12d8eda0"
 ---
 # Projects — Config
@@ -42,7 +42,7 @@ Products, prices and build method: [[[default:docs-platform/project-suite-scope/
 
 | Item | Value | Canonical home |
 |---|---|---|
-| PDLF root | `C:\pdlf` (`app-factory` = the steps, `pdlf-library` = its documents) | [[[pdlf:app-factory/readme]]](C:/pdlf/app-factory/README.md), [[[pdlf:agents]]](C:/pdlf/AGENTS.md) |
+| PDLF root | `C:\pdlf` (`app-factory` = the steps, `pdlf-library` = its documents) | [[[pdlf:app-factory/app-factory-readme]]](C:/pdlf/app-factory/app-factory-readme.md), [[[pdlf:agents]]](C:/pdlf/AGENTS.md) |
 | Operating PDLF | — | [[[pdlf:pdlf-library/docs-local/pdlf-user-manual]]](C:/pdlf/pdlf-library/docs-local/pdlf-user-manual.md) |
 | Orchestrator (Step 1) | skill `pdlf-init`; source `C:\pdlf\pdlf-library\skills-local\pdlf-init\SKILL.md`; installed at `~/.claude/skills/pdlf-init/` | [[[pdlf:app-factory/phase-a-init/a01-reference]]](C:/pdlf/app-factory/phase-a-init/a01-reference.md) (entry points, re-run procedure in section 6) |
 | Step discipline | — | [[[pdlf:pdlf-library/specifications-local/spec-execution-discipline]]](C:/pdlf/pdlf-library/specifications-local/spec-execution-discipline.md) |

@@ -1,7 +1,7 @@
 ---
 title: "mybizz-structure"
 doc-id: "mb-f9263c2f"
-updated: "2026-12-26"
+updated: "2026-12-28"
 ---
 # Mybizz Structure
 
@@ -221,7 +221,7 @@ Note that app4 is not present in the scaffold as app4 is the distributed client 
 
 #### Project Library Global
 
-"C:\dev\project-library-global" (See also: "[[[default:readme]]](C:/dev/project-library-global/README.md)")
+"C:\dev\project-library-global" (See also: "[[[default:project-library-global-readme]]](C:/dev/project-library-global/project-library-global-readme.md)")
 
 Shared standards library, referenced by every Mybizz project — global ADRs, policies,
 specifications, document standards and the test suite that apply across the whole division, not to any single project.
@@ -258,7 +258,7 @@ It is a reference library that every project reads from. It depends on nothing e
 
 #### Mybizz Config Documentation
 
-"C:\mybizz\mybizz-config-docs" (See Also: "[[[mybizz-config-docs:readme]]](C:/mybizz/mybizz-config-docs/README.md)")
+"C:\mybizz\mybizz-config-docs" (See Also: "[[[mybizz-config-docs:mybizz-config-docs-readme]]](C:/mybizz/mybizz-config-docs/mybizz-config-docs-readme.md)")
 
 Tool-by-tool configuration reference documents — one folder per tool, each holding a single,
 purely functional reference: what's installed, where, how it's configured, and how to verify
@@ -267,7 +267,7 @@ steady-state functional reference only.
 
 #### PDLF Documentation
 
-"C:\pdlf" (see also: "[[[pdlf:readme]]](C:/pdlf/README.md)" &  "[[[pdlf:pdlf-library/pdlf-explainer-docs/pdlf-explainer]]](C:/pdlf/pdlf-library/pdlf-explainer-docs/pdlf-explainer.md)")
+"C:\pdlf" (see also: "[[[pdlf:pdlf-readme]]](C:/pdlf/pdlf-readme.md)" &  "[[[pdlf:pdlf-library/pdlf-explainer-docs/pdlf-explainer]]](C:/pdlf/pdlf-library/pdlf-explainer-docs/pdlf-explainer.md)")
 
 PDLF (Project Development Lifecycle Framework) is an implemented system, not a project. It builds Anvil applications. The developer chooses an application and starts PDLF's orchestrator in a Claude Code session in the project's workspace; the orchestrator then runs the steps of the run in order, from the application's definition to its release. The applications PDLF builds are the projects. PDLF itself has no code repository.
 
