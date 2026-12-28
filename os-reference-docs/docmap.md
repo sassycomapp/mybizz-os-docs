@@ -1,6 +1,6 @@
 ---
 title: "docmap"
-updated: "2026-12-23"
+updated: "2026-12-28"
 doc-id: "mb-8a86af5b"
 ---
 # Mybizz Division — Docmap
@@ -62,7 +62,7 @@ C:\data-mybizz-mgt\
 ├── assets/                 ← Images and logos
 ├── desktop/                ← Operating documents: developers-duties, master-task-list
 ├── Tools and apps/         ← Notes on tools and apps
-├── README.md               ← What this folder is
+├── data-mybizz-mgt-readme.md               ← What this folder is
 ├── creative/               ← Creative work: images, video and design material
 ├── business/               ← Business documentation: mybizz-live and one folder per business
 ├── claude-files/           ← Claude's instruction and command files: the only copy; `~/.claude` links to them
@@ -115,7 +115,7 @@ C:\dev\
 │   ├── security-global/                         ← Security documents
 │   ├── specifications-global/                   ← Specifications
 │   ├── test-suite/                              ← Test method, catalogue and conformance checks
-│   ├── README.md                                ← What this library is
+│   ├── project-library-global-readme.md         ← What this library is
 │   ├── docs-platform/                           ← Platform research and records: Stripe, schema, statutory justification
 │   │   ├── project-suite-scope/                 ← Suite design: products, build method
 │   │   ├── authoritative-schema.md              ← Database schema rules, column types, shared tables
@@ -149,7 +149,7 @@ C:\pdlf\
 ├── app-factory/            ← One set of step documents per pipeline step
 ├── pdlf-library/           ← PDLF's own ADRs, specifications, policies, templates and explainers
 ├── AGENTS.md               ← Standing rules for this location
-└── README.md               ← What PDLF is
+└── pdlf-readme.md          ← What PDLF is
 ```
 
 ---
