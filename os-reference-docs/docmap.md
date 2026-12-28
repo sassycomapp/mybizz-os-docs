@@ -5,7 +5,7 @@ doc-id: "mb-8a86af5b"
 ---
 # Mybizz Division — Docmap
 
-**Purpose:** the navigation map of the Mybizz division: where every folder lives, what it is for, and where new files go. Agents read this to understand the territory.
+**Purpose:** the navigation map of the Mybizz division: where every folder lives, what it is for, and where new files go. Agents read this to understand the territory. What each PDLF step uses is in [[[mybizz-os-docs:os-reference-docs/sysmap]]](C:/mybizz/mybizz-os-docs/os-reference-docs/sysmap.md).
 
 **Verified:** 2026-12-23
 
@@ -188,6 +188,7 @@ Outside the division and never mapped: `C:\_data-not mybizz\`, `C:\_data-mybizz-
 | Development trash | `C:\dev\obsolete\` |
 | Temporary files outside PDLF | `C:\temp\` |
 | Installed skills (Claude Code) | `~/.claude/skills/` (WSL) |
+| Agents of Claude Code | Source `C:\mybizz\scripts\agents\`, installed in `~/.claude/agents/` (WSL) |
 | Installed skills (OpenCode) | `~/.config/opencode/skills/` (WSL) |
 | Backups made by WSL scripts | `C:\backup-wsl\{script}\<timestamp>\` |
 | System and tool logs | `C:\mybizz\logs\{tool}\` |

@@ -181,12 +181,13 @@ Every agent MyBizz wrote or installed from outside has a row. OpenCode's own age
 - **Agent** is the agent's name, which is its file name.
 - **Scope** is where the agent works.
 - **Mode** is `Primary` for an agent the developer works with directly, or `Subagent` for an agent another agent calls.
-- **File** is where OpenCode loads the agent from.
+- **File** is where OpenCode or Claude Code loads the agent from.
 - **Description** is what the agent does.
 
 | Owner  | Agent             | Scope        | Mode    | File                                             | Description                                                                                                                                                                                                |
 | ------ | ----------------- | ------------ | ------- | ------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | mybizz | mb-config-manager | All projects | Primary | `~/.config/opencode/agents/mb-config-manager.md` | Keeps every MyBizz skill and system configured to its issuer's standard. Examines, proposes corrections with justification, and applies only what the developer approves. Invoked with /mb-config-manager. |
+| mybizz | systems-manager   | PDLF         | Subagent | `~/.claude/agents/systems-manager.md` (Claude Code) | Called by PDLF's orchestrator for one step or task at a time. Cuts the step into tasks, writes the job sheets, and reads the finished work against its rules. Never does the work. Values: [[[mybizz-config-docs:mb-systems-manager/systems-manager-config]]](C:/mybizz/mybizz-config-docs/mb-systems-manager/systems-manager-config.md). |
 
 ## Documentation
 
