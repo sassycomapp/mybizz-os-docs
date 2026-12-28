@@ -1,7 +1,7 @@
 ---
 title: "repo-organization"
 doc-id: "mb-f38fd0aa"
-updated: "2026-12-26"
+updated: "2026-12-28"
 
 ---
 
@@ -90,3 +90,8 @@ Correlation table of every Git repository on the machine: its GitHub repository,
 **Commit hook and `commit-all.sh`:** they apply to every documentation repository: `default`, `mb-1-fda-project-library`, `mb-2-subs-project-library`, `mb-3-cs-project-library`, `mb-5-mgmt-project-library`, `mb-4-ecom-project-library`, `mb-archify-scope`, `mb-close-out`, `mb-compile-rules`, `mb-form-builder`, `mb-memory-system-diagnostic`, `mb-project-docs`, `mb-sentinel-review`, `mb-submit-memory`, `mb-sysdoc-creator`, `mybizz-config-docs`, `mybizz-os-docs`, `data-mybizz-mgt` and `pdlf`. `commit-all.sh` also covers the scripts repository, `mybizz-scripts`. They do not cover `mb-gbrain-searches`, whose own script commits and pushes it so that the hook never rewrites the recorded GBrain output. They do not cover the app code repositories, the Anvil clone, `gbrain-repo` or the memory governor's folder.
 
 **Branch:** every repository works on `main`, except the Anvil app code repositories, which work on `master` because Anvil syncs that branch.
+
+## Links
+
+- **Uses:** [[[mybizz-os-docs:operating-procedures/commit-all-repositories]]](C:/mybizz/mybizz-os-docs/operating-procedures/commit-all-repositories.md) (committing); [[[mybizz-os-docs:os-reference-docs/docmap]]](C:/mybizz/mybizz-os-docs/os-reference-docs/docmap.md) (folders); [[[mybizz-config-docs:cupcake/cupcake-config]]](C:/mybizz/mybizz-config-docs/cupcake/cupcake-config.md) (evaluation); [[[mybizz-config-docs:gbrain/gbrain-config]]](C:/mybizz/mybizz-config-docs/gbrain/gbrain-config.md) (sources).
+- **Topics:** documents.

@@ -1,7 +1,7 @@
 ---
 title: "memory-master-explainer"
 doc-id: "mb-982b5db3"
-updated: "2026-12-26"
+updated: "2026-12-28"
 ---
 # The Memory Ecosystem — Master Explainer
 
@@ -189,3 +189,8 @@ The whole memory family is under configuration management through its document s
 *Companion documents: the full memory-system map lives here; each component suite's explainer, reference, learnings, and canonical skill (installed in WSL) are listed per component in Section 2. The health check of this ecosystem: `mb-memory-system-diagnostic` (Section 2). The architecture standard: [[[mybizz-config-docs:mb-config-manager/config-manager-explainer|Explainer]]](C:/mybizz/mybizz-config-docs/mb-config-manager/config-manager-explainer.md) (mybizz-config-docs).*
 
 *End of document*
+
+## Links
+
+- **Uses:** [[[mybizz-config-docs:gbrain/gbrain-explainer]]](C:/mybizz/mybizz-config-docs/gbrain/gbrain-explainer.md) (GBrain); [[[mybizz-config-docs:memory-governor/memory-governor-explainer]]](C:/mybizz/mybizz-config-docs/memory-governor/memory-governor-explainer.md) (the governor); [[[mybizz-config-docs:gbrain-dream-cycle/gbrain-dream-cycle-explainer]]](C:/mybizz/mybizz-config-docs/gbrain-dream-cycle/gbrain-dream-cycle-explainer.md) (the dream cycle); [[[mybizz-config-docs:mb-config-manager/config-manager-explainer]]](C:/mybizz/mybizz-config-docs/mb-config-manager/config-manager-explainer.md) (configuration keeping).
+- **Topics:** database; documents.

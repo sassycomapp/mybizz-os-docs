@@ -1,6 +1,6 @@
 ---
 title: "skills-catalog"
-updated: "2026-12-26"
+updated: "2026-12-28"
 doc-id: "mb-992aca7a"
 ---
 
@@ -195,3 +195,8 @@ A system or skill has documents only when MyBizz built it or set it up in its ow
 ## memory-governor naming exemption
 
 The `memory-governor` suite folder and system name lack the `mb-` prefix but stay exactly as named. The system is deeply entrenched (PDLF among others); renaming effort is not worth the outcome. Do not rename.
+
+## Links
+
+- **Uses:** [[[pdlf:pdlf-library/policy-local/pol-skill-invocation]]](C:/pdlf/pdlf-library/policy-local/pol-skill-invocation.md) (using skills); [[[mybizz-os-docs:os-reference-docs/repo-organization]]](C:/mybizz/mybizz-os-docs/os-reference-docs/repo-organization.md) (repositories); [[[mybizz-config-docs:claude-code/claude-code-config]]](C:/mybizz/mybizz-config-docs/claude-code/claude-code-config.md) (where skills load); [[[pdlf:pdlf-library/skills-local/pdlf-init/skill]]](C:/pdlf/pdlf-library/skills-local/pdlf-init/SKILL.md) (the PDLF starter).
+- **Topics:** PDLF; documents.

@@ -1,6 +1,6 @@
 ---
 title: "morning-tasks-explainer"
-updated: "2026-12-15"
+updated: "2026-12-28"
 doc-id: "mb-ce374ee8"
 ---
 # Morning Tasks — Explainer
@@ -44,3 +44,8 @@ A pop-up appears only in three cases:
 - **When the pop-up says the dream cycle is due:** in OpenCode (build mode), run `/mb-memory-system-diagnostic` and answer yes to the dream cycle at its end.
 - **When the pop-up reports a problem:** follow its instruction, then log off and on again. If the problem stays, paste `morning-tasks.log` to Claude.
 - **To set up the task on a new PC:** in PowerShell (Admin), run `C:\mybizz\scripts\register-morning-tasks.ps1`.
+
+## Links
+
+- **Uses:** [[[mybizz-os-docs:operating-procedures/disk-space/disk-space-reference]]](C:/mybizz/mybizz-os-docs/operating-procedures/disk-space/disk-space-reference.md) (disk cleaning); [[[mybizz-os-docs:operating-procedures/daily-ops]]](C:/mybizz/mybizz-os-docs/operating-procedures/daily-ops.md) (daily work).
+- **Topics:** hosting.

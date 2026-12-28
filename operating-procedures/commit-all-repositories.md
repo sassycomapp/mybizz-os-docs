@@ -1,7 +1,7 @@
 ---
 title: "commit-all-repositories"
 doc-id: "mb-313772ce"
-updated: "2026-10-20"
+updated: "2026-12-28"
 ---
 # Commit, update GBrain and push all repositories
 
@@ -92,3 +92,8 @@ All in `C:\mybizz\scripts\` (WSL: `/mnt/c/mybizz/scripts/`):
 | `sync-gbrain.sh` | Updates GBrain from all sources. |
 | `mb-doc-check.py`, `.sources` | The commit hook and its settings. |
 | `rollout-repo.sh` | Brings one repository under the rules. |
+
+## Links
+
+- **Uses:** [[[mybizz-os-docs:os-reference-docs/repo-organization]]](C:/mybizz/mybizz-os-docs/os-reference-docs/repo-organization.md) (the repositories); [[[mybizz-os-docs:operating-procedures/daily-ops]]](C:/mybizz/mybizz-os-docs/operating-procedures/daily-ops.md) (daily work); [[[mybizz-config-docs:commit-all/commit-all-reference]]](C:/mybizz/mybizz-config-docs/commit-all/commit-all-reference.md) (the script).
+- **Topics:** documents; PDLF.

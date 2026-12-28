@@ -1,7 +1,7 @@
 ---
 title: "mybizz-scope-list"
 doc-id: "mb-a5a87568"
-updated: "2026-12-23"
+updated: "2026-12-28"
 
 ---
 
@@ -69,3 +69,8 @@ Notes:
 - "C:\dev\dev-mb-4-ecom\mb-4-ecom-project-library" is IN scope; membership is by content.
 - mb-3-cs-project-library and all of C:\pdlf other than its
   exceptions above are IN scope despite being in development. Transient state schedules the work; it never removes scope.
+
+## Links
+
+- **Uses:** [[[mybizz-os-docs:os-reference-docs/docmap]]](C:/mybizz/mybizz-os-docs/os-reference-docs/docmap.md) (where folders are); [[[mybizz-os-docs:os-reference-docs/repo-organization]]](C:/mybizz/mybizz-os-docs/os-reference-docs/repo-organization.md) (repositories).
+- **Topics:** documents.

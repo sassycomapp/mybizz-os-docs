@@ -1,7 +1,7 @@
 ---
 title: "system-integrity-explainer"
 doc-id: "mb-91e45ce5"
-updated: "2026-12-26"
+updated: "2026-12-28"
 ---
 # System Integrity — Explainer
 
@@ -563,3 +563,8 @@ With `--status` it only shows what would be committed and changes nothing.
 - **Failure is visible.** Cupcake fails closed, because it is the security boundary: a broken guard blocks the agent. mb-doc-check fails open, because a commit is not a security boundary: a broken checker lets the commit through and says so.
 - **One format in every suite.** Explainer headings carry the specification's titles, without numbers. Open items are a numbered list, or the word "None". Every learnings file opens with the same purpose sentence.
 - **Plain records, current state.** Documents state what is true now and why. They do not keep history for its own sake; Git keeps history.
+
+## Links
+
+- **Uses:** [[[mybizz-config-docs:cupcake/cupcake-explainer]]](C:/mybizz/mybizz-config-docs/cupcake/cupcake-explainer.md) (Cupcake); [[[mybizz-config-docs:commit-all/commit-all-explainer]]](C:/mybizz/mybizz-config-docs/commit-all/commit-all-explainer.md) (committing); [[[mybizz-config-docs:mb-close-out/mb-close-out-explainer]]](C:/mybizz/mybizz-config-docs/mb-close-out/mb-close-out-explainer.md) (close-out); [[[mybizz-config-docs:claude-code/claude-code-explainer]]](C:/mybizz/mybizz-config-docs/claude-code/claude-code-explainer.md) (Claude Code); [[[mybizz-os-docs:operating-procedures/system-integrity-operating-guide]]](C:/mybizz/mybizz-os-docs/operating-procedures/system-integrity-operating-guide.md) (when to run them).
+- **Topics:** security; PDLF.

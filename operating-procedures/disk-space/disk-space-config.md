@@ -1,6 +1,6 @@
 ---
 title: "disk-space-config"
-updated: "2026-12-15"
+updated: "2026-12-28"
 doc-id: "mb-16cd2769"
 ---
 # Disk Space — Config
@@ -36,3 +36,8 @@ Kept, never cleaned: `~/.cache/huggingface` (the Kokoro voice models) and `~/.ca
 ## One-time Windows settings (applied)
 
 Hibernation off (no `C:\hiberfil.sys`), no `C:\Windows.old`, as checked on 2026-12-15. Reserved storage, CompactOS and the removed-apps list are set by the one-time procedure in [[[mybizz-os-docs:operating-procedures/disk-space/disk-space-reference]]](C:/mybizz/mybizz-os-docs/operating-procedures/disk-space/disk-space-reference.md).
+
+## Links
+
+- **Uses:** [[[mybizz-os-docs:operating-procedures/disk-space/disk-space-explainer]]](C:/mybizz/mybizz-os-docs/operating-procedures/disk-space/disk-space-explainer.md) (how it works); [[[mybizz-os-docs:operating-procedures/disk-space/disk-space-reference]]](C:/mybizz/mybizz-os-docs/operating-procedures/disk-space/disk-space-reference.md) (procedures); [[[mybizz-os-docs:operating-procedures/disk-space/disk-space-learnings]]](C:/mybizz/mybizz-os-docs/operating-procedures/disk-space/disk-space-learnings.md) (what holds).
+- **Topics:** hosting.

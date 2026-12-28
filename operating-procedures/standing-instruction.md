@@ -1,7 +1,7 @@
 ---
 title: "standing-instruction"
 doc-id: "mb-d76a56ba"
-updated: "2026-10-23"
+updated: "2026-12-28"
 ---
 ## Engineering Instructions
 
@@ -51,3 +51,8 @@ When asking a question, always include your best recommendation.
 Aim for the simplest solution that fully satisfies the requirements.
 
 **Excellence is achieved when the desired outcome is delivered with the minimum necessary complexity — not when there is nothing more to add, but when there is nothing left to take away.**
+
+## Links
+
+- **Uses:** [[[mybizz-os-docs:operating-procedures/grant-paths]]](C:/mybizz/mybizz-os-docs/operating-procedures/grant-paths.md) (asking permission).
+- **Topics:** PDLF.

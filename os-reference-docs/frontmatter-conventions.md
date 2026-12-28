@@ -1,7 +1,7 @@
 ---
 title: "frontmatter-conventions"
 doc-id: "mb-f484bbdf"
-updated: "2026-10-23"
+updated: "2026-12-28"
 ---
 frontmatter conventions:
 
@@ -38,5 +38,11 @@ c) Documents are stored with LF line endings.
 
 d) A retired document is deleted; Git history keeps it.
 
+e) Every document ends with its Links section: [[[default:adr-global/adr-document-frontmatter-and-identity]]](C:/dev/project-library-global/adr-global/adr-document-frontmatter-and-identity.md).
+
 The GBrain side of these rules is in [[[mybizz-config-docs:mb-sysdoc-creator/doc-suite-specification]]](C:/mybizz/mybizz-config-docs/mb-sysdoc-creator/doc-suite-specification.md).
 
+## Links
+
+- **Uses:** [[[mybizz-config-docs:mb-doc-check/doc-check-config]]](C:/mybizz/mybizz-config-docs/mb-doc-check/doc-check-config.md) (the checker); [[[mybizz-config-docs:mb-sysdoc-creator/doc-suite-specification]]](C:/mybizz/mybizz-config-docs/mb-sysdoc-creator/doc-suite-specification.md) (document standard); [[[mybizz-os-docs:operating-procedures/commit-all-repositories]]](C:/mybizz/mybizz-os-docs/operating-procedures/commit-all-repositories.md) (commit).
+- **Topics:** documents.

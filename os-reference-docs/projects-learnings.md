@@ -1,7 +1,7 @@
 ---
 
 title: "projects-learnings"
-updated: "2026-12-26"
+updated: "2026-12-28"
 doc-id: "mb-577ee35d"
 
 ---
@@ -26,3 +26,8 @@ What the Mybizz projects and PDLF setup has shown to hold beyond the standard, a
 | L12 | A feature shared by two or more projects is designed once in `project-library-global` as a module, and each project builds its own instance from it, as an object is built from a class. A project never takes a design, architecture or code from another project. That a client experiences Mybizz-FDA as a lesser Mybizz-CS is a business view, never a design relationship. Any statement contrary to L12 is wrong and must be corrected. | A design taken from another project makes one project depend on another: if Mybizz-CS were cancelled, Mybizz-FDA would lose its source. It also undermines `project-library-global` as the one home of shared design. | David, 2026-12-15 |
 | L13 | The build standard of each feature lives once, in that feature's folder: a shared feature in `project-library-global/shared-features/shared-f-nnn`, a project feature in `features/{slug}-f-nnn` of its library. A project's adaptation of a shared feature lives in `features/{slug}-f-nnn-a` and holds only what the project adds; it extends the shared feature without changing it, and becomes shared only when two or more projects need it. A description of the feature in another document stays and agrees with the folder; none is deleted without David's separate approval. The standard is [[[default:docs-standard-global/docstd-feature-organisation]]](C:/dev/project-library-global/docs-standard-global/docstd-feature-organisation.md). | A full copy of a shared feature in a project drifts from the original, as every second copy does (L1). A new shared design for every small adaptation would bloat `project-library-global` and tie projects to each other's details. One folder per feature lets an agent find the complete requirements without searching. | David, 2026-12-16 |
 | L14 | An order of work between projects is a scheduling choice only. It never creates a design or code dependency between projects. Wording that ties one project's build to another project's finished work is how the breach of L12 entered the documents. | Once the build order was written as a dependency ("after Mybizz-CS finishes it", "taking ... from Mybizz-CS's code"), later documents treated Mybizz-CS as the source of shared design, in place of `project-library-global`. | David, 2026-12-15 |
+
+## Links
+
+- **Uses:** [[[mybizz-os-docs:os-reference-docs/projects-config]]](C:/mybizz/mybizz-os-docs/os-reference-docs/projects-config.md) (values); [[[mybizz-os-docs:os-reference-docs/projects-reference]]](C:/mybizz/mybizz-os-docs/os-reference-docs/projects-reference.md) (procedures); [[[default:docs-platform/project-suite-scope/mybizz-suite-design]]](C:/dev/project-library-global/docs-platform/project-suite-scope/mybizz-suite-design.md) (the suite); [[[default:docs-standard-global/docstd-feature-organisation]]](C:/dev/project-library-global/docs-standard-global/docstd-feature-organisation.md) (feature folders); [[[mybizz-config-docs:claude-code/claude-code-learnings]]](C:/mybizz/mybizz-config-docs/claude-code/claude-code-learnings.md) (Claude Code behaviour); [[[pdlf:app-factory/phase-b-discover-and-define/b11-reference]]](C:/pdlf/app-factory/phase-b-discover-and-define/b11-reference.md) (project setup).
+- **Topics:** PDLF.

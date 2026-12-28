@@ -1,7 +1,7 @@
 ---
 title: "opencode-reset-management"
 doc-id: "mb-d38a6f54"
-updated: "2026-10-07"
+updated: "2026-12-28"
 ---
 # OpenCode Reset Management (WSL)
 
@@ -67,3 +67,8 @@ opencode uninstall --dry-run
 ```
 
 For most cases, start with the **safe cache reset** command, then run `opencode` again.
+
+## Links
+
+- **Uses:** [[[mybizz-config-docs:opencode/opencode-reference]]](C:/mybizz/mybizz-config-docs/opencode/opencode-reference.md) (OpenCode procedures); [[[mybizz-os-docs:operating-procedures/daily-ops]]](C:/mybizz/mybizz-os-docs/operating-procedures/daily-ops.md) (daily work).
+- **Topics:** PDLF.

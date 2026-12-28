@@ -92,3 +92,8 @@ Products, prices and build method: [[[default:docs-platform/project-suite-scope/
 | David's recurring duties | `C:\data-mybizz-mgt\desktop\developers-duties.md` | Itself |
 | Secrets | `~/.secrets/env` (keys), the password manager (passwords) | Never read by an agent |
 | Account sign-in details | `C:\data-mybizz-mgt\access-info\access-info.md` (holds no secrets) | Itself; Claude reads it to know which accounts exist |
+
+## Links
+
+- **Uses:** [[[mybizz-os-docs:os-reference-docs/projects-explainer]]](C:/mybizz/mybizz-os-docs/os-reference-docs/projects-explainer.md) (orientation); [[[mybizz-os-docs:os-reference-docs/projects-reference]]](C:/mybizz/mybizz-os-docs/os-reference-docs/projects-reference.md) (procedures); [[[mybizz-os-docs:os-reference-docs/projects-learnings]]](C:/mybizz/mybizz-os-docs/os-reference-docs/projects-learnings.md) (what holds); [[[default:docs-platform/project-suite-scope/mybizz-suite-design]]](C:/dev/project-library-global/docs-platform/project-suite-scope/mybizz-suite-design.md) (products and prices).
+- **Topics:** PDLF; business.

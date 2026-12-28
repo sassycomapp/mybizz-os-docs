@@ -2,7 +2,7 @@
 
 title: "mb-close-out-copy"
 doc-id: "mb-87fa69c3"
-updated: "2026-12-02"
+updated: "2026-12-28"
 
 ---
 
@@ -92,3 +92,8 @@ DONE; DONE_WITH_REVIEWS_PENDING (list each open memory id); BLOCKED (what stoppe
 - Recall may not show a saved fact, because agent-side recall does not show other projects' facts. The worker log is the record.
 - `under_review` is designed behaviour. Resolve it through Step 8, never by re-submitting with a different confidence.
 - An open review item blocks PDLF steps everywhere. The queue must be empty at the end.
+
+## Links
+
+- **Uses:** [[[mybizz-config-docs:mb-close-out/mb-close-out-reference]]](C:/mybizz/mybizz-config-docs/mb-close-out/mb-close-out-reference.md) (the skill procedure).
+- **Topics:** documents; PDLF.

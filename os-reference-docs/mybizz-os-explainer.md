@@ -1,7 +1,7 @@
 ---
 title: "mybizz-os-explainer"
 doc-id: "mb-ddaef42c"
-updated: "2026-12-26"
+updated: "2026-12-28"
 ---
 # MyBizz-OS — The Comprehensive Explainer
 
@@ -504,3 +504,8 @@ Each diagram is one scope for `mb-archify-scope`: one main path, at most twelve 
 | D9 | Silent-failure detection | 9 | failure → detector → where it shows | Failure classes, detectors, the developer's view |
 | D9A | System-level nuances | 7A | coupling → how it is handled | Two servers, name, startup, default source, facts per source, quick path, dream cycle, MCP load, Cupcake tests, local-only configuration |
 | D10 | The shipped estate | 10 | workspace → master → blank template → client applications | The five applications, isolated client databases |
+
+## Links
+
+- **Uses:** [[[mybizz-config-docs:claude-code/claude-code-explainer]]](C:/mybizz/mybizz-config-docs/claude-code/claude-code-explainer.md) (Claude Code); [[[mybizz-config-docs:gbrain/gbrain-explainer]]](C:/mybizz/mybizz-config-docs/gbrain/gbrain-explainer.md) (GBrain); [[[mybizz-config-docs:cupcake/cupcake-explainer]]](C:/mybizz/mybizz-config-docs/cupcake/cupcake-explainer.md) (Cupcake); [[[mybizz-config-docs:commit-all/commit-all-explainer]]](C:/mybizz/mybizz-config-docs/commit-all/commit-all-explainer.md) (committing); [[[mybizz-config-docs:archify/archify-explainer]]](C:/mybizz/mybizz-config-docs/archify/archify-explainer.md) (diagrams); [[[mybizz-config-docs:graphify/graphify-explainer]]](C:/mybizz/mybizz-config-docs/graphify/graphify-explainer.md) (code graphs); [[[default:adr-global/adr-client-instance-architecture]]](C:/dev/project-library-global/adr-global/adr-client-instance-architecture.md) (client instances); [[[default:adr-global/adr-dependency-based-not-multi-tenant]]](C:/dev/project-library-global/adr-global/adr-dependency-based-not-multi-tenant.md) (tenancy).
+- **Topics:** documents; PDLF.

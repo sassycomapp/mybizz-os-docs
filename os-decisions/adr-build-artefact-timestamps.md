@@ -1,7 +1,7 @@
 ---
 title: "adr-build-artefact-timestamps"
 doc-id: "mb-9e052b00"
-updated: "2026-10-23"
+updated: "2026-12-28"
 ---
 # Build Artefact Timestamps
 
@@ -65,3 +65,8 @@ select an alternative conversion approach.
 ## Why
 
 A fixed `+0200` offset is correct for one computer in one timezone with no daylight saving, and stating it on every timestamp removes any doubt about which timezone a value is in. Client data needs a region, not an offset, because a region's offset changes with daylight saving and clients are in many regions. The two rules never mix: an IANA string is never used for a build artefact, and a fixed offset is never used for client data.
+
+## Links
+
+- **Uses:** [[[mybizz-os-docs:os-reference-docs/frontmatter-conventions]]](C:/mybizz/mybizz-os-docs/os-reference-docs/frontmatter-conventions.md) (document fields).
+- **Topics:** documents.

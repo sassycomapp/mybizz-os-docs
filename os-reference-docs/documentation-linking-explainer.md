@@ -1,7 +1,7 @@
 ---
 title: "documentation-linking-explainer"
 doc-id: "mb-15cd9959"
-updated: "2026-10-23"
+updated: "2026-12-28"
 ---
 # Documentation linking — Explainer
 
@@ -145,6 +145,10 @@ Windows program bypass it.
 - **Write links as `[[name]]` or `[[name|text]]`.** Never write the full form by hand. When the hook
   reports a shared name, write `[[source-id:name]]` as the message shows. Put a path in backticks
   when it only states where something is.
+- **End each document with its Links section.** It says what each linked document is to this one, and
+  gives the topics. The kinds, the topic list and the documents that carry none are in [[[default:adr-global/adr-document-frontmatter-and-identity]]](C:/dev/project-library-global/adr-global/adr-document-frontmatter-and-identity.md).
+- **Ask who uses a shared document** with `python3 /mnt/c/mybizz/scripts/map-links.py DOCUMENT --used-by`.
+  It names the projects, features and PDLF steps that rely on it.
 - **Commit with one command.** `commit-all.sh` commits the documentation repositories listed in [[[mybizz-os-docs:operating-procedures/commit-all-repositories]]](C:/mybizz/mybizz-os-docs/operating-procedures/commit-all-repositories.md), updates GBrain and
   pushes. Never skip the hook with `--no-verify`. The procedure is [[[mybizz-os-docs:operating-procedures/commit-all-repositories]]](C:/mybizz/mybizz-os-docs/operating-procedures/commit-all-repositories.md).
 - **Let GBrain read links across repositories.** `sync-gbrain.sh` ends with a full read of the
@@ -183,3 +187,8 @@ The paths tie the documents to this computer's folder layout. Only commits made 
 `mb-doc-check.sources` and GBrain's source list makes links point to a source that does not exist.
 A GBrain upgrade that changes how page names or links are read would need the hook's page-name rule
 to be checked again; `mb-doc-check.py slug-selftest` does that check.
+
+## Links
+
+- **Uses:** [[[mybizz-config-docs:mb-sysdoc-creator/doc-suite-specification]]](C:/mybizz/mybizz-config-docs/mb-sysdoc-creator/doc-suite-specification.md) (document rules); [[[mybizz-os-docs:os-reference-docs/frontmatter-conventions]]](C:/mybizz/mybizz-os-docs/os-reference-docs/frontmatter-conventions.md) (frontmatter); [[[mybizz-os-docs:operating-procedures/commit-all-repositories]]](C:/mybizz/mybizz-os-docs/operating-procedures/commit-all-repositories.md) (finishing work); [[[mybizz-os-docs:os-reference-docs/repo-organization]]](C:/mybizz/mybizz-os-docs/os-reference-docs/repo-organization.md) (sources); [[[mybizz-config-docs:mb-doc-check/doc-check-config]]](C:/mybizz/mybizz-config-docs/mb-doc-check/doc-check-config.md) (the checker); [[[mybizz-config-docs:gbrain/gbrain-explainer]]](C:/mybizz/mybizz-config-docs/gbrain/gbrain-explainer.md) (how links are used).
+- **Topics:** documents.

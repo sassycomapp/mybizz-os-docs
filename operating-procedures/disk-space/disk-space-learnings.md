@@ -1,6 +1,6 @@
 ---
 title: "disk-space-learnings"
-updated: "2026-12-15"
+updated: "2026-12-28"
 doc-id: "mb-ff2e3a92"
 ---
 # Disk Space — Learnings
@@ -14,3 +14,8 @@ What the disk space set-up has shown to hold, and why. Read in full before chang
 | L3 | WSL "sparse mode" (`--set-sparse`) is not used. | Microsoft marks it as unsafe because of a risk of data corruption. | Microsoft WSL documentation |
 | L4 | Apps are removed only by exact name, never by pattern. | Ubuntu from the Microsoft Store is itself an app; removing it by pattern deletes the Ubuntu virtual disk and everything in it. | One-time procedure |
 | L5 | Commands needing `sudo` or PowerShell (Admin) are the developer's. | Claude Code is refused `sudo`, and its PowerShell runs without administrator rights. | Claude Code settings, 2026-12-15 |
+
+## Links
+
+- **Uses:** [[[mybizz-os-docs:operating-procedures/disk-space/disk-space-config]]](C:/mybizz/mybizz-os-docs/operating-procedures/disk-space/disk-space-config.md) (values); [[[mybizz-os-docs:operating-procedures/disk-space/disk-space-explainer]]](C:/mybizz/mybizz-os-docs/operating-procedures/disk-space/disk-space-explainer.md) (how it works); [[[mybizz-os-docs:operating-procedures/disk-space/disk-space-reference]]](C:/mybizz/mybizz-os-docs/operating-procedures/disk-space/disk-space-reference.md) (procedures).
+- **Topics:** hosting.

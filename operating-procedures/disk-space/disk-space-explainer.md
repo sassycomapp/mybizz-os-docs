@@ -1,6 +1,6 @@
 ---
 title: "disk-space-explainer"
-updated: "2026-12-15"
+updated: "2026-12-28"
 doc-id: "mb-e01ae89b"
 ---
 # Disk Space — Explainer
@@ -29,3 +29,8 @@ Drive C: holds Windows, the Mybizz folders and Ubuntu, which runs inside WSL as 
 - Storage Sense stays on, set to run every day.
 - When the pop-up shows HAND TO CLAUDE, the developer opens Claude Code and says: "run the disk space procedure".
 - A new PC is first set up with the one-time steps in [[[mybizz-os-docs:operating-procedures/disk-space/disk-space-reference]]](C:/mybizz/mybizz-os-docs/operating-procedures/disk-space/disk-space-reference.md).
+
+## Links
+
+- **Uses:** [[[mybizz-os-docs:operating-procedures/disk-space/disk-space-config]]](C:/mybizz/mybizz-os-docs/operating-procedures/disk-space/disk-space-config.md) (values); [[[mybizz-os-docs:operating-procedures/disk-space/disk-space-reference]]](C:/mybizz/mybizz-os-docs/operating-procedures/disk-space/disk-space-reference.md) (procedures); [[[mybizz-os-docs:operating-procedures/disk-space/disk-space-learnings]]](C:/mybizz/mybizz-os-docs/operating-procedures/disk-space/disk-space-learnings.md) (what holds).
+- **Topics:** hosting.

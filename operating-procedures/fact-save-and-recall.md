@@ -1,7 +1,7 @@
 ---
 title: "fact-save-and-recall"
 doc-id: "mb-fdee2c8e"
-updated: "2026-10-07"
+updated: "2026-12-28"
 ---
 # Fact Save and Recall — Operating Procedure
 
@@ -31,3 +31,8 @@ You never need to remember fact numbers. Ask naturally, for example "what do you
 ## Retiring an outdated fact
 
 Name the fact by its number, for example "retire fact-47". The AI expires it inside GBrain; nothing is silently erased, and an audit trail remains. If the fact has been replaced by a better one, the AI records the replacement first, then retires the old one, and tells you it did so in that order.
+
+## Links
+
+- **Uses:** [[[mybizz-os-docs:operating-procedures/opening-and-closing]]](C:/mybizz/mybizz-os-docs/operating-procedures/opening-and-closing.md) (closing a session); [[[mybizz-os-docs:os-reference-docs/memory-master-explainer]]](C:/mybizz/mybizz-os-docs/os-reference-docs/memory-master-explainer.md) (the memory system).
+- **Topics:** documents; database.

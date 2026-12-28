@@ -232,3 +232,8 @@ Repositories and third-party clones are in [[[mybizz-os-docs:os-reference-docs/r
 | Global `CLAUDE.md` | `~/.claude/CLAUDE.md` (WSL) | Global Claude rules |
 | Global `AGENTS.md` | `~/.config/opencode/AGENTS.md` (WSL) | Global agent rules |
 | Project `AGENTS.md` | Each project's repositories, generated from the project's reference file by `/mb-project-docs` | Project agent rules |
+
+## Links
+
+- **Uses:** [[[mybizz-os-docs:os-reference-docs/repo-organization]]](C:/mybizz/mybizz-os-docs/os-reference-docs/repo-organization.md) (repositories); [[[mybizz-os-docs:os-reference-docs/mybizz-scope-list]]](C:/mybizz/mybizz-os-docs/os-reference-docs/mybizz-scope-list.md) (scope of documents); [[[mybizz-os-docs:operating-procedures/daily-ops]]](C:/mybizz/mybizz-os-docs/operating-procedures/daily-ops.md) (daily work); [[[data-mybizz-mgt:desktop/master-task-list]]](C:/data-mybizz-mgt/desktop/master-task-list.md) (the task list).
+- **Topics:** documents.

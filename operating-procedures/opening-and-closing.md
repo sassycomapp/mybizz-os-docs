@@ -1,7 +1,7 @@
 ---
 title: "opening-and-closing"
 doc-id: "mb-d8690fef"
-updated: "2026-10-07"
+updated: "2026-12-28"
 ---
 # Session Opening and Closing — Operating Procedure
 
@@ -22,3 +22,8 @@ In any new session, say "open the last session about <topic>". The AI searches G
 ## Deleting an old session
 
 Tell the AI which session page you no longer need. It deletes the GBrain page; a deleted page can be restored for three days. Facts from that session are not deleted with it; facts are retired only through [[[mybizz-os-docs:operating-procedures/fact-save-and-recall]]](C:/mybizz/mybizz-os-docs/operating-procedures/fact-save-and-recall.md).
+
+## Links
+
+- **Uses:** [[[mybizz-os-docs:operating-procedures/fact-save-and-recall]]](C:/mybizz/mybizz-os-docs/operating-procedures/fact-save-and-recall.md) (facts); [[[mybizz-config-docs:mb-close-out/mb-close-out-reference]]](C:/mybizz/mybizz-config-docs/mb-close-out/mb-close-out-reference.md) (the close-out skill).
+- **Topics:** documents; PDLF.

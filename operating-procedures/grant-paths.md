@@ -1,7 +1,7 @@
 ---
 title: "grant-paths"
 doc-id: "mb-f8fd29c2"
-updated: "2026-10-23"
+updated: "2026-12-28"
 ---
 # Grant Paths
 
@@ -16,3 +16,8 @@ net-revoke --domain <domain>
 ```
 
 Why: a grant that names its folder and count gives the agent only what the task needs, and the developer can see exactly what is being opened.
+
+## Links
+
+- **Uses:** [[[mybizz-config-docs:cupcake/cupcake-reference]]](C:/mybizz/mybizz-config-docs/cupcake/cupcake-reference.md) (the rules that block); [[[mybizz-os-docs:operating-procedures/standing-instruction]]](C:/mybizz/mybizz-os-docs/operating-procedures/standing-instruction.md) (standing rules).
+- **Topics:** security; PDLF.

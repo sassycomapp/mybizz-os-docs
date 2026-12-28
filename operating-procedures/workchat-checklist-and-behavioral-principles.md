@@ -1,7 +1,7 @@
 ---
 title: "workchat-checklist-and-behavioral-principles"
 doc-id: "mb-7c7a997e"
-updated: "2026-10-01"
+updated: "2026-12-28"
 ---
 RE-ANCHOR — binding from this point until task scope changes.
 
@@ -31,3 +31,8 @@ re-anchor, re-read them before acting.
    permission. A skill owns its task until it reports completion.
 9. CLOSE-OUT: report done / partial / untouched, each with evidence.
    Failures verbatim, never softened.
+
+## Links
+
+- **Uses:** [[[mybizz-os-docs:operating-procedures/session-start-checklist-and-behavioral-principles]]](C:/mybizz/mybizz-os-docs/operating-procedures/session-start-checklist-and-behavioral-principles.md) (the session variant); [[[mybizz-os-docs:operating-procedures/standing-instruction]]](C:/mybizz/mybizz-os-docs/operating-procedures/standing-instruction.md) (standing rules).
+- **Topics:** PDLF.

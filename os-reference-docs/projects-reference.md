@@ -1,6 +1,6 @@
 ---
 title: "projects-reference"
-updated: "2026-12-26"
+updated: "2026-12-28"
 doc-id: "mb-b874c721"
 ---
 # Projects — Reference
@@ -91,3 +91,8 @@ Owner: [[[mybizz-config-docs:claude-code/claude-code-reference]]](C:/mybizz/mybi
 - Do not push `mb-3-cs-app1` to its `anvil` remote.
 - Do not read secrets files or `.env` files. The access-info folder holds no secrets; Claude reads it to know which accounts exist.
 - Do not upgrade any tool because a newer version is announced; upgrades are David's decision.
+
+## Links
+
+- **Uses:** [[[mybizz-os-docs:os-reference-docs/projects-explainer]]](C:/mybizz/mybizz-os-docs/os-reference-docs/projects-explainer.md) (orientation); [[[mybizz-os-docs:os-reference-docs/projects-config]]](C:/mybizz/mybizz-os-docs/os-reference-docs/projects-config.md) (values); [[[mybizz-os-docs:os-reference-docs/repo-organization]]](C:/mybizz/mybizz-os-docs/os-reference-docs/repo-organization.md) (repositories); [[[mybizz-os-docs:operating-procedures/commit-all-repositories]]](C:/mybizz/mybizz-os-docs/operating-procedures/commit-all-repositories.md) (committing); [[[mybizz-config-docs:claude-code/claude-code-reference]]](C:/mybizz/mybizz-config-docs/claude-code/claude-code-reference.md) (Claude Code); [[[pdlf:pdlf-library/docs-local/pdlf-user-manual]]](C:/pdlf/pdlf-library/docs-local/pdlf-user-manual.md) (running PDLF); [[[data-mybizz-mgt:desktop/master-task-list]]](C:/data-mybizz-mgt/desktop/master-task-list.md) (the task list).
+- **Topics:** PDLF.

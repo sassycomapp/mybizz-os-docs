@@ -1,7 +1,7 @@
 ---
 title: "adr-openai-embedding-provider"
 doc-id: "mb-340d26bd"
-updated: "2026-10-23"
+updated: "2026-12-28"
 ---
 # OpenAI Is GBrain's Embedding Provider
 
@@ -35,3 +35,7 @@ GBrain's embedding pipeline runs on OpenAI's `text-embedding-3-large` model. Thi
 - The chat/reasoning model GBrain uses may still change independently of this decision — this ADR governs embedding only.
 - The current configuration is correct; this ADR binds it against drift.
 
+## Links
+
+- **Uses:** [[[mybizz-config-docs:gbrain/gbrain-config]]](C:/mybizz/mybizz-config-docs/gbrain/gbrain-config.md) (GBrain's embedding settings).
+- **Topics:** database; outside services.

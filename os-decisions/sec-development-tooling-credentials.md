@@ -1,7 +1,7 @@
 ---
 title: "sec-development-tooling-credentials"
 doc-id: "mb-63e4a84b"
-updated: "2026-10-23"
+updated: "2026-12-28"
 ---
 # Development Tooling Credentials
 
@@ -26,3 +26,8 @@ A credential written into a script, or a `.env` file that no `.gitignore` entry 
 ## Verification Requirements
 
 For each credential, confirm where it is stored, that its file is excluded from every tracked repository (`git status` does not show it), and that it was never committed (`git log` holds no trace of the file).
+
+## Links
+
+- **Uses:** [[[default:security-global/infrastructure/sec-development-environment-credential-hygiene]]](C:/dev/project-library-global/security-global/infrastructure/sec-development-environment-credential-hygiene.md) (credential files); [[[default:security-global/secrets/sec-ai-agent-secret-visibility]]](C:/dev/project-library-global/security-global/secrets/sec-ai-agent-secret-visibility.md) (what the agent may see); [[[pdlf:pdlf-library/docs-local/config]]](C:/pdlf/pdlf-library/docs-local/config.md) (the ledger password); [[[mybizz-config-docs:memory-governor/memory-governor-config]]](C:/mybizz/mybizz-config-docs/memory-governor/memory-governor-config.md) (governor credentials).
+- **Topics:** security.

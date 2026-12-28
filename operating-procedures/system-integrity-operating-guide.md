@@ -1,7 +1,7 @@
 ---
 title: "system-integrity-operating-guide"
 doc-id: "mb-3c318153"
-updated: "2026-12-26"
+updated: "2026-12-28"
 ---
 # System Integrity — Operating Guide
 
@@ -65,3 +65,8 @@ Everything else runs only when it is needed.
 - **The developer commits,** with commit-all. A PDLF run saves its own project's repositories with `pdlf-commit.sh`; no agent commits anything else.
 - **Grants come from the developer.** When an agent asks for a grant line, paste it in the WSL terminal.
 - **A block is final.** When Cupcake blocks an agent, the agent stops and asks. Never work around a block.
+
+## Links
+
+- **Uses:** [[[mybizz-os-docs:os-reference-docs/system-integrity-explainer]]](C:/mybizz/mybizz-os-docs/os-reference-docs/system-integrity-explainer.md) (the systems in depth).
+- **Topics:** security; PDLF.

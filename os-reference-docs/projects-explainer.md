@@ -1,6 +1,6 @@
 ---
 title: "projects-explainer"
-updated: "2026-12-26"
+updated: "2026-12-28"
 doc-id: "mb-e4ef09b2"
 ---
 # Projects — Explainer
@@ -63,3 +63,8 @@ The work is done by Claude in Claude Code, inside one workspace per project. Dav
 - When a protection, a workspace or the Claude app changes, the proof test is run again in every project workspace.
 - When an app changes in Anvil, David pulls it to the PC; when Anvil reports an app out of step with GitHub, David merges and never discards.
 - Secrets live only in the private secrets file and the password manager, never in documents, shell start files or settings.
+
+## Links
+
+- **Uses:** [[[mybizz-os-docs:os-reference-docs/projects-config]]](C:/mybizz/mybizz-os-docs/os-reference-docs/projects-config.md) (values); [[[mybizz-os-docs:os-reference-docs/projects-reference]]](C:/mybizz/mybizz-os-docs/os-reference-docs/projects-reference.md) (procedures); [[[mybizz-os-docs:os-reference-docs/projects-learnings]]](C:/mybizz/mybizz-os-docs/os-reference-docs/projects-learnings.md) (learnings).
+- **Topics:** PDLF; documents.

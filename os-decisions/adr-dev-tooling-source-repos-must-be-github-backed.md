@@ -1,7 +1,7 @@
 ---
 title: "adr-dev-tooling-source-repos-must-be-github-backed"
 doc-id: "mb-6b7f097f"
-updated: "2026-12-23"
+updated: "2026-12-28"
 ---
 # Every MyBizz Repository Is GitHub-Backed
 
@@ -57,3 +57,8 @@ Then add it to `repo-organization.md` and, for a documentation repository, to `c
 ## Finding a Local-Only Repository
 
 In the repository's folder, `git remote -v` with empty output means no remote. Commit any pending work, create the GitHub repository as above, and run `gbrain sync --source <id>` to confirm `sync_freshness` clears.
+
+## Links
+
+- **Uses:** [[[mybizz-os-docs:operating-procedures/commit-all-repositories]]](C:/mybizz/mybizz-os-docs/operating-procedures/commit-all-repositories.md) (how they are pushed); [[[mybizz-os-docs:os-reference-docs/repo-organization]]](C:/mybizz/mybizz-os-docs/os-reference-docs/repo-organization.md) (the repositories).
+- **Topics:** security; documents.

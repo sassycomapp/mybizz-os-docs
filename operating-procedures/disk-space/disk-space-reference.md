@@ -1,6 +1,6 @@
 ---
 title: "disk-space-reference"
-updated: "2026-12-15"
+updated: "2026-12-28"
 doc-id: "mb-d8283518"
 ---
 # Disk Space — Reference
@@ -140,3 +140,8 @@ foreach ($a in $apps) { Get-AppxPackage -Name $a | Remove-AppxPackage }
 | Free space on C: | `df -h /mnt/c`, or the `disk-space` line of `morning-tasks.log` | Claude |
 | Weekly cache clean ran | `cache-clean OK` in `morning-tasks.log` | Claude |
 | Storage Sense on, every day | Windows Settings > System > Storage > Storage Sense | David |
+
+## Links
+
+- **Uses:** [[[mybizz-os-docs:operating-procedures/disk-space/disk-space-config]]](C:/mybizz/mybizz-os-docs/operating-procedures/disk-space/disk-space-config.md) (values); [[[mybizz-os-docs:operating-procedures/disk-space/disk-space-explainer]]](C:/mybizz/mybizz-os-docs/operating-procedures/disk-space/disk-space-explainer.md) (how it works); [[[mybizz-os-docs:operating-procedures/disk-space/disk-space-learnings]]](C:/mybizz/mybizz-os-docs/operating-procedures/disk-space/disk-space-learnings.md) (what holds).
+- **Topics:** hosting.

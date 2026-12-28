@@ -1,7 +1,7 @@
 ---
 title: "wsl-path-references"
 doc-id: "mb-8904e69d"
-updated: "2026-12-26"
+updated: "2026-12-28"
 ---
 # WSL Path References
 
@@ -98,3 +98,8 @@ Commit, update GBrain and push everything: `bash /mnt/c/mybizz/scripts/commit-al
 | `~/.config/systemd/user` | The memory governor's two service unit files |
 | `~/backups` | Pre-upgrade backups and the logs of `commit-all.sh`; private |
 | `~/tools/kokoro` | Kokoro, the narration voices for the films |
+
+## Links
+
+- **Uses:** [[[mybizz-os-docs:os-reference-docs/projects-config]]](C:/mybizz/mybizz-os-docs/os-reference-docs/projects-config.md) (workspaces); [[[mybizz-config-docs:cupcake/cupcake-reference]]](C:/mybizz/mybizz-config-docs/cupcake/cupcake-reference.md) (write grants).
+- **Topics:** documents.
