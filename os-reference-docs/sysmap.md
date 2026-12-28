@@ -17,7 +17,7 @@ doc-id: "mb-3340bccd"
 |---|---|---|
 | PDLF | The steps, their order and how each is run and closed | [[[pdlf:app-factory/phase-a-init/a01-config]]](C:/pdlf/app-factory/phase-a-init/a01-config.md); [[[pdlf:pdlf-library/specifications-local/spec-execution-discipline]]](C:/pdlf/pdlf-library/specifications-local/spec-execution-discipline.md) |
 | The ledger | Where every run, step, task and gate stands. Its lock refuses a start without a job sheet and a close without its passes | [[[pdlf:pdlf-library/specifications-local/spec-postgres-ledger]]](C:/pdlf/pdlf-library/specifications-local/spec-postgres-ledger.md) |
-| The Systems Manager | The task map and the job sheets, and the pass of the method | [[[mybizz-config-docs:mb-systems-manager/systems-manager-reference]]](C:/mybizz/mybizz-config-docs/mb-systems-manager/systems-manager-reference.md) |
+| The Systems Manager | The task map and the job sheets, and the pass of the method | [[[pdlf:pdlf-library/systems-manager/systems-manager-reference]]](C:/pdlf/pdlf-library/systems-manager/systems-manager-reference.md) |
 | `project-library-global` | The rules, features, tests and Anvil manuals every product shares | [[[mybizz-os-docs:os-reference-docs/mybizz-structure]]](C:/mybizz/mybizz-os-docs/os-reference-docs/mybizz-structure.md) |
 | The project library | What the product varies, its tickets, and what each step produced | [[[mybizz-os-docs:os-reference-docs/projects-explainer]]](C:/mybizz/mybizz-os-docs/os-reference-docs/projects-explainer.md) |
 | Links and GBrain | The way from a task to every document that governs it. The files are the source; GBrain is the index | [[[mybizz-os-docs:os-reference-docs/documentation-linking-explainer]]](C:/mybizz/mybizz-os-docs/os-reference-docs/documentation-linking-explainer.md) |
@@ -115,5 +115,5 @@ doc-id: "mb-3340bccd"
 
 ## Links
 
-- **Uses:** [[[mybizz-os-docs:os-reference-docs/docmap]]](C:/mybizz/mybizz-os-docs/os-reference-docs/docmap.md); [[[mybizz-os-docs:os-reference-docs/skills-catalog]]](C:/mybizz/mybizz-os-docs/os-reference-docs/skills-catalog.md); [[[mybizz-config-docs:mb-systems-manager/systems-manager-reference]]](C:/mybizz/mybizz-config-docs/mb-systems-manager/systems-manager-reference.md); [[[mybizz-os-docs:os-reference-docs/documentation-linking-explainer]]](C:/mybizz/mybizz-os-docs/os-reference-docs/documentation-linking-explainer.md); [[[pdlf:app-factory/phase-a-init/a01-config]]](C:/pdlf/app-factory/phase-a-init/a01-config.md).
+- **Uses:** [[[mybizz-os-docs:os-reference-docs/docmap]]](C:/mybizz/mybizz-os-docs/os-reference-docs/docmap.md); [[[mybizz-os-docs:os-reference-docs/skills-catalog]]](C:/mybizz/mybizz-os-docs/os-reference-docs/skills-catalog.md); [[[pdlf:pdlf-library/systems-manager/systems-manager-reference]]](C:/pdlf/pdlf-library/systems-manager/systems-manager-reference.md); [[[mybizz-os-docs:os-reference-docs/documentation-linking-explainer]]](C:/mybizz/mybizz-os-docs/os-reference-docs/documentation-linking-explainer.md); [[[pdlf:app-factory/phase-a-init/a01-config]]](C:/pdlf/app-factory/phase-a-init/a01-config.md).
 - **Topics:** PDLF; documents.

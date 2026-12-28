@@ -182,6 +182,7 @@ Outside the division and never mapped: `C:\_data-not mybizz\`, `C:\_data-mybizz-
 | PDLF documents | `C:\pdlf\` |
 | PDLF working files | `C:\pdlf\pdlf-library\wip\` |
 | Component documents | `C:\mybizz\mybizz-config-docs\{component}\` |
+| Systems Manager documents | `C:\pdlf\pdlf-library\systems-manager\`; its tests in `C:\mybizz\mybizz-config-docs\mb-systems-manager\tests\` |
 | Operating procedures and system-wide reference | `C:\mybizz\mybizz-os-docs\` |
 | Developer's operating documents | `C:\data-mybizz-mgt\desktop\` |
 | Long-term reference store | `C:\mybizz\archive\` |
