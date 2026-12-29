@@ -3,6 +3,9 @@
 title: "projects-learnings"
 updated: "2026-12-28"
 doc-id: "mb-577ee35d"
+type: system
+tags: ["PDLF"]
+aliases: ["mb-577ee35d"]
 
 ---
 

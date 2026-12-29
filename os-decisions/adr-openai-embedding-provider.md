@@ -2,6 +2,9 @@
 title: "adr-openai-embedding-provider"
 doc-id: "mb-340d26bd"
 updated: "2026-12-28"
+type: decision
+tags: ["database", "outside services"]
+aliases: ["mb-340d26bd"]
 ---
 # OpenAI Is GBrain's Embedding Provider
 

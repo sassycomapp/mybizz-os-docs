@@ -2,6 +2,9 @@
 title: "mybizz-os-explainer"
 doc-id: "mb-ddaef42c"
 updated: "2026-12-28"
+type: system
+tags: ["documents", "PDLF"]
+aliases: ["mb-ddaef42c"]
 ---
 # MyBizz-OS — The Comprehensive Explainer
 

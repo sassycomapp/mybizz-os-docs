@@ -1,15 +1,29 @@
 ---
 title: "commit-all-repositories"
 doc-id: "mb-313772ce"
-updated: "2026-12-28"
+updated: "2026-12-29"
+type: procedure
+tags: ["documents", "PDLF"]
+aliases: ["mb-313772ce"]
 ---
 # Commit, update GBrain and push all repositories
 
-The one procedure to follow every time you finish work on any documentation repository on the commit-all list. It keeps every repository committed, GBrain current and GitHub up to date at the same time. It is the "after doing work" step of [[[mybizz-os-docs:operating-procedures/daily-ops]]](C:/mybizz/mybizz-os-docs/operating-procedures/daily-ops.md).
+The one procedure that commits the documentation repositories, updates GBrain and pushes. It keeps every repository committed, GBrain current and GitHub up to date at the same time. It is the "after doing work" step of [[[mybizz-os-docs:operating-procedures/daily-ops]]](C:/mybizz/mybizz-os-docs/operating-procedures/daily-ops.md).
 
 The repositories on the commit-all list are the documentation repositories and the scripts repository named in [[[mybizz-os-docs:os-reference-docs/repo-organization]]](C:/mybizz/mybizz-os-docs/os-reference-docs/repo-organization.md), section "Commit hook and `commit-all.sh`". `commit-all.sh` holds the same list.
 
-## Every time
+## When to run it
+
+Run it once, when a step is finished and checked. A step is a whole agreed piece of work, not one change within it. Several small tasks done together are one step.
+
+- **During a step:** never. Unsaved work stays safe in the files, and a search opens the file itself.
+- **In a PDLF run:** `pdlf-commit.sh` saves the project after each PDLF step. `commit-all.sh` runs once, at the planned stop, because it never runs while Claude is working.
+- **At a close-out:** the close-out ends with it. Do not run it again.
+- **Claude never asks for it** in the middle of a step.
+
+GBrain is paid for each document that is new or changed. One run at the end of a step pays once for a document that was changed ten times.
+
+## The procedure
 
 1. Open a WSL terminal. Always commit from WSL, never from Windows.
 2. Optional: see what would be committed. This changes nothing.
@@ -50,7 +64,7 @@ GitHub has commits that your computer does not. Do not force the push. Ask Claud
 
 - **Links.** Anyone, human or AI, writes a link as `[[name]]` or `[[name|shown text]]`. The hook turns it into the standard form `[[[source-id:name]]](C:/full/path.md)`, which GBrain follows and MarkText opens. Never write the long form by hand.
 - **Paths.** A document path pasted into running text becomes a link. A path written in `backticks` stays plain text. Put a path in backticks when it only states where something is.
-- **Frontmatter.** Every document has `title`, `doc-id` and `updated`. The hook adds what is missing. `doc-id` never changes. `updated` changes only when the document really changed.
+- **Frontmatter.** Every document has `title`, `doc-id`, `updated`, `type` and `aliases`, and `tags` where it has topics. The hook writes them. `doc-id` never changes. `updated` changes only when the document really changed.
 - **Line endings.** Documents are stored with LF. MarkText is set to LF.
 - **Never touched.** `SKILL.md` files.
 

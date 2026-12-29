@@ -3,6 +3,9 @@
 title: "mb-close-out-copy"
 doc-id: "mb-87fa69c3"
 updated: "2026-12-28"
+type: system
+tags: ["documents", "PDLF"]
+aliases: ["mb-87fa69c3"]
 
 ---
 

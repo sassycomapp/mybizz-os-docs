@@ -1,7 +1,10 @@
 ---
 title: "skills-catalog"
-updated: "2026-12-28"
+updated: "2026-12-29"
 doc-id: "mb-992aca7a"
+type: system
+tags: ["PDLF", "documents"]
+aliases: ["mb-992aca7a"]
 ---
 
 ## Description
@@ -187,7 +190,10 @@ Every agent MyBizz wrote or installed from outside has a row. OpenCode's own age
 | Owner  | Agent             | Scope        | Mode    | File                                             | Description                                                                                                                                                                                                |
 | ------ | ----------------- | ------------ | ------- | ------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | mybizz | mb-config-manager | All projects | Primary | `~/.config/opencode/agents/mb-config-manager.md` | Keeps every MyBizz skill and system configured to its issuer's standard. Examines, proposes corrections with justification, and applies only what the developer approves. Invoked with /mb-config-manager. |
-| mybizz | systems-manager   | PDLF         | Subagent | `~/.claude/agents/systems-manager.md` (Claude Code) | Called by PDLF's orchestrator for one step or task at a time. Cuts the step into tasks, writes the job sheets, and reads the finished work against its rules. Never does the work. Values: [[[pdlf:pdlf-library/systems-manager/systems-manager-config]]](C:/pdlf/pdlf-library/systems-manager/systems-manager-config.md). |
+| mybizz | controller | PDLF | Primary | `~/.claude/agents/controller.md` (Claude Code), not yet built | Directs the Agency. Speaks with the developer, divides each step into tasks and corrects the system. Scope: [[[pdlf:pdlf-library/agency/agents/controller/controller-scope]]](C:/pdlf/pdlf-library/agency/agents/controller/controller-scope.md). |
+| mybizz | librarian | PDLF | Subagent | `~/.claude/agents/librarian.md` (Claude Code), not yet built | Keeps the knowledge graph and supplies the exact rules for a task, each with its address. Scope: [[[pdlf:pdlf-library/agency/agents/librarian/librarian-scope]]](C:/pdlf/pdlf-library/agency/agents/librarian/librarian-scope.md). |
+| mybizz | orchestrator | PDLF | Subagent | `~/.claude/agents/orchestrator.md` (Claude Code), not yet built | Runs the steps of the PDLF, has each task done by a subagent and keeps the record. Scope: [[[pdlf:pdlf-library/agency/agents/orchestrator/orchestrator-scope]]](C:/pdlf/pdlf-library/agency/agents/orchestrator/orchestrator-scope.md). |
+| mybizz | qc | PDLF | Subagent | `~/.claude/agents/qc.md` (Claude Code), not yet built | States what a task must meet, inspects the finished work and alone releases it. Scope: [[[pdlf:pdlf-library/agency/agents/qc/qc-scope]]](C:/pdlf/pdlf-library/agency/agents/qc/qc-scope.md). |
 
 ## Documentation
 

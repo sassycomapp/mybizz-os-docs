@@ -2,6 +2,9 @@
 title: "session-start-checklist-and-behavioral-principles"
 doc-id: "mb-8ae4911d"
 updated: "2026-12-28"
+type: procedure
+tags: ["PDLF"]
+aliases: ["mb-8ae4911d"]
 ---
 RE-ANCHOR — binding from this point until task scope changes.
 

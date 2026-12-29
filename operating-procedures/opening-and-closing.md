@@ -2,6 +2,9 @@
 title: "opening-and-closing"
 doc-id: "mb-d8690fef"
 updated: "2026-12-28"
+type: procedure
+tags: ["documents", "PDLF"]
+aliases: ["mb-d8690fef"]
 ---
 # Session Opening and Closing — Operating Procedure
 

@@ -2,6 +2,9 @@
 title: "memory-master-explainer"
 doc-id: "mb-982b5db3"
 updated: "2026-12-28"
+type: system
+tags: ["database", "documents"]
+aliases: ["mb-982b5db3"]
 ---
 # The Memory Ecosystem — Master Explainer
 

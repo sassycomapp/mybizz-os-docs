@@ -1,7 +1,10 @@
 ---
 title: "daily-ops"
 doc-id: "mb-2d7af6f7"
-updated: "2026-12-28"
+updated: "2026-12-29"
+type: procedure
+tags: ["documents", "PDLF"]
+aliases: ["mb-2d7af6f7"]
 ---
 # Daily Operations — Quick Reference
 
@@ -112,6 +115,8 @@ Run `/mb-close-out`. It writes the session page, saves the facts, updates the pr
 
 ### Commit all, outside a close-out
 
+Once, when a step is finished and checked. Never during a step.
+
 ```bash
 bash /mnt/c/mybizz/scripts/commit-all.sh "what you did"
 ```
@@ -174,7 +179,7 @@ Never upgrade GBrain with `gbrain self-upgrade` or `gbrain upgrade` — the proc
 ### GBRAIN TEST — confirm search is working
 
 ```bash
-gbrain query "client instance architecture"
+gbrain search "client instance architecture"
 ```
 
 Should return results.

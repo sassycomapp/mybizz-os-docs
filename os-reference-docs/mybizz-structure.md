@@ -2,6 +2,9 @@
 title: "mybizz-structure"
 doc-id: "mb-f9263c2f"
 updated: "2026-12-28"
+type: system
+tags: ["documents", "business"]
+aliases: ["mb-f9263c2f"]
 ---
 # Mybizz Structure
 

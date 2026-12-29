@@ -2,6 +2,9 @@
 title: "opencode-reset-management"
 doc-id: "mb-d38a6f54"
 updated: "2026-12-28"
+type: system
+tags: ["PDLF"]
+aliases: ["mb-d38a6f54"]
 ---
 # OpenCode Reset Management (WSL)
 

@@ -2,6 +2,9 @@
 title: "adr-dev-tooling-source-repos-must-be-github-backed"
 doc-id: "mb-6b7f097f"
 updated: "2026-12-28"
+type: decision
+tags: ["security", "documents"]
+aliases: ["mb-6b7f097f"]
 ---
 # Every MyBizz Repository Is GitHub-Backed
 

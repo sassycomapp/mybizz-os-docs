@@ -2,6 +2,9 @@
 title: "projects-config"
 updated: "2026-12-28"
 doc-id: "mb-12d8eda0"
+type: system
+tags: ["PDLF", "business"]
+aliases: ["mb-12d8eda0"]
 ---
 # Projects — Config
 

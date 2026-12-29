@@ -1,7 +1,10 @@
 ---
 title: "system-integrity-operating-guide"
 doc-id: "mb-3c318153"
-updated: "2026-12-28"
+updated: "2026-12-29"
+type: procedure
+tags: ["security", "PDLF"]
+aliases: ["mb-3c318153"]
 ---
 # System Integrity — Operating Guide
 
@@ -10,7 +13,7 @@ How and when the developer runs each of the eight System Integrity systems. The 
 ## The daily rhythm
 
 1. **While working:** nothing to run. Cupcake guards every agent action by itself.
-2. **To save work at any time:** run commit-all in the WSL terminal.
+2. **When a step is finished and checked:** run commit-all once in the WSL terminal. Never during a step.
 3. **When a section of work is finished:** run `/mb-close-out` in OpenCode. It ends with commit-all.
 
 Everything else runs only when it is needed.
@@ -28,7 +31,7 @@ Everything else runs only when it is needed.
 - **If commit-all says BLOCKED:** read the reason it prints, fix it, run commit-all again.
 
 ### commit-all — commits, updates GBrain and pushes
-- **When:** whenever work should be saved, and at the end of every close-out.
+- **When:** once, at the end of a step. A close-out ends with it, so it is not run again after one.
 - **Where:** WSL terminal.
 - **How:** `bash /mnt/c/mybizz/scripts/commit-all.sh "short message"`
 - **Preview only:** `bash /mnt/c/mybizz/scripts/commit-all.sh --status`

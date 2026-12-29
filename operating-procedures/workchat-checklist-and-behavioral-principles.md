@@ -2,6 +2,9 @@
 title: "workchat-checklist-and-behavioral-principles"
 doc-id: "mb-7c7a997e"
 updated: "2026-12-28"
+type: procedure
+tags: ["PDLF"]
+aliases: ["mb-7c7a997e"]
 ---
 RE-ANCHOR — binding from this point until task scope changes.
 

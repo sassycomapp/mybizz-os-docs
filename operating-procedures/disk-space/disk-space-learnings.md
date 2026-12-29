@@ -2,6 +2,9 @@
 title: "disk-space-learnings"
 updated: "2026-12-28"
 doc-id: "mb-ff2e3a92"
+type: procedure
+tags: ["hosting"]
+aliases: ["mb-ff2e3a92"]
 ---
 # Disk Space — Learnings
 

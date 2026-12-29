@@ -2,6 +2,9 @@
 title: "wsl-path-references"
 doc-id: "mb-8904e69d"
 updated: "2026-12-28"
+type: system
+tags: ["documents"]
+aliases: ["mb-8904e69d"]
 ---
 # WSL Path References
 

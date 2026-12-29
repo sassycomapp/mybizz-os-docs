@@ -2,6 +2,9 @@
 title: "sec-development-tooling-credentials"
 doc-id: "mb-63e4a84b"
 updated: "2026-12-28"
+type: decision
+tags: ["security"]
+aliases: ["mb-63e4a84b"]
 ---
 # Development Tooling Credentials
 

@@ -2,6 +2,9 @@
 title: "disk-space-reference"
 updated: "2026-12-28"
 doc-id: "mb-d8283518"
+type: procedure
+tags: ["hosting"]
+aliases: ["mb-d8283518"]
 ---
 # Disk Space — Reference
 

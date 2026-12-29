@@ -2,6 +2,9 @@
 title: "standing-instruction"
 doc-id: "mb-d76a56ba"
 updated: "2026-12-28"
+type: procedure
+tags: ["PDLF"]
+aliases: ["mb-d76a56ba"]
 ---
 ## Engineering Instructions
 

@@ -2,6 +2,9 @@
 title: "grant-paths"
 doc-id: "mb-f8fd29c2"
 updated: "2026-12-28"
+type: procedure
+tags: ["security", "PDLF"]
+aliases: ["mb-f8fd29c2"]
 ---
 # Grant Paths
 

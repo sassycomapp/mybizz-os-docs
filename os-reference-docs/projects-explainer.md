@@ -2,6 +2,9 @@
 title: "projects-explainer"
 updated: "2026-12-28"
 doc-id: "mb-e4ef09b2"
+type: system
+tags: ["PDLF", "documents"]
+aliases: ["mb-e4ef09b2"]
 ---
 # Projects — Explainer
 

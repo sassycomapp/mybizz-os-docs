@@ -2,6 +2,9 @@
 title: "fact-save-and-recall"
 doc-id: "mb-fdee2c8e"
 updated: "2026-12-28"
+type: procedure
+tags: ["documents", "database"]
+aliases: ["mb-fdee2c8e"]
 ---
 # Fact Save and Recall — Operating Procedure
 

@@ -1,7 +1,10 @@
 ---
 title: "documentation-linking-explainer"
 doc-id: "mb-15cd9959"
-updated: "2026-12-28"
+updated: "2026-12-29"
+type: system
+tags: ["documents"]
+aliases: ["mb-15cd9959"]
 ---
 # Documentation linking — Explainer
 
@@ -43,11 +46,14 @@ in lower case, with spaces turned into hyphens and without `.md`. `Tools and app
 repository becomes `tools-and-apps/strix`. The hook uses GBrain's own rule, so the name it writes
 is the name GBrain expects.
 
-**Three frontmatter fields.** Every document starts with `title`, `doc-id` and `updated`, except the files and folders listed in [[[mybizz-config-docs:mb-doc-check/doc-check-config]]](C:/mybizz/mybizz-config-docs/mb-doc-check/doc-check-config.md).
+**The frontmatter fields.** Every document starts with `title`, `doc-id`, `updated`, `type`, `tags` and `aliases`, except the files and folders listed in [[[mybizz-config-docs:mb-doc-check/doc-check-config]]](C:/mybizz/mybizz-config-docs/mb-doc-check/doc-check-config.md).
 - `title` is the file name without `.md`.
 - `doc-id` is a permanent random code such as `mb-3fa91c2e`. It is created once and never changes,
   whatever happens to the file.
 - `updated` is the date of the last real change to the document, for example `"2026-10-01"`.
+
+- `type`, `tags` and `aliases` are what a search uses: what the document is, its topics, and the names it
+  answers to. The program writes them from the folder, the Links section and the `doc-id`.
 
 **Two ways a link can be wrong.** It can point to nothing (the document does not exist), or it can
 name something that exists in several places (`README` exists in many repositories). The hook
@@ -57,8 +63,8 @@ catches both at the moment you commit.
 
 At every commit, for every document in that commit:
 
-1. **Completes the frontmatter.** Adds a missing `title`, a missing `doc-id` and the `updated`
-   date. It never changes an existing `title` or `doc-id`.
+1. **Completes the frontmatter.** Adds a missing `title`, a missing `doc-id`, the `updated`
+   date, and the fields `type`, `tags` and `aliases`. It never changes an existing `title` or `doc-id`.
 2. **Writes every link in the full form.** It converts `[[name]]`, `[[folder/name]]`,
    `[[source-id:name]]`, ordinary markdown links to documents, and document paths pasted into the
    text.
@@ -71,7 +77,7 @@ At every commit, for every document in that commit:
    shared name, the exact links you can write instead.
 6. **Stores every document with LF line endings.**
 7. **Moves the `updated` date only for a real change.** A document that is new, moved, or changed
-   in anything other than its date line gets today's date. A document whose only difference is the
+   in anything other than its date line and its search fields gets today's date. A document whose only difference is the
    date line, or its line endings, keeps its old date.
 
 What it never does: move, rename or delete a file; touch `SKILL.md` files (installed skills); or commit for you.

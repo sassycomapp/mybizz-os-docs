@@ -2,6 +2,9 @@
 title: "projects-reference"
 updated: "2026-12-28"
 doc-id: "mb-b874c721"
+type: system
+tags: ["PDLF"]
+aliases: ["mb-b874c721"]
 ---
 # Projects — Reference
 

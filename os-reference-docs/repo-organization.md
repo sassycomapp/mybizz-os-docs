@@ -2,6 +2,9 @@
 title: "repo-organization"
 doc-id: "mb-f38fd0aa"
 updated: "2026-12-28"
+type: system
+tags: ["documents"]
+aliases: ["mb-f38fd0aa"]
 
 ---
 

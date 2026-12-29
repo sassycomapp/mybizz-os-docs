@@ -2,6 +2,9 @@
 title: "disk-space-explainer"
 updated: "2026-12-28"
 doc-id: "mb-e01ae89b"
+type: procedure
+tags: ["hosting"]
+aliases: ["mb-e01ae89b"]
 ---
 # Disk Space — Explainer
 

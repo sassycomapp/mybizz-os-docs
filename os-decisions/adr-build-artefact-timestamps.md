@@ -2,6 +2,9 @@
 title: "adr-build-artefact-timestamps"
 doc-id: "mb-9e052b00"
 updated: "2026-12-28"
+type: decision
+tags: ["documents"]
+aliases: ["mb-9e052b00"]
 ---
 # Build Artefact Timestamps
 

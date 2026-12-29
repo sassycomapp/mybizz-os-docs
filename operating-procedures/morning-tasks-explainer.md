@@ -2,6 +2,9 @@
 title: "morning-tasks-explainer"
 updated: "2026-12-28"
 doc-id: "mb-ce374ee8"
+type: procedure
+tags: ["hosting"]
+aliases: ["mb-ce374ee8"]
 ---
 # Morning Tasks — Explainer
 
