@@ -1,7 +1,7 @@
 ---
 title: "wsl-path-references"
 doc-id: "mb-8904e69d"
-updated: "2026-12-28"
+updated: "2026-12-29"
 type: system
 tags: ["documents"]
 aliases: ["mb-8904e69d"]
@@ -88,7 +88,7 @@ Commit, update GBrain and push everything: `bash /mnt/c/mybizz/scripts/commit-al
 | `~/.config/opencode/AGENTS.md` | OpenCode's agent instructions |
 | `~/.config/opencode/skills` | OpenCode's skills |
 | `~/.config/opencode/plugin` | OpenCode plugins, including Cupcake's and `i-have-adhd.mjs` |
-| `~/.config/cupcake/policies/opencode` | Cupcake policies (`.rego`); enabling and disabling: [[[mybizz-config-docs:cupcake/cupcake-reference\|Cupcake reference]]](C:/mybizz/mybizz-config-docs/cupcake/cupcake-reference.md), "Disabling Cupcake" |
+| `~/.config/cupcake/policies/opencode` and `~/.config/cupcake/policies/claude` | Cupcake's compiled rules for OpenCode and for Claude Code; connecting and disconnecting: [[[mybizz-config-docs:cupcake/cupcake-reference]]](C:/mybizz/mybizz-config-docs/cupcake/cupcake-reference.md) |
 | `~/.agents/skills/i-have-adhd` | The `i-have-adhd` skill |
 
 ## 8. GBrain, memory and tools (Linux home)

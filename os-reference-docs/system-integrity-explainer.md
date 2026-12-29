@@ -1,7 +1,7 @@
 ---
 title: "system-integrity-explainer"
 doc-id: "mb-91e45ce5"
-updated: "2026-12-28"
+updated: "2026-12-29"
 type: system
 tags: ["security", "PDLF"]
 aliases: ["mb-91e45ce5"]
@@ -46,7 +46,7 @@ System Integrity has four jobs:
 The six systems are:
 
 - **mb-sysdoc-creator:** writes the documents for each system.
-- **Cupcake**, with its rule-building skill **mb-compile-rules:** enforces the rules on every OpenCode agent action. Claude Code, which runs PDLF, has its own permission rules and sandbox.
+- **Cupcake**, with its rule-building skill **mb-compile-rules:** enforces the rules on every agent action, in Claude Code and in OpenCode.
 - **mb-config-manager:** checks each system against its documents and proposes corrections.
 - **mb-doc-check:** keeps every document and link correct at the moment it is committed.
 - **mb-project-docs:** keeps each project's own documents current.
@@ -80,7 +80,7 @@ The governing sentence of MyBizz-OS applies here in full: **the developer decide
 | System | Kind | Its one job | When it runs | Who starts it |
 |---|---|---|---|---|
 | mb-sysdoc-creator | Skill | Research a system against its issuer and write or refresh its four documents | When a system needs documenting or re-documenting | The developer, or mb-config-manager, by name |
-| Cupcake | Installed product (plugin + policy engine) | Allow or block every OpenCode tool call against compiled rules | On every OpenCode tool call | Always on |
+| Cupcake | Installed product (policy engine, a gate for Claude Code, a plugin for OpenCode) | Allow or block every tool call against compiled rules | On every tool call | Always on |
 | mb-compile-rules | Skill | Turn a plain-language rule into a tested, live Cupcake rule | When a rule is added or changed | The developer, by name |
 | mb-config-manager | Agent | Examine each system against its standard and apply approved corrections | On demand | The developer, by name |
 | mb-doc-check | Python program (commit hook) | Make every committed document and link correct | On every commit made in WSL | Git, automatically |
@@ -95,7 +95,7 @@ The governing sentence of MyBizz-OS applies here in full: **the developer decide
 The systems form one cycle around every other system in MyBizz-OS.
 
 1. **A system is documented.** mb-sysdoc-creator researches the system against its issuer and writes its four documents. The config document becomes the record of how the system is set, measured against the issuer's standard.
-2. **Agents are governed while they work.** Cupcake checks every tool call an OpenCode agent makes. The rules it enforces are built and changed only through mb-compile-rules. Claude Code, which runs PDLF, is governed by its own permission rules and sandbox: [[[mybizz-config-docs:claude-code/claude-code-explainer|the Claude Code explainer]]](C:/mybizz/mybizz-config-docs/claude-code/claude-code-explainer.md).
+2. **Agents are governed while they work.** Cupcake checks every tool call an agent makes. The rules it enforces are built and changed only through mb-compile-rules. Claude Code, which runs PDLF, also has its own permission rules and sandbox: [[[mybizz-config-docs:claude-code/claude-code-explainer|the Claude Code explainer]]](C:/mybizz/mybizz-config-docs/claude-code/claude-code-explainer.md).
 3. **The system is examined over time.** mb-config-manager compares the issuer standard, the record and the live system, and applies the corrections the developer approves.
 4. **Work ends with a close-out.** mb-close-out writes the session page, saves the session's facts, runs mb-project-docs for the project worked in, and lists every uncommitted change.
 5. **Everything is committed.** commit-all commits every documentation repository, refreshes GBrain and pushes to GitHub.
@@ -103,7 +103,7 @@ The systems form one cycle around every other system in MyBizz-OS.
 
 Each step leaves the next one something trustworthy to work from. A document written by mb-sysdoc-creator is the record mb-config-manager checks against. A rule built by mb-compile-rules is what Cupcake enforces. A change made in a session is what mb-close-out sweeps up. A commit made by commit-all is what mb-doc-check corrects.
 
-**In one picture:** mb-sysdoc-creator → system record → mb-config-manager ↔ live system; OpenCode agent → Cupcake → tools; session → mb-close-out (→ mb-project-docs) → commit-all → mb-doc-check → Git and GBrain.
+**In one picture:** mb-sysdoc-creator → system record → mb-config-manager ↔ live system; agent → Cupcake → tools; session → mb-close-out (→ mb-project-docs) → commit-all → mb-doc-check → Git and GBrain.
 
 ---
 
@@ -182,30 +182,30 @@ It keeps no record of its runs. Findings are given in chat.
 
 ---
 
-## 6. Cupcake and mb-compile-rules — enforce the rules on every OpenCode agent action
+## 6. Cupcake and mb-compile-rules — enforce the rules on every agent action
 
 ### What it is
 
-**Cupcake** is an open-source policy enforcement layer for AI coding agents, issued by EQTYLab (`github.com/eqtylab/cupcake`). It is built on OPA, the Open Policy Agent, and its policy language, Rego. It is installed in OpenCode as a plugin. It sits between the agent and every tool the agent calls, and it decides, mechanically, whether each call is allowed. EQTYLab issues the engine. MyBizz issues the plugin amendments, the custom rules and the grant tools.
+**Cupcake** is an open-source policy enforcement layer for AI coding agents, issued by EQTYLab (`github.com/eqtylab/cupcake`). It is built on OPA, the Open Policy Agent, and its policy language, Rego. Claude Code reaches it through a gate, `C:\mybizz\scripts\cupcake-gate.py`; OpenCode through a plugin. It sits between the agent and every tool the agent calls, and it decides, mechanically, whether each call is allowed. EQTYLab issues the engine. MyBizz issues the plugin amendments, the custom rules and the grant tools.
 
-**mb-compile-rules** is the skill that writes Cupcake's rules. A rule starts as a plain-language document. The skill turns it into a compiled, tested rule file in Cupcake's live folder. Its issuer is MyBizz, and its standard is its source, `C:\mybizz\mb-compile-rules\mb-compile-rules.md`.
+**mb-compile-rules** is the skill that writes Cupcake's rules. A rule starts as a plain-language document. The skill turns it into a compiled, tested rule for Claude Code. Its issuer is MyBizz, and its standard is its source, `C:\mybizz\mb-compile-rules\mb-compile-rules.md`.
 
-The distinction that matters: a rule written in `AGENTS.md` is a request the agent may not follow. A rule enforced by Cupcake is checked every time OpenCode calls a tool, whatever the agent believes or has agreed to.
+The distinction that matters: a rule written in `AGENTS.md` is a request the agent may not follow. A rule enforced by Cupcake is checked every time the agent calls a tool, whatever the agent believes or has agreed to.
 
 ### How it works
 
-**Every tool call is checked.** Before a tool call runs, the plugin turns it into a structured event and asks the Cupcake checker for a decision. If any rule denies it, the call is blocked with the rule's own message. If nothing denies it, the call proceeds.
+**Every tool call is checked.** Before a tool call runs, the gate or the plugin hands it to Cupcake for a decision. If any rule denies it, the call is blocked with the rule's own message. If nothing denies it, the call proceeds.
 
 **Two kinds of rule.**
 
-- **Builtins** ship with Cupcake: system protection, sensitive-data protection, and protection of the Cupcake binary from agent execution.
+- **Builtins** ship with Cupcake and serve OpenCode: system protection, sensitive-data protection, and protection of the Cupcake binary from agent execution.
 - **Custom rules** are written for this environment, one per concern. They cover test tampering, lockfiles, unverified packages, destructive database operations, history rewriting, autonomous commits, writes outside the current project, secret files, outbound network access, new tools or skills, the agent's own governing files, and Cupcake's own control plane.
 
-**Rules are global.** Every custom rule lives in `~/.config/cupcake/policies/opencode/` and applies to every project. No project folder carries its own `.cupcake` skeleton, so the checker evaluates every agent action through one place, the fallback home, `~/.config/cupcake/fallback/`. The one skeleton is `~/.cupcake`, the folder holding Cupcake's programs, and it holds the same evaluator files.
+**Rules are global.** The rules for Claude Code live in `~/.config/cupcake/policies/claude/`, those for OpenCode in `~/.config/cupcake/policies/opencode/`. Each applies to every project. No project folder carries its own `.cupcake` skeleton, so the checker evaluates every agent action through one place, the fallback home, `~/.config/cupcake/fallback/`. The one skeleton is `~/.cupcake`, the folder holding Cupcake's programs, and it holds the same evaluator files.
 
 **Rules belong to Cupcake.** The plain-language rules in `rules-cupcake-global` and the compiled rule files are Cupcake's own configuration, recorded in Cupcake's config. mb-compile-rules's documents point there and hold no record of the rules.
 
-**Grants open a door for a short time.** Some rules can be relaxed by a grant the developer issues in the WSL terminal:
+**Grants open a door for a short time, in OpenCode.** Some rules can be relaxed by a grant the developer issues in the WSL terminal:
 
 - `mg-grant` opens a folder outside the project for a set number of writes.
 - `net-grant` opens a website for a set number of fetches.
@@ -216,22 +216,21 @@ A grant expires after a fixed time (30 minutes by default) or when its count run
 
 **How a rule is built (mb-compile-rules).**
 
-1. The developer writes the rule in plain language in `C:\dev\project-library-global\rules-cupcake-global\`. The source keeps its own name.
-2. The skill reads it in full and drafts the rule file in one complete write, named `cup-(rule-name).rego`, with one `cup-` prefix only.
-3. It checks the file's syntax with `opa check`.
-4. It places the file in the live folder and runs an immediate health check.
-5. The developer runs the real block and allow tests in the WSL terminal.
-6. The rule is kept only if the real tests pass. Otherwise it is removed at once.
+1. The rule is written in plain language in `C:\dev\project-library-global\rules-cupcake-global\`, and the developer approves it.
+2. The skill writes the compiled rule and its tests in the folder `compiled\` there.
+3. It previews both with OPA.
+4. The developer runs one command, `cupcake-switch.sh install`. It puts the rules in place and has Cupcake judge every test.
+5. Claude Code is connected only when all tests pass. Otherwise everything is put back.
 
 ### Why it works this way
 
 - **A machine, not a request.** The agent cannot reason around a rule it cannot reach.
 - **The agent cannot run Cupcake.** Cupcake blocks its own binary from the agent, so the agent can never weaken or test its own guard. Every real test is run by the developer.
-- **Guards read the command text.** A command that names a protected path or tool is denied on its text alone, whatever it would do. Such checks are run by the developer.
-- **Placement is the start of testing.** Cupcake only ever evaluates what is actually installed, so a rule cannot be tested on its own first. The health check right after placement catches a bad file in seconds.
+- **Guards read the command text in OpenCode.** A command that names a protected path or tool is denied on its text alone, whatever it would do. Such checks are run by the developer.
+- **Placement is the start of testing.** Cupcake only ever evaluates what is actually installed, so the command that places the rules also tests them, and puts everything back when one fails.
 - **One complete write per rule.** Partial edits that land out of order can leave a rule broken and stop all evaluation.
 - **Only real tests count.** Some rules pass offline checks and still fail live. Only the developer's real output decides.
-- **Time is handled outside the rules.** Some Rego functions fail silently inside Cupcake, including time functions. So grant expiry and counting are done by the plugin, and the rules only check whether a grant exists.
+- **Time is handled outside the rules.** Some Rego functions fail silently inside Cupcake, including time functions. So the rules use none, and the plugin does the expiry and counting of grants.
 - **One record of the rules.** A second record of the rules in mb-compile-rules's documents would drift from Cupcake's.
 - **Fail closed.** A guard that lets actions through when it breaks gives no protection exactly when something is wrong, and nobody notices. Failing closed makes every fault visible at once.
 - **One home for evaluation.** A project skeleton is a second copy of the evaluator that can break unseen. Every project uses the fallback home instead.
