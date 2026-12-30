@@ -1,6 +1,6 @@
 ---
 title: "docmap"
-updated: "2026-12-29"
+updated: "2026-12-30"
 doc-id: "mb-8a86af5b"
 type: system
 tags: ["documents"]
@@ -10,7 +10,7 @@ aliases: ["mb-8a86af5b"]
 
 **Purpose:** the navigation map of the Mybizz division: where every folder lives, what it is for, and where new files go. Agents read this to understand the territory. What each PDLF step uses is in [[[mybizz-os-docs:os-reference-docs/sysmap]]](C:/mybizz/mybizz-os-docs/os-reference-docs/sysmap.md).
 
-**Verified:** 2026-12-23
+**Verified:** 2026-12-30
 
 **Kept current:** `build-docmap.py` rebuilds the folder trees from the real folders (`python3 /mnt/c/mybizz/scripts/build-docmap.py --write`); see [[[mybizz-os-docs:operating-procedures/daily-ops|Daily Ops]]](C:/mybizz/mybizz-os-docs/operating-procedures/daily-ops.md). Repositories, their GitHub names and GBrain sources are listed in [[[mybizz-os-docs:os-reference-docs/repo-organization|Repo Organization]]](C:/mybizz/mybizz-os-docs/os-reference-docs/repo-organization.md); this map does not repeat them.
 
@@ -61,17 +61,17 @@ The desktop-level operating documents of the division, and the developer's model
 
 ```
 C:\data-mybizz-mgt\
-├── archive/                ← Archived material (never referenced)
-├── assets/                 ← Images and logos
-├── desktop/                ← Operating documents: developers-duties, master-task-list
-├── Tools and apps/         ← Notes on tools and apps
-├── data-mybizz-mgt-readme.md               ← What this folder is
-├── creative/               ← Creative work: images, video and design material
-├── business/               ← Business documentation: mybizz-live and one folder per business
-├── claude-files/           ← Claude's instruction and command files: the only copy; `~/.claude` links to them
-├── access-info/            ← Account sign-in details, no secrets (private; never committed or uploaded)
-├── marketing/              ← Marketing plan, brand, scripts, film production and channels
-└── security/               ← Security and compliance prompts
+├── archive/                   ← Archived material (never referenced)
+├── assets/                    ← Images and logos
+├── desktop/                   ← Operating documents: developers-duties, master-task-list
+├── Tools and apps/            ← Notes on tools and apps
+├── data-mybizz-mgt-readme.md  ← What this folder is
+├── creative/                  ← Creative work: images, video and design material
+├── business/                  ← Business documentation: mybizz-live and one folder per business
+├── claude-files/              ← Claude's instruction and command files: the only copy; `~/.claude` links to them
+├── access-info/               ← Account sign-in details, no secrets (private; never committed or uploaded)
+├── marketing/                 ← Marketing plan, brand, scripts, film production and channels
+└── security/                  ← Security and compliance prompts
 ```
 
 ---
@@ -132,7 +132,8 @@ C:\dev\
 │   │   ├── stripe-reference.md                  ← How the Stripe implementation works
 │   │   └── ux-ai/                               ← Empty folder
 │   ├── planned-work/                            ← Planned global work, one file per task
-│   └── shared-features/                         ← Shared features, one folder each
+│   ├── shared-features/                         ← Shared features, one folder each
+│   └── rules-cupcake-global-old/                ← Rule sources of OpenCode's Cupcake rules
 ├── dev-m3-custom-theme/                         ← Material 3 custom theme: code repository and project library
 ├── dev-mb-5-mgmt\                               ← Business mb-5-mgmt: Mgmt, the Mybizz management app
 │   ├── mb-5-mgmt/                               ← Mgmt code repository
@@ -152,7 +153,8 @@ C:\pdlf\
 ├── app-factory/            ← One set of step documents per pipeline step
 ├── pdlf-library/           ← PDLF's own ADRs, specifications, policies, templates and explainers
 ├── AGENTS.md               ← Standing rules for this location
-└── pdlf-readme.md          ← What PDLF is
+├── pdlf-readme.md          ← What PDLF is
+└── logs/                   ← `step-progress-log.md`, the view of a run that the developer reads
 ```
 
 ---
