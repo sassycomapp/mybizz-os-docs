@@ -187,7 +187,7 @@ Outside the division and never mapped: `C:\_data-not mybizz\`, `C:\_data-mybizz-
 | PDLF documents | `C:\pdlf\` |
 | PDLF working files | `C:\pdlf\pdlf-library\wip\` |
 | Component documents | `C:\mybizz\mybizz-config-docs\{component}\` |
-| Agency documents | `C:\pdlf\pdlf-library\agency\`; the tests of its lock and programs in `C:\mybizz\mybizz-config-docs\mb-systems-manager\tests\` |
+| Agency documents | `C:\pdlf\pdlf-library\agency\`; the tests of its lock and programs in its folder `tests\` |
 | Operating procedures and system-wide reference | `C:\mybizz\mybizz-os-docs\` |
 | Developer's operating documents | `C:\data-mybizz-mgt\desktop\` |
 | Long-term reference store | `C:\mybizz\archive\` |
