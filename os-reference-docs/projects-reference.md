@@ -1,6 +1,6 @@
 ---
 title: "projects-reference"
-updated: "2026-12-28"
+updated: "2026-12-30"
 doc-id: "mb-b874c721"
 type: system
 tags: ["PDLF"]
@@ -17,7 +17,7 @@ What an agent does while working on a Mybizz project or on PDLF. Each procedure 
 3. Never write a file named `CLAUDE.md` or `AGENTS.md`. Draft it in the session's scratchpad and give David one `cp` command that puts it in place.
 4. Never write `~/.claude/settings.json`. Draft it in the scratchpad, show the difference, and give David the `cp` command; then the proof test runs again in each project workspace.
 5. Never commit or push. David commits.
-6. A project task that cannot be done now goes in the project library's `planned-work` folder, one file per task, with "Why it waits" and "Released by". A task with no project home goes on `C:\data-mybizz-mgt\desktop\master-task-list.md`. David is told of each. A task that can be done now is done now. No other task list is created. A finished task's file or entry is removed.
+6. A project task that cannot be done now goes in the project library's `planned-work` folder, one file per task, with "Why it waits" and "Released by". A task with no project home goes on `C:\data-mybizz-mgt\desktop\Davids Management.xlsx`, sheet Random Tasks. David is told of each. A task that can be done now is done now. No other task list is created. A finished task's file or entry is removed.
 7. A working file is deleted when its work is done.
 8. Work with David one item at a time: one step or test, its result, one response.
 9. Write a global design change to `project-library-global` first, then apply it to the project ([[[default:docs-platform/project-suite-scope/mybizz-suite-design]]](C:/dev/project-library-global/docs-platform/project-suite-scope/mybizz-suite-design.md), section 3).
@@ -83,7 +83,7 @@ Owner: [[[mybizz-config-docs:claude-code/claude-code-reference]]](C:/mybizz/mybi
 | PDLF operation | [[[pdlf:pdlf-library/docs-local/pdlf-user-manual]]](C:/pdlf/pdlf-library/docs-local/pdlf-user-manual.md) | Mybizz, current |
 | PDLF orchestrator and re-run | [[[pdlf:app-factory/phase-a-init/a01-reference]]](C:/pdlf/app-factory/phase-a-init/a01-reference.md) | Mybizz, current |
 | Claude Code setup | [[[mybizz-config-docs:claude-code/claude-code-config]]](C:/mybizz/mybizz-config-docs/claude-code/claude-code-config.md) | Anthropic Claude Code, as installed |
-| Tasks with no other home | [[[data-mybizz-mgt:desktop/master-task-list]]](C:/data-mybizz-mgt/desktop/master-task-list.md) | Mybizz, current |
+| Tasks with no other home | `C:\data-mybizz-mgt\desktop\Davids Management.xlsx`, sheet Random Tasks | Mybizz, current |
 | The wider operating system | [[[mybizz-os-docs:os-reference-docs/mybizz-os-explainer]]](C:/mybizz/mybizz-os-docs/os-reference-docs/mybizz-os-explainer.md) | Mybizz, current |
 
 ## Do not
@@ -97,5 +97,5 @@ Owner: [[[mybizz-config-docs:claude-code/claude-code-reference]]](C:/mybizz/mybi
 
 ## Links
 
-- **Uses:** [[[mybizz-os-docs:os-reference-docs/projects-explainer]]](C:/mybizz/mybizz-os-docs/os-reference-docs/projects-explainer.md) (orientation); [[[mybizz-os-docs:os-reference-docs/projects-config]]](C:/mybizz/mybizz-os-docs/os-reference-docs/projects-config.md) (values); [[[mybizz-os-docs:os-reference-docs/repo-organization]]](C:/mybizz/mybizz-os-docs/os-reference-docs/repo-organization.md) (repositories); [[[mybizz-os-docs:operating-procedures/commit-all-repositories]]](C:/mybizz/mybizz-os-docs/operating-procedures/commit-all-repositories.md) (committing); [[[mybizz-config-docs:claude-code/claude-code-reference]]](C:/mybizz/mybizz-config-docs/claude-code/claude-code-reference.md) (Claude Code); [[[pdlf:pdlf-library/docs-local/pdlf-user-manual]]](C:/pdlf/pdlf-library/docs-local/pdlf-user-manual.md) (running PDLF); [[[data-mybizz-mgt:desktop/master-task-list]]](C:/data-mybizz-mgt/desktop/master-task-list.md) (the task list).
+- **Uses:** [[[mybizz-os-docs:os-reference-docs/projects-explainer]]](C:/mybizz/mybizz-os-docs/os-reference-docs/projects-explainer.md) (orientation); [[[mybizz-os-docs:os-reference-docs/projects-config]]](C:/mybizz/mybizz-os-docs/os-reference-docs/projects-config.md) (values); [[[mybizz-os-docs:os-reference-docs/repo-organization]]](C:/mybizz/mybizz-os-docs/os-reference-docs/repo-organization.md) (repositories); [[[mybizz-os-docs:operating-procedures/commit-all-repositories]]](C:/mybizz/mybizz-os-docs/operating-procedures/commit-all-repositories.md) (committing); [[[mybizz-config-docs:claude-code/claude-code-reference]]](C:/mybizz/mybizz-config-docs/claude-code/claude-code-reference.md) (Claude Code); [[[pdlf:pdlf-library/docs-local/pdlf-user-manual]]](C:/pdlf/pdlf-library/docs-local/pdlf-user-manual.md) (running PDLF).
 - **Topics:** PDLF.

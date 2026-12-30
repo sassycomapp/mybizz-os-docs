@@ -1,6 +1,6 @@
 ---
 title: "projects-config"
-updated: "2026-12-28"
+updated: "2026-12-30"
 doc-id: "mb-12d8eda0"
 type: system
 tags: ["PDLF", "business"]
@@ -91,7 +91,7 @@ Products, prices and build method: [[[default:docs-platform/project-suite-scope/
 | Commit and push | `/mnt/c/mybizz/scripts/commit-all.sh` (documentation and skill repositories, not app repositories) | [[[mybizz-config-docs:commit-all/commit-all-config]]](C:/mybizz/mybizz-config-docs/commit-all/commit-all-config.md), [[[mybizz-os-docs:operating-procedures/commit-all-repositories]]](C:/mybizz/mybizz-os-docs/operating-procedures/commit-all-repositories.md) |
 | Commit and push in a PDLF run | `/mnt/c/mybizz/scripts/pdlf-commit.sh` (the project's own library, App 1, App 3, deploy repository, or `mb-5-mgmt`; never App 2, never a tag) | [[[mybizz-config-docs:claude-code/claude-code-reference]]](C:/mybizz/mybizz-config-docs/claude-code/claude-code-reference.md) |
 | A project's planned work | `{slug}-project-library\planned-work\` (PDLF: `C:\pdlf\pdlf-library\planned-work\`), one file per task | Itself |
-| Tasks with no other home | `C:\data-mybizz-mgt\desktop\master-task-list.md` | Itself |
+| Tasks with no other home | `C:\data-mybizz-mgt\desktop\Davids Management.xlsx`, sheet Random Tasks | Itself |
 | David's recurring duties | `C:\data-mybizz-mgt\desktop\developers-duties.md` | Itself |
 | Secrets | `~/.secrets/env` (keys), the password manager (passwords) | Never read by an agent |
 | Account sign-in details | `C:\data-mybizz-mgt\access-info\access-info.md` (holds no secrets) | Itself; Claude reads it to know which accounts exist |

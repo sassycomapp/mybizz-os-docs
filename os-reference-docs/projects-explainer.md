@@ -1,6 +1,6 @@
 ---
 title: "projects-explainer"
-updated: "2026-12-28"
+updated: "2026-12-30"
 doc-id: "mb-e4ef09b2"
 type: system
 tags: ["PDLF", "documents"]
@@ -60,7 +60,7 @@ The work is done by Claude in Claude Code, inside one workspace per project. Dav
 
 ## 5. What has to happen
 
-- David starts a PDLF run in the project's workspace with `/pdlf-init`. Claude runs each step in a session of its own, closes it, reports, and goes on to the next planned stop. After the stop David starts a new session.
+- David starts a PDLF run in the project's workspace with `/pdlf-init`. That session is the Controller: it has each step done by the agents of the Agency, reports after it, and goes on to the next planned stop. After the stop David starts a new session.
 - Every open task of a project goes in that project library's `planned-work` folder, one file per task; a task with no project home goes on the master task list. Each states why it waits and what releases it; a task that can be done now is done now.
 - Working files are deleted once their work is done, so no stale document misleads a later session.
 - When a protection, a workspace or the Claude app changes, the proof test is run again in every project workspace.

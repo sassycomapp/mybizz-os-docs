@@ -1,7 +1,7 @@
 ---
 title: "daily-ops"
 doc-id: "mb-2d7af6f7"
-updated: "2026-12-29"
+updated: "2026-12-30"
 type: procedure
 tags: ["documents", "PDLF"]
 aliases: ["mb-2d7af6f7"]
@@ -19,7 +19,7 @@ Your manual, in the order you need it. The reference documents hold the detail.
 1. In the Claude desktop app, Code tab, open a new session in the workspace for the work: `/home/dev-p/claude-workspace/<workspace>`. What each workspace is for, and where it may write: [[[mybizz-os-docs:os-reference-docs/projects-config]]](C:/mybizz/mybizz-os-docs/os-reference-docs/projects-config.md), "Workspaces".
 2. First message: `/session-start <topic>`, where the topic is a project slug (`mb-1-fda`, `mb-2-subs`, `mb-3-cs`, `mb-4-ecom`, `mb-5-mgmt`) or a subject such as `pdlf`.
 3. Check the reply: it must open with a GBrain part, then Read, State, Conflicts and Ready. A reply without the GBrain part has broken the routine; ask Claude to run it again.
-4. A project's next work is in its project library's `planned-work` folder, one file per task. Tasks with no other home are in `C:\data-mybizz-mgt\desktop\master-task-list.md`.
+4. A project's next work is in its project library's `planned-work` folder, one file per task. Tasks with no other home are in `C:\data-mybizz-mgt\desktop\Davids Management.xlsx`, sheet Random Tasks.
 
 ### The development plan: which stage, which workspace
 

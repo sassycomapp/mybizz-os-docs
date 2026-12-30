@@ -50,7 +50,8 @@ C:\mybizz\
 ├── scripts/                      ← MyBizz scripts (mybizz-scripts repository)
 ├── README.md                     ← Division workspace overview
 ├── memory-audit-reports/         ← Memory audit reports
-└── mb-form-builder/              ← Skill source: mb-form-builder
+├── mb-form-builder/              ← Skill source: mb-form-builder
+└── src/                          ← Empty folders left by a Claude Code session; no files
 ```
 
 ---
@@ -63,7 +64,7 @@ The desktop-level operating documents of the division, and the developer's model
 C:\data-mybizz-mgt\
 ├── archive/                   ← Archived material (never referenced)
 ├── assets/                    ← Images and logos
-├── desktop/                   ← Operating documents: developers-duties, master-task-list
+├── desktop/                   ← Operating documents: developers-duties, Davids Management.xlsx
 ├── Tools and apps/            ← Notes on tools and apps
 ├── data-mybizz-mgt-readme.md  ← What this folder is
 ├── creative/                  ← Creative work: images, video and design material
@@ -139,7 +140,8 @@ C:\dev\
 │   ├── mb-5-mgmt/                               ← Mgmt code repository
 │   └── mb-5-mgmt-project-library/               ← Project library
 ├── dev-my-probe/                                ← My-probe specification drafts
-└── dev-root/                                    ← Empty folder
+├── dev-root/                                    ← Empty folder
+└── dev-lock-test/                               ← Test project of the Agency (`lock-test`); not a product, not saved to GitHub
 ```
 
 ---
@@ -234,7 +236,7 @@ Repositories and third-party clones are in [[[mybizz-os-docs:os-reference-docs/r
 | [[[mybizz-os-docs:os-reference-docs/repo-organization\|Repo Organization]]](C:/mybizz/mybizz-os-docs/os-reference-docs/repo-organization.md) | `C:\mybizz\mybizz-os-docs\os-reference-docs\repo-organization.md` | Every repository: GitHub name, local paths, GBrain source |
 | [[[mybizz-os-docs:os-reference-docs/mybizz-scope-list\|Mybizz Scope List]]](C:/mybizz/mybizz-os-docs/os-reference-docs/mybizz-scope-list.md) | `C:\mybizz\mybizz-os-docs\os-reference-docs\mybizz-scope-list.md` | What is in scope and what is never referenced |
 | [[[mybizz-os-docs:operating-procedures/daily-ops\|Daily Ops]]](C:/mybizz/mybizz-os-docs/operating-procedures/daily-ops.md) | `C:\mybizz\mybizz-os-docs\operating-procedures\daily-ops.md` | Daily operations |
-| [[[data-mybizz-mgt:desktop/master-task-list\|Master Task List]]](C:/data-mybizz-mgt/desktop/master-task-list.md) | `C:\data-mybizz-mgt\desktop\master-task-list.md` | Tasks with no other home; a project's planned work is in its library's `planned-work` folder |
+| Davids Management, sheet Random Tasks | `C:\data-mybizz-mgt\desktop\Davids Management.xlsx` | Tasks with no other home; a project's planned work is in its library's `planned-work` folder |
 | [[[data-mybizz-mgt:desktop/developers-duties\|Developers Duties]]](C:/data-mybizz-mgt/desktop/developers-duties.md) | `C:\data-mybizz-mgt\desktop\developers-duties.md` | Duties the developer carries out by hand |
 | Global `CLAUDE.md` | `~/.claude/CLAUDE.md` (WSL) | Global Claude rules |
 | Global `AGENTS.md` | `~/.config/opencode/AGENTS.md` (WSL) | Global agent rules |
@@ -242,5 +244,5 @@ Repositories and third-party clones are in [[[mybizz-os-docs:os-reference-docs/r
 
 ## Links
 
-- **Uses:** [[[mybizz-os-docs:os-reference-docs/repo-organization]]](C:/mybizz/mybizz-os-docs/os-reference-docs/repo-organization.md) (repositories); [[[mybizz-os-docs:os-reference-docs/mybizz-scope-list]]](C:/mybizz/mybizz-os-docs/os-reference-docs/mybizz-scope-list.md) (scope of documents); [[[mybizz-os-docs:operating-procedures/daily-ops]]](C:/mybizz/mybizz-os-docs/operating-procedures/daily-ops.md) (daily work); [[[data-mybizz-mgt:desktop/master-task-list]]](C:/data-mybizz-mgt/desktop/master-task-list.md) (the task list).
+- **Uses:** [[[mybizz-os-docs:os-reference-docs/repo-organization]]](C:/mybizz/mybizz-os-docs/os-reference-docs/repo-organization.md) (repositories); [[[mybizz-os-docs:os-reference-docs/mybizz-scope-list]]](C:/mybizz/mybizz-os-docs/os-reference-docs/mybizz-scope-list.md) (scope of documents); [[[mybizz-os-docs:operating-procedures/daily-ops]]](C:/mybizz/mybizz-os-docs/operating-procedures/daily-ops.md) (daily work).
 - **Topics:** documents.
