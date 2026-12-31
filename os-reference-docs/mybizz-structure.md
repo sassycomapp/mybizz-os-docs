@@ -1,7 +1,7 @@
 ---
 title: "mybizz-structure"
 doc-id: "mb-f9263c2f"
-updated: "2026-12-28"
+updated: "2026-12-31"
 type: system
 tags: ["documents", "business"]
 aliases: ["mb-f9263c2f"]
@@ -241,7 +241,6 @@ It is a reference library that every project reads from. It depends on nothing e
 
 - "C:\mybizz\mybizz-os-docs\os-reference-docs"
   
-  - "[[[mybizz-os-docs:os-reference-docs/mb-close-out-copy]]](C:/mybizz/mybizz-os-docs/os-reference-docs/mb-close-out-copy.md)"
   - "[[[mybizz-os-docs:os-reference-docs/memory-master-explainer]]](C:/mybizz/mybizz-os-docs/os-reference-docs/memory-master-explainer.md)"
   - "[[[mybizz-os-docs:os-reference-docs/mybizz-os-explainer]]](C:/mybizz/mybizz-os-docs/os-reference-docs/mybizz-os-explainer.md)"
   - "[[[mybizz-os-docs:os-reference-docs/mybizz-scope-list]]](C:/mybizz/mybizz-os-docs/os-reference-docs/mybizz-scope-list.md)"

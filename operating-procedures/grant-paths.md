@@ -1,14 +1,16 @@
 ---
 title: "grant-paths"
 doc-id: "mb-f8fd29c2"
-updated: "2026-12-28"
+updated: "2026-12-31"
 type: procedure
 tags: ["security", "PDLF"]
 aliases: ["mb-f8fd29c2"]
 ---
 # Grant Paths
 
-When an agent is blocked by Cupcake, it stops and asks the developer for permission. Its request names the exact folder (or domain) it needs and the number of writes (or requests) it needs. The developer then grants exactly that, with one of these commands:
+These commands are for OpenCode only. Claude Code has no grants: its approvals follow the global `CLAUDE.md`, section 2.
+
+When an OpenCode agent is blocked by Cupcake, it stops and asks the developer for permission. Its request names the exact folder (or domain) it needs and the number of writes (or requests) it needs. The developer then grants exactly that, with one of these commands:
 
 ```
 mg-grant --path <folder> --count N

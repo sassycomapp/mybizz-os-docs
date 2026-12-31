@@ -1,7 +1,7 @@
 ---
 title: "repo-organization"
 doc-id: "mb-f38fd0aa"
-updated: "2026-12-28"
+updated: "2026-12-31"
 type: system
 tags: ["documents"]
 aliases: ["mb-f38fd0aa"]
@@ -78,7 +78,7 @@ Correlation table of every Git repository on the machine: its GitHub repository,
 
 **Application code is not in GBrain.** Agents read application code directly from the app folder, which is always current; an index of it would go stale between syncs.
 
-**OpenCode project:** `Yes` for every repository an agent works in. App 2 of each business is a release of App 1, so no agent works in it. Third-party clones are read, never worked in. Two OpenCode entries are not repositories: `/`, OpenCode's own entry for folders outside any repository, and `/home/dev-p`, used only for Cupcake's skills-folder check.
+**OpenCode project:** `Yes` marks a repository that OpenCode holds as a project. App 2 of each business is a release of App 1, so no agent works in it. Third-party clones are read, never worked in. Two OpenCode entries are not repositories: `/`, OpenCode's own entry for folders outside any repository, and `/home/dev-p`, used only for Cupcake's skills-folder check.
 
 **Cupcake:** `Fallback home` means the folder has no `.cupcake` skeleton, so Cupcake evaluates every agent action there through `~/.config/cupcake/fallback`, and every global rule applies. No project folder carries a skeleton. The one skeleton is `~/.cupcake`, the folder holding Cupcake's programs, which serves sessions started in `/home/dev-p`. `—` means no agent works there.
 

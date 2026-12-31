@@ -1,6 +1,6 @@
 ---
 title: "projects-reference"
-updated: "2026-12-30"
+updated: "2026-12-31"
 doc-id: "mb-b874c721"
 type: system
 tags: ["PDLF"]
@@ -12,13 +12,13 @@ What an agent does while working on a Mybizz project or on PDLF. Each procedure 
 
 ## Rules
 
-1. Read `projects-explainer.md`, then search GBrain before opening files by hand; confirm every fact in the canonical file GBrain points to.
-2. In a project workspace, write only to that project's business folder. Any other write is refused; turn it into one literal command for David.
+1. In a project workspace only the Librarian searches, and every other agent works from what the Librarian supplies ([[[pdlf:pdlf-library/specifications-local/spec-execution-discipline]]](C:/pdlf/pdlf-library/specifications-local/spec-execution-discipline.md), Reading Canonical Sources). Every other session reads `projects-explainer.md`, searches GBrain first with `search`, never `query`, and confirms every fact in the canonical file GBrain points to.
+2. In a project workspace, write only in that project's business folder and in `project-library-global`. The Controller and the Librarian also correct PDLF and Mybizz-OS documents at their source, for all five applications ([[[pdlf:pdlf-library/specifications-local/spec-execution-discipline]]](C:/pdlf/pdlf-library/specifications-local/spec-execution-discipline.md), Writing Outside the Project's Folder). Any other write, a control program among them, is prepared as a file that David puts in place.
 3. Never write a file named `CLAUDE.md` or `AGENTS.md`. Draft it in the session's scratchpad and give David one `cp` command that puts it in place.
 4. Never write `~/.claude/settings.json`. Draft it in the scratchpad, show the difference, and give David the `cp` command; then the proof test runs again in each project workspace.
-5. Never commit or push. David commits.
-6. A project task that cannot be done now goes in the project library's `planned-work` folder, one file per task, with "Why it waits" and "Released by". A task with no project home goes on `C:\data-mybizz-mgt\desktop\Davids Management.xlsx`, sheet Random Tasks. David is told of each. A task that can be done now is done now. No other task list is created. A finished task's file or entry is removed.
-7. A working file is deleted when its work is done.
+5. In a PDLF run the Orchestrator saves the project's own repositories with `pdlf-commit.sh`. Otherwise never commit or push: David saves everything else with `commit-all.sh`.
+6. A project task that cannot be done now goes in the project library's `planned-work` folder, one file per task, with "Why it waits" and "Released by". A task with no project home goes on `C:\data-mybizz-mgt\desktop\Davids Management.xlsx`, sheet Random Tasks. David is told of each. A task that can be done now is done now. No other task list is created. A finished task is marked done and listed for David, who approves its removal.
+7. A temporary file that the session itself made is deleted when its work is done. Any other removal is asked separately.
 8. Work with David one item at a time: one step or test, its result, one response.
 9. Write a global design change to `project-library-global` first, then apply it to the project ([[[default:docs-platform/project-suite-scope/mybizz-suite-design]]](C:/dev/project-library-global/docs-platform/project-suite-scope/mybizz-suite-design.md), section 3).
 10. Reach the ledger only by `bash /mnt/c/mybizz/scripts/pdlf-sql.sh "<SQL>"`, written exactly so, as a command of its own: no `cd`, `timeout` or other command before it. Only that exact form runs outside the sandbox, and Windows programs cannot start inside it ([[[mybizz-config-docs:claude-code/claude-code-learnings]]](C:/mybizz/mybizz-config-docs/claude-code/claude-code-learnings.md), L5 and L7). A project with no rows in `steps` has no PDLF run yet.
@@ -30,9 +30,9 @@ What an agent does while working on a Mybizz project or on PDLF. Each procedure 
 Owner: [[[pdlf:pdlf-library/docs-local/pdlf-user-manual]]](C:/pdlf/pdlf-library/docs-local/pdlf-user-manual.md).
 
 1. David opens a new session in the project's workspace (`Projects-<name>`).
-2. David starts the orchestrator with `/pdlf-init`, adding the entry point or re-run instruction the project's `planned-work` folder gives.
-3. The orchestrator reads the ledger and runs the steps in order, each by its reference file and in a session with its own model and effort, up to the next planned stop. In between it asks David only about intent, or for something only he can do.
-4. After each step the agent closes it, saves the project's repositories with `pdlf-commit.sh` and gives David a report of five lines. `planned-work\devlog.md` shows every step and every planned stop.
+2. David says to start or continue the run, or types `/pdlf-init`, adding the entry point or re-run instruction the project's `planned-work` folder gives. The Controller starts the Orchestrator.
+3. The Orchestrator reads the ledger and carries the run through its steps in order, each by its reference file, up to the next planned stop. Each task is done by a subagent with the model and effort chosen for it, and inspected by the QC. In between, David is asked only about intent, or for something only David can do.
+4. After each step the Orchestrator closes it and saves the project's repositories with `pdlf-commit.sh`, and the Controller gives David a report of five lines. `planned-work\devlog.md` shows every step and every planned stop.
 5. At the planned stop David answers one message: the gate or result, open questions, and the facts to keep. He runs `commit-all.sh` only when the agent asks, because a shared repository changed. The next stretch starts in a new session with `/pdlf-init`.
 
 ### Change an application
@@ -41,7 +41,7 @@ Owner: [[[pdlf:pdlf-library/docs-local/pdlf-user-manual]]](C:/pdlf/pdlf-library/
 2. David brings the change to the PC: `cd /mnt/c/dev/dev-<slug>/<slug>-app<n> && git pull`.
 3. When Anvil reports the app out of step with GitHub, David clicks **Merge changes**, never "Discard the remote changes".
 4. When Anvil reports that the database schema does not match the app, check the list of changes it shows. If every change is wanted by the design, David chooses "The schema of the source code is correct" and migrates. The schema file is changed only by the `anvil-yaml` skill.
-5. In a PDLF run, a change in an app folder is saved by the agent with `pdlf-commit.sh`. Outside a run it is committed by David in that folder (`git add <files> && git commit -m "<what>" && git push`); `commit-all.sh` does not cover app folders.
+5. In a PDLF run, a change in an app folder is saved by the Orchestrator with `pdlf-commit.sh`. Outside a run it is committed by David in that folder (`git add <files> && git commit -m "<what>" && git push`); `commit-all.sh` does not cover app folders.
 
 ### Close a session and commit
 

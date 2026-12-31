@@ -1,7 +1,7 @@
 ---
 title: "wsl-path-references"
 doc-id: "mb-8904e69d"
-updated: "2026-12-29"
+updated: "2026-12-31"
 type: system
 tags: ["documents"]
 aliases: ["mb-8904e69d"]
@@ -56,7 +56,7 @@ Each project folder holds the project's Anvil app repositories and its project l
 |---|---|
 | `/mnt/c/mybizz/mybizz-os-docs` | The operating documents: `os-reference-docs` (this file, the docmap, the projects documents) and `operating-procedures` (daily-ops) |
 | `/mnt/c/mybizz/mybizz-config-docs` | The configuration documents of each tool (Claude Code, GBrain, Cupcake, commit-all) |
-| `/mnt/c/data-mybizz-mgt` | The business: `business`, `marketing`, `desktop` (the master task list), `claude-files`, `access-info` (private) |
+| `/mnt/c/data-mybizz-mgt` | The business: `business`, `marketing`, `desktop` (David's management workbook), `claude-files`, `access-info` (private) |
 | `/mnt/c/data-mybizz-mgt/claude-files` | The only copy of `CLAUDE.md` and the Claude commands; `~/.claude` links to them |
 | `/mnt/c/mybizz/mb-*` | The sources of the operational skills (`mb-close-out`, `mb-form-builder`, `mb-project-docs` and others) |
 | `/mnt/c/mybizz/mb-gbrain-searches` | Claude's GBrain search library |
@@ -79,14 +79,14 @@ Commit, update GBrain and push everything: `bash /mnt/c/mybizz/scripts/commit-al
 | `~/.claude/CLAUDE.md` | Link to `/mnt/c/data-mybizz-mgt/claude-files/CLAUDE.md` |
 | `~/.claude/commands` | Links to the Claude commands in `claude-files` |
 | `~/.claude/settings.json` | Claude Code settings, permission rules and sandbox |
-| `~/.claude/skills` | Installed skills |
+| `~/.claude/skills` | The skills Claude Code reads, many of them links to `~/.config/opencode/skills` |
 
 ## 7. OpenCode and Cupcake (Linux home)
 
 | WSL path | What it holds |
 |---|---|
 | `~/.config/opencode/AGENTS.md` | OpenCode's agent instructions |
-| `~/.config/opencode/skills` | OpenCode's skills |
+| `~/.config/opencode/skills` | The installed MyBizz skills, read by OpenCode and, through the links in `~/.claude/skills`, by Claude Code |
 | `~/.config/opencode/plugin` | OpenCode plugins, including Cupcake's and `i-have-adhd.mjs` |
 | `~/.config/cupcake/policies/opencode` and `~/.config/cupcake/policies/claude` | Cupcake's compiled rules for OpenCode and for Claude Code; connecting and disconnecting: [[[mybizz-config-docs:cupcake/cupcake-reference]]](C:/mybizz/mybizz-config-docs/cupcake/cupcake-reference.md) |
 | `~/.agents/skills/i-have-adhd` | The `i-have-adhd` skill |

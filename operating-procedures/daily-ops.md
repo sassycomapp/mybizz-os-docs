@@ -1,7 +1,7 @@
 ---
 title: "daily-ops"
 doc-id: "mb-2d7af6f7"
-updated: "2026-12-30"
+updated: "2026-12-31"
 type: procedure
 tags: ["documents", "PDLF"]
 aliases: ["mb-2d7af6f7"]
@@ -35,6 +35,8 @@ The Mybizz applications are scoped and built in six stages, each complete before
 | 6. Adjust and build `mb-5-mgmt` | `Projects-Mgmt` |
 
 ### Start OpenCode
+
+Only for work that Claude Code cannot do.
 
 ```bash
 cd ~ && opencode web --hostname 0.0.0.0
@@ -85,7 +87,7 @@ pkill -f "opencode web"
 
 Then run Start sequence above.
 
-### CROSS-PROJECT FILE ACCESS — GRANT / REVOKE
+### OPENCODE CROSS-PROJECT FILE ACCESS — GRANT / REVOKE
 
 ```bash
 mg-grant --path <folder> --count N
@@ -158,7 +160,7 @@ grep -h "Skipped .* candidate" $(ls -t /mnt/c/mybizz/logs/gbrain-logs/sync-*.log
 ## 3. Morning tasks
 
 1. **At logon — runs by itself.** The task `MorningTasks` runs whatever is due: the OpenCode clean-up every day, and the weekly backup to Google Drive after 7 days. Wait until its window closes before opening WSL. How it works: [[[mybizz-os-docs:operating-procedures/morning-tasks-explainer]]](C:/mybizz/mybizz-os-docs/operating-procedures/morning-tasks-explainer.md).
-2. **When its pop-up says the dream cycle is due — in OpenCode.** Run `/mb-memory-system-diagnostic`. At its end it asks whether to run the dream cycle: answer yes. If the pop-up reports that the backup failed, answer no until it has succeeded.
+2. **When its pop-up says the dream cycle is due — in Claude Code.** Run `/mb-memory-system-diagnostic`. At its end it asks whether to run the dream cycle: answer yes. If the pop-up reports that the backup failed, answer no until it has succeeded.
 
 Configuration exams are in your Google Calendar task list, for when something drifts or changes.
 
@@ -211,7 +213,7 @@ It must end with `OK`. Run it after any change to `mb-doc-check.py`, and with `s
 
 ### Tell the Agent to Search GBrain
 
-Add this to the start of any prompt:
+Outside a project workspace, add this to the start of any prompt. In a project workspace only the Librarian searches.
 
 ```
 Before starting, search GBrain for: [your topic here]

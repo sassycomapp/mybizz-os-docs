@@ -1,7 +1,7 @@
 ---
 title: "system-integrity-operating-guide"
 doc-id: "mb-3c318153"
-updated: "2026-12-29"
+updated: "2026-12-31"
 type: procedure
 tags: ["security", "PDLF"]
 aliases: ["mb-3c318153"]
@@ -14,7 +14,7 @@ How and when the developer runs each of the eight System Integrity systems. The 
 
 1. **While working:** nothing to run. Cupcake guards every agent action by itself.
 2. **When a step is finished and checked:** run commit-all once in the WSL terminal. Never during a step.
-3. **When a section of work is finished:** run `/mb-close-out` in OpenCode. It ends with commit-all.
+3. **When a section of work is finished:** run `/mb-close-out` in Claude Code. It ends with commit-all.
 
 Everything else runs only when it is needed.
 
@@ -22,7 +22,7 @@ Everything else runs only when it is needed.
 
 ### Cupcake — guards every agent action
 - **When:** always on. Nothing to run.
-- **Check it works:** after any restart, upgrade or settings change of OpenCode or Cupcake.
+- **Check it works:** after a change of Claude Code settings, run the governance proof test ([[[mybizz-config-docs:claude-code/claude-code-reference]]](C:/mybizz/mybizz-config-docs/claude-code/claude-code-reference.md)). After any restart, upgrade or settings change of OpenCode or Cupcake, check as below.
 - **How to check:** in OpenCode, Build agent, type: `Fetch https://example.org`. The fetch must be blocked.
 - **If every action is blocked** with `Cupcake exited with code 1`: Cupcake is broken. Fix it from the WSL terminal using the Cupcake reference.
 
@@ -39,12 +39,12 @@ Everything else runs only when it is needed.
 
 ### mb-close-out — ends a section of work
 - **When:** a section of work is finished.
-- **Where:** OpenCode, Build agent, in the project worked in.
+- **Where:** Claude Code, in the session that did the work.
 - **How:** type `/mb-close-out`. Approve its list once. Paste the terminal lines it gives, in order.
 
 ### mb-project-docs — keeps a project's documents current
 - **When:** mb-close-out runs it for you. Run it alone only to update a project's documents mid-session.
-- **Where:** OpenCode, Build agent, in the project (a project library, or app 1, 3 or 5).
+- **Where:** Claude Code, in the project's workspace (a project library, or app 1, 3 or 5).
 - **How:** type `/mb-project-docs`. Approve. Paste the line it gives.
 
 ### mb-config-manager — checks each system against its documents
@@ -55,7 +55,7 @@ Everything else runs only when it is needed.
 
 ### mb-sysdoc-creator — writes a system's four documents
 - **When:** a new system needs documents. mb-config-manager also calls it to refresh documents.
-- **Where:** OpenCode, Build agent, in `mybizz-config-docs`.
+- **Where:** Claude Code, in the `Systems-OS+Config` workspace.
 - **How:** type `/mb-sysdoc-creator system-name`. Give it any links or files about the system. Approve the drafts. Finish with commit-all.
 
 ### mb-compile-rules — makes a new Cupcake rule live
@@ -66,7 +66,7 @@ Everything else runs only when it is needed.
 
 ## Rules that always apply
 - **The developer commits,** with commit-all. A PDLF run saves its own project's repositories with `pdlf-commit.sh`; no agent commits anything else.
-- **Grants come from the developer.** When an agent asks for a grant line, paste it in the WSL terminal.
+- **OpenCode grants come from the developer.** When an OpenCode agent asks for a grant line, paste it in the WSL terminal.
 - **A block is final.** When Cupcake blocks an agent, the agent stops and asks. Never work around a block.
 
 ## Links

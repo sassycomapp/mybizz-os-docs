@@ -1,6 +1,6 @@
 ---
 title: "projects-config"
-updated: "2026-12-30"
+updated: "2026-12-31"
 doc-id: "mb-12d8eda0"
 type: system
 tags: ["PDLF", "business"]
@@ -63,7 +63,7 @@ Products, prices and build method: [[[default:docs-platform/project-suite-scope/
 | Workspaces root | `/home/dev-p/claude-workspace` | This document |
 | Project workspace contents | `.claude/settings.local.json` (writes only to its own business folder) and `CLAUDE.md` (loads the project library's `AGENTS.md`) | Settings: [[[mybizz-config-docs:claude-code/claude-code-config]]](C:/mybizz/mybizz-config-docs/claude-code/claude-code-config.md) |
 | Agent rules of a project | `{slug}-project-library/AGENTS.md` | The project library; drafted by Claude, put in place by David |
-| Protection of `CLAUDE.md` and `AGENTS.md` | `/mnt/c/mybizz/scripts/protected-files-hook.sh` (refuses every agent write) | [[[mybizz-config-docs:claude-code/claude-code-config]]](C:/mybizz/mybizz-config-docs/claude-code/claude-code-config.md) |
+| Protection of `CLAUDE.md` and `AGENTS.md` | The Cupcake rule `cup-protect-controls` (refuses every agent write) | [[[mybizz-config-docs:cupcake/cupcake-config]]](C:/mybizz/mybizz-config-docs/cupcake/cupcake-config.md) |
 | Skill check | `/mnt/c/mybizz/scripts/verify-claude-skills.sh` | [[[mybizz-config-docs:claude-code/claude-code-reference]]](C:/mybizz/mybizz-config-docs/claude-code/claude-code-reference.md) |
 
 ## Workspaces

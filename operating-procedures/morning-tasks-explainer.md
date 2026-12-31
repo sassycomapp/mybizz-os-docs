@@ -1,6 +1,6 @@
 ---
 title: "morning-tasks-explainer"
-updated: "2026-12-28"
+updated: "2026-12-31"
 doc-id: "mb-ce374ee8"
 type: procedure
 tags: ["hosting"]
@@ -44,7 +44,7 @@ A pop-up appears only in three cases:
 
 - **Log on and wait for the window to close** before opening WSL. On a backup morning, this takes about 10 minutes.
 - **Keep Google Drive for desktop running**, so that `G:\My Drive` exists at logon.
-- **When the pop-up says the dream cycle is due:** in OpenCode (build mode), run `/mb-memory-system-diagnostic` and answer yes to the dream cycle at its end.
+- **When the pop-up says the dream cycle is due:** in Claude Code, run `/mb-memory-system-diagnostic` and answer yes to the dream cycle at its end.
 - **When the pop-up reports a problem:** follow its instruction, then log off and on again. If the problem stays, paste `morning-tasks.log` to Claude.
 - **To set up the task on a new PC:** in PowerShell (Admin), run `C:\mybizz\scripts\register-morning-tasks.ps1`.
 

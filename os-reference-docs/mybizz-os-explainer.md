@@ -1,7 +1,7 @@
 ---
 title: "mybizz-os-explainer"
 doc-id: "mb-ddaef42c"
-updated: "2026-12-29"
+updated: "2026-12-31"
 type: system
 tags: ["documents", "PDLF"]
 aliases: ["mb-ddaef42c"]
@@ -139,15 +139,15 @@ MyBizz-OS runs on one Windows computer that also hosts a Linux system through **
 
 | Windows | WSL (Linux) |
 |---|---|
-| All documentation and code repositories, on the `C:` drive | OpenCode, the agent harness, and its configuration |
+| All documentation and code repositories, on the `C:` drive | Claude Code, the agent harness, and its settings; OpenCode, a second agent workspace |
 | PostgreSQL Instance A — the PDLF ledger | PostgreSQL Instance B — GBrain's memory and the memory governor's records |
 | Task Scheduler and its jobs | GBrain, the memory governor and the dream cycle |
-| The browser in which OpenCode's interface is used | Cupcake, the enforcement layer, with its policies and grants |
+| The Claude desktop app, in which Claude Code is used, and the browser for OpenCode's interface | Cupcake, the enforcement layer, with its policies and grants |
 | MarkText, the document editor | The installed skills |
 | Backups on `C:` | Graphify, Git and the commit hook |
 | Everything (`es.exe`), mgrep and n8n | The secrets: GBrain settings, the governor's credentials |
 
-**Why the split.** The agent tooling — OpenCode, GBrain, Cupcake, the governor, Git — is Linux-native and most reliable in WSL. The repositories live on the Windows drive so that the developer's Windows tools (the editor, the browser, file search) see the same files the agent works on. The PDLF ledger runs on Windows for isolation (below).
+**Why the split.** The agent tooling — Claude Code, OpenCode, GBrain, Cupcake, the governor, Git — is Linux-native and most reliable in WSL. The repositories live on the Windows drive so that the developer's Windows tools (the editor, the browser, file search) see the same files the agent works on. The PDLF ledger runs on Windows for isolation (below).
 
 ### The bridges
 
@@ -170,7 +170,7 @@ MyBizz-OS runs on one Windows computer that also hosts a Linux system through **
 
 They are separate on purpose. GBrain and the governor write constantly; the ledger changes rarely but is the most consequential record in the system — if it is wrong, everything built from it is untrustworthy. On separate servers, a bad sync, a runaway process or a corrupted write on one side can never reach the other, and each server has its own narrowly scoped access roles. **The trap this creates:** port 5432 reaches Instance B from both sides, so a database command that does not name its instance and port silently connects to the wrong server. Every database command names both. Detail: [[[mybizz-config-docs:postgresql/postgresql-explainer|the PostgreSQL explainer]]](C:/mybizz/mybizz-config-docs/postgresql/postgresql-explainer.md).
 
-**In one picture:** Windows (repositories, Instance A, Task Scheduler, browser, editor) ↔ bridges (shared drive, PowerShell bridge, port relay, `wsl.exe`) ↔ WSL (OpenCode, Cupcake, GBrain, governor, Instance B, skills, Git).
+**In one picture:** Windows (repositories, Instance A, Task Scheduler, browser, editor) ↔ bridges (shared drive, PowerShell bridge, port relay, `wsl.exe`) ↔ WSL (Claude Code, OpenCode, Cupcake, GBrain, governor, Instance B, skills, Git).
 
 ---
 
@@ -185,7 +185,7 @@ The components fall into seven families. For each: what it does, why it is there
 - **The developer** is the decision-maker. Every gate, every approval, every credentialed action and every live test of an enforcement rule is the developer's.
 - **Claude Code is the harness** — the program that turns Claude into an agent able to read files, run commands and use skills. It runs in WSL, designs and does the work, and runs PDLF, under its own permission rules and sandbox. Detail: [[[mybizz-config-docs:claude-code/claude-code-explainer|the Claude Code explainer]]](C:/mybizz/mybizz-config-docs/claude-code/claude-code-explainer.md).
 - **OpenCode is a second agent workspace,** used only for work best suited to it. Its agents work in two modes: **plan** (reasoning, read-only) and **build** (making changes). It loads rules from `AGENTS.md` files, loads skills (installed in `~/.config/opencode/skills/` and `~/.agents/skills/`), connects to MCP servers (the plug-in interface through which GBrain and Graphify are reached), and applies a layered permission model. Detail: [[[mybizz-config-docs:opencode/opencode-explainer|the OpenCode explainer]]](C:/mybizz/mybizz-config-docs/opencode/opencode-explainer.md).
-- **`AGENTS.md`** files carry the standing rules agents read: one global file (`~/.config/opencode/AGENTS.md`), and one per project, at each repository's root. A written rule is a request; Cupcake (5.3), and Claude Code's permission rules and sandbox, make a rule mechanical.
+- **Standing rules.** Claude Code reads the global `~/.claude/CLAUDE.md`; OpenCode reads `~/.config/opencode/AGENTS.md`. Each project also has its own `AGENTS.md` files, at each repository's root. A written rule is a request; Cupcake (5.3), and Claude Code's permission rules and sandbox, make a rule mechanical.
 - **AI providers** sit behind specific functions: the models the agents use, OpenAI for GBrain's embeddings, a reranker for search, and Anthropic for one dream-cycle phase. Current providers are recorded in [[[mybizz-config-docs:gbrain/gbrain-config|the GBrain configuration]]](C:/mybizz/mybizz-config-docs/gbrain/gbrain-config.md).
 
 ### 5.2 Memory — the system remembers
@@ -266,8 +266,8 @@ The documents are written by AI agents, so their consistency cannot depend on an
 
 1. The developer starts Claude Code in the project's workspace.
 2. The agent reads the global and project rules and, for project work, the project's three files.
-3. The agent consults GBrain before acting, and Graphify for code structure.
-4. Claude Code's permission rules and sandbox check every action; a write outside the project's own folder is refused.
+3. GBrain is consulted before acting, in a project workspace by the Librarian alone, and Graphify for code structure.
+4. Cupcake, Claude Code's permission rules and its sandbox check every action; a write outside the permitted folders is refused.
 5. The work is done, and documents are written with short links, which the hook later completes.
 6. The developer runs `/mb-close-out`. It records the session, sorts and saves facts, updates the project documents, and hands the developer one block that ends in commit all.
 7. Commit all commits (the hook checks every document), refreshes GBrain and pushes to GitHub.
@@ -337,7 +337,7 @@ Some behaviours belong to no single component; they appear only when components 
 - **Connections load once.** A changed MCP connection does nothing until OpenCode is fully restarted, and gives no warning. Handled by restarting after every such change.
 - **The plug-in coupling.** In OpenCode, Cupcake guards the agent only while OpenCode loads its plug-in, and an OpenCode version that cannot run the plug-in leaves every rule unapplied without any warning. Handled by keeping OpenCode on the version that runs it, and by a liveness probe after every restart, upgrade or setting change: a fetch to a website outside the allowlist must be blocked.
 - **The agent cannot test its own police.** Live tests of Cupcake rules are always run by the developer, so the agent can never weaken its own enforcement.
-- **Local-only configuration.** OpenCode's settings, the installed skills, Cupcake's policies, GBrain's settings and the memory connections live only on this computer and travel with no repository. Handled today by daily and weekly backups on the same machine; protection against losing the whole machine is the subject of the planned backup plan.
+- **Local-only configuration.** Claude Code's and OpenCode's settings, the installed skills, Cupcake's policies, GBrain's settings and the memory connections live only on this computer and travel with no repository. Handled today by daily and weekly backups on the same machine; protection against losing the whole machine is the subject of the planned backup plan.
 
 ---
 
@@ -348,8 +348,9 @@ Some behaviours belong to no single component; they appear only when components 
 | Every session | Start Claude Code; work; `/mb-close-out` (ending in commit all) | Developer, with the agent |
 | After other work | Commit all | Developer |
 | Every logon | MorningTasks: OpenCode clean-up daily; backup to Google Drive after 7 days | By itself, with a pop-up only on a failure or when the dream cycle is due |
-| When the MorningTasks pop-up says so | `/mb-memory-system-diagnostic`, then the dream cycle at its end | Developer, in OpenCode |
+| When the MorningTasks pop-up says so | `/mb-memory-system-diagnostic`, then the dream cycle at its end | Developer, in Claude Code |
 | On drift or after a significant change | Configuration exams through `mb-config-manager` | Developer (calendar task) |
+| After a change of Claude Code settings | The governance proof test | Developer, in a new session of each project workspace |
 | After any OpenCode or Cupcake restart, upgrade or setting change | The Cupcake liveness probe | Developer, in OpenCode |
 | After a GBrain upgrade | The upgrade checklist, `slug-selftest`, `sources-check` | Developer |
 | After renaming a project folder | `opencode-db-cleanup.sh` | Developer |
