@@ -1,6 +1,6 @@
 ---
 title: "sysmap"
-updated: "2026-12-29"
+updated: "2027-01-01"
 doc-id: "mb-3340bccd"
 type: system
 tags: ["PDLF", "documents"]
@@ -19,11 +19,11 @@ aliases: ["mb-3340bccd"]
 | System | What it gives a step | Where its facts are |
 |---|---|---|
 | PDLF | The steps, their order and how each is run and closed | [[[pdlf:app-factory/phase-a-init/a01-config]]](C:/pdlf/app-factory/phase-a-init/a01-config.md); [[[pdlf:pdlf-library/specifications-local/spec-execution-discipline]]](C:/pdlf/pdlf-library/specifications-local/spec-execution-discipline.md) |
-| The ledger | Where every run, step, task and gate stands. Its lock refuses a start without a job sheet and a close without its passes | [[[pdlf:pdlf-library/specifications-local/spec-postgres-ledger]]](C:/pdlf/pdlf-library/specifications-local/spec-postgres-ledger.md) |
-| The Agency | The task map from the Controller, the rules from the Librarian, the inspection and release by the QC | [[[pdlf:pdlf-library/agency/agency-reference]]](C:/pdlf/pdlf-library/agency/agency-reference.md) |
+| The ledger | Where every run, step, ticket and gate stands. Its lock refuses to close a step that the QC has not passed | [[[pdlf:pdlf-library/specifications-local/spec-postgres-ledger]]](C:/pdlf/pdlf-library/specifications-local/spec-postgres-ledger.md) |
+| The Agency | The rules from the Librarian, the inspection and the lock by the QC | [[[pdlf:pdlf-library/agency/agency-reference]]](C:/pdlf/pdlf-library/agency/agency-reference.md) |
 | `project-library-global` | The rules, features, tests and Anvil manuals every product shares | [[[mybizz-os-docs:os-reference-docs/mybizz-structure]]](C:/mybizz/mybizz-os-docs/os-reference-docs/mybizz-structure.md) |
 | The project library | What the product varies, its tickets, and what each step produced | [[[mybizz-os-docs:os-reference-docs/projects-explainer]]](C:/mybizz/mybizz-os-docs/os-reference-docs/projects-explainer.md) |
-| Links and GBrain | The way from a task to every document that governs it. The files are the source; GBrain is the index | [[[mybizz-os-docs:os-reference-docs/documentation-linking-explainer]]](C:/mybizz/mybizz-os-docs/os-reference-docs/documentation-linking-explainer.md) |
+| Links and GBrain | The way from a step to every document that governs it. The files are the source; GBrain is the index | [[[mybizz-os-docs:os-reference-docs/documentation-linking-explainer]]](C:/mybizz/mybizz-os-docs/os-reference-docs/documentation-linking-explainer.md) |
 | Skills | The method of a piece of work | [[[mybizz-os-docs:os-reference-docs/skills-catalog]]](C:/mybizz/mybizz-os-docs/os-reference-docs/skills-catalog.md) |
 | The test suite | The proof that a result is right | [[[default:test-suite/ts-method]]](C:/dev/project-library-global/test-suite/ts-method.md) |
 | The theme | Every component, colour and size of a screen | [[[default:docs-platform/mo-ui-production]]](C:/dev/project-library-global/docs-platform/mo-ui-production.md) |

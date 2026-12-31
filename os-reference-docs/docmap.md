@@ -1,6 +1,6 @@
 ---
 title: "docmap"
-updated: "2026-12-31"
+updated: "2027-01-01"
 doc-id: "mb-8a86af5b"
 type: system
 tags: ["documents"]
@@ -10,7 +10,7 @@ aliases: ["mb-8a86af5b"]
 
 **Purpose:** the navigation map of the Mybizz division: where every folder lives, what it is for, and where new files go. Agents read this to understand the territory. What each PDLF step uses is in [[[mybizz-os-docs:os-reference-docs/sysmap]]](C:/mybizz/mybizz-os-docs/os-reference-docs/sysmap.md).
 
-**Verified:** 2026-12-31
+**Verified:** 2027-01-01
 
 **Kept current:** `build-docmap.py` rebuilds the folder trees from the real folders (`python3 /mnt/c/mybizz/scripts/build-docmap.py --write`); see [[[mybizz-os-docs:operating-procedures/daily-ops|Daily Ops]]](C:/mybizz/mybizz-os-docs/operating-procedures/daily-ops.md). Repositories, their GitHub names and GBrain sources are listed in [[[mybizz-os-docs:os-reference-docs/repo-organization|Repo Organization]]](C:/mybizz/mybizz-os-docs/os-reference-docs/repo-organization.md); this map does not repeat them.
 

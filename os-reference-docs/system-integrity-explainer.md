@@ -1,7 +1,7 @@
 ---
 title: "system-integrity-explainer"
 doc-id: "mb-91e45ce5"
-updated: "2026-12-29"
+updated: "2027-01-01"
 type: system
 tags: ["security", "PDLF"]
 aliases: ["mb-91e45ce5"]
@@ -541,9 +541,9 @@ With `--status` it only shows what would be committed and changes nothing.
 - **No upgrade or update is installed autonomously.**
   - Any integrity system that finds a newer version notifies the developer and asks.
   - The developer decides whether and when to upgrade, and runs the upgrade.
-- **Grants are requested, in the standard form.**
-  - When an integrity system needs to write outside its project or reach a website, it stops. It gives the developer the exact grant line to paste in the WSL terminal, with the narrowest folder or domain and the smallest count the work needs.
-  - The line formats are fixed in [[[mybizz-os-docs:operating-procedures/grant-paths]]](C:/mybizz/mybizz-os-docs/operating-procedures/grant-paths.md):
+- **What a rule refuses is reported, never gone round.**
+  - In Claude Code there are no grants. An integrity system that needs to write in a protected place or reach another website stops, and tells the developer what it needs and why.
+  - In OpenCode, it gives the developer the exact grant line to paste in the WSL terminal, with the narrowest folder or domain and the smallest count the work needs. The line formats are fixed in [[[mybizz-os-docs:operating-procedures/grant-paths]]](C:/mybizz/mybizz-os-docs/operating-procedures/grant-paths.md):
     - `mg-grant --path <folder> --count N` to write in a folder;
     - `net-grant --domain <domain> --count N` to reach a website;
   - When the work finishes before the grant expires, it gives the matching revoke line: `mg-revoke --path <folder>` or `net-revoke --domain <domain>`.
