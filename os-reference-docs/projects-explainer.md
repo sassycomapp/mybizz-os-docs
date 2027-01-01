@@ -29,7 +29,7 @@ A fifth project, `mb-5-mgmt`, is Mybizz's own management application (Mgmt). It 
 
 Every product is an Anvil application, built in five parts: App 1, where the application is developed; App 2, the master template every client instance runs; App 3, the client app every client instance runs inside the release image (its startup module, table definitions and scheduled tasks); App 4, one client's own instance on its own server and database; and Mgmt, the shared management application. A project holds its project library (documents and decisions), App 1, App 2, App 3 and a deploy repository, which holds the release image definition from Step 48 on.
 
-PDLF (the Project Development Lifecycle Framework) is the factory that builds the projects. It has 49 steps in seven phases, from discovery to launch, with gates where David approves before the work moves on. A ledger database records where each project stands: which steps are complete and which gates are passed.
+PDLF (the Project Development Lifecycle Framework) is the factory that builds the projects. It has 41 steps in seven phases, from discovery to launch, with gates where David approves before the work moves on. A ledger database records where each project stands: which steps are complete and which gates are passed.
 
 The work is done by Claude in Claude Code, inside one workspace per project. David is the project manager: he decides intent, approves, runs `commit-all.sh` and places `CLAUDE.md` files; Claude runs every other command, with his approval; in a PDLF run his `/pdlf-init` is that approval for the work inside the project. Claude is the engineer and architect.
 

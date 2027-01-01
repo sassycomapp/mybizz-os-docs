@@ -1,7 +1,7 @@
 ---
 title: "mybizz-os-explainer"
 doc-id: "mb-ddaef42c"
-updated: "2026-12-31"
+updated: "2027-01-01"
 type: system
 tags: ["documents", "PDLF"]
 aliases: ["mb-ddaef42c"]
@@ -80,7 +80,7 @@ The environment is described in three layers, always named by what they are. Eve
 
 PDLF is a **single, continuous, stage-gated build pipeline** that takes a client application from first idea to production and beyond. Every step's output becomes the next step's input; nothing can be silently skipped; every step leaves a permanent record. It is described in full in [[[pdlf:pdlf-library/pdlf-explainer-docs/pdlf-explainer|the PDLF explainer]]](C:/pdlf/pdlf-library/pdlf-explainer-docs/pdlf-explainer.md).
 
-PDLF has 49 steps in seven phases, from an application's definition to its launch, with gates where the developer approves and a ledger record of every step. How it works is in the PDLF explainer.
+PDLF has 41 steps in seven phases, from an application's definition to its launch, with gates where the developer approves and a ledger record of every step. How it works is in the PDLF explainer.
 
 ### Why it exists
 
